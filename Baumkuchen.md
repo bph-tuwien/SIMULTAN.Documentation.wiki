@@ -1,1 +1,1 @@
-[[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Baumkuchen/Kategorien.png|https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Baumkuchen/Kategorien.png]]
+[[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Baumkuchen/Kategorien.png]]
