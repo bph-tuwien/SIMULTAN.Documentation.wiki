@@ -2,5 +2,5 @@ Welcome to the SIMULTAN.Documentation wiki!
 
 Start editing here --bsteiner
 
-Inhaltsverzeichnis
+# Inhaltsverzeichnis
 [[Baumkuchen|Baumkuchen]]
