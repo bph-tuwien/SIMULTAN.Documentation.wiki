@@ -24,8 +24,10 @@ Lässt sich ein Verbraucher nicht auf die einzelnen Hauptkategorien aufschlüsse
 # Baumkuchen im Idealfall
 Das Ziel ist es, dass sich der Baumkuchen in SIMULTAN aus den Parametern der einzelnen Komponenten errechnet.
 Hierfür wird eine Komponente für jede Verbrauchs(haupt)kategorie, in der die Komponente Energie verbraucht (üblicherweise ist dies nur eine Kategorie), um eine Subkomponente ergänzt, in der die Lastprofile dieser Hauptkategorie für diese Komponente gesammelt werden. Die Lastprofile werden als Parameter angelegt.
-Der Einfachheit halber 
+
 [[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Baumkuchen/Idealfall1.png]]
+
+Schlussendlich wird eine eigene Komponente "Baumkuchen" erstellt, die alle in einem Projekt/einem Objekt/einem Teil vorhandenen Lastprofile je Kategorie summiert.
 
 [[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Baumkuchen/Idealfall2.png]]
 
