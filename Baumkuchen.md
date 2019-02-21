@@ -14,7 +14,7 @@ Die Basisanschlussleistung **zeigt nicht die Summe** der Tagesmaxima der Leistun
 Naturgemäß ist die Basisanschlussleistung immer geringer als die tatsächliche Anschlussleistung. Die Differenz zwischen beiden Leistungen wird als **"Option"** bezeichnet.
 
 # Baumkuchen-Kategorien
-Gemeinsam mit dem Flughafen Wien wurden im Herbst 2017 folgende Kategorien für den Baumkuchen festgelegt (zugrunde liegendes Excel siehe [[hier|https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Baumkuchen/190130_Uebersicht_Kategorien.xlsx]])
+Gemeinsam mit dem Flughafen Wien wurden im Herbst 2017 folgende Kategorien für den Baumkuchen festgelegt (zugrunde liegendes Excel siehe [[hier|https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Baumkuchen/190206_Uebersicht_Kategorien.xlsx]])
 
 [[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Baumkuchen/Kategorien.png]]
 
