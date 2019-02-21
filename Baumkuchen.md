@@ -19,7 +19,7 @@ Gemeinsam mit dem Flughafen Wien wurden im Herbst 2017 folgende Kategorien für 
 [[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Baumkuchen/Kategorien.png]]
 
 Optimalerweise wird ein Verbraucher nicht nur einer Hauptkategorie, sondern auch einer Subkategorie zugeordnet. Falls das nicht möglich ist (z.B. weil der Verbraucher sich aus Verbrauchern mehrerer Subkategorien zusammensetzt), so sollte er einer Hauptkategorie zugeordnet werden und als Subkategorie wird die zur jeweiligen Hauptkategorie passende Subkategorie mit dem niedrigsten Code ausgewählt. Z.B. im Falle der Beleuchtung (Hauptkategorie "B") wäre das der Subkategorie-Code "30".
-Lässt sich ein Verbraucher nicht auf die einzelnen Hauptkategorien aufschlüsseln, so sollte er der Hauptkategorie "x" und Subkategorie "140" zugeordnet werden.
+Lässt sich ein Verbraucher nicht auf die einzelnen Hauptkategorien aufschlüsseln, so sollte er der Hauptkategorie "X" und Subkategorie "140" zugeordnet werden.
 
 # Baumkuchen im Idealfall
 Das Ziel ist es, dass sich der Baumkuchen in SIMULTAN aus den Parametern der einzelnen Komponenten errechnet.
