@@ -40,3 +40,12 @@ Als Testdatei kann die folgende Materialeigenschaftenaufstellung genutzt werden:
 oder auf der TU ownCloud unter folgendem Link
 
 [[https://owncloud.tuwien.ac.at/index.php/s/3iocK1T7ncl0XmJ]]/Installation/Tabelle_8760x10.xlsx
+
+Falls der Import korrekt funktioniert hat, sollte die Tabelle in der Liste der Kennfelder erscheinen:
+
+[[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Installation_03.png]]
+
+Sollte stattdessen eine Fehlermeldung kommen, ist es notwendig die **Microsoft Access Database** über die TU ownCloud zu installieren:
+
+[[https://owncloud.tuwien.ac.at/index.php/s/nqnPNmmj93fR1iU]]/AccessDatabaseEngine_X64.zip
+(Access)
