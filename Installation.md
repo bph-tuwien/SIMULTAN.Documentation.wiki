@@ -1,4 +1,4 @@
-# Einrichtung und Installation von Simultan
+# Installation und Einrichtung von Simultan
 
 Das Programm wird derzeit als Zip-Archiv ausgeliefert.
 
