@@ -11,5 +11,7 @@ Die Installationsdatei ***.zip** soll in einem Folder auf der lokalen Maschine e
       * ![#606060](https://placehold.it/15/606060/000000?text=+) `de`
       * ![#606060](https://placehold.it/15/606060/000000?text=+) `lib`
       * ![#606060](https://placehold.it/15/606060/000000?text=+) `plugins`
-      * ![#000000](https://placehold.it/15/000000/000000?text=+) `ComponentBuilder.exe`
+      * ![#000000](https://placehold.it/15/000000/000000?text=+) **`ComponentBuilder.exe`**
+      * ...
 
+Um Simultan zu starten führen Sie die Datei **ComponentBuilder.exe** aus. Eventuell muss in den Einstellungen des Viren-Schutz-Programms **ComponentBuilder.exe** als vertrauenswürdig eingestellt werden.
