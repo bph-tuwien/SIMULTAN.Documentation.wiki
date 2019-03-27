@@ -17,3 +17,4 @@ Die Installationsdatei ***.zip** soll in einem Folder auf der lokalen Maschine e
 Um Simultan zu starten führen Sie die Datei **ComponentBuilder.exe** aus. Eventuell muss in den Einstellungen des Viren-Schutz-Programms **ComponentBuilder.exe** als vertrauenswürdig eingestellt werden.
 
 Nach dem Ausführen der ***.exe** sollte das Programm starten und die Benutzerrollen-Auswahl angezeigt werden:
+[[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Installation_01.png]]
