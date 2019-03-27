@@ -29,4 +29,6 @@ Bei Windows 7 Nutzern: Unter Windows 7 gibt es unter Umständen bei der Synchron
 
 ## Erste Schritte
 
+Um mit Komponenten arbeiten zu können, werden Kennfelder benötigt, die mehrere Werte gebündelt aufbewahren können. Einfache tabellarische Werte können aus einer bestehenden **Excel Tabelle** importiert werden:
 
+[[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Installation_02.png]]
