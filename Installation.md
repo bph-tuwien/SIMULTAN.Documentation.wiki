@@ -35,7 +35,7 @@ Falls mache Buchstaben nicht angezeigt werden, fehlt ein Font, das über die TU 
 
 ## Erste Schritte
 
-Um mit Komponenten arbeiten zu können, werden Kennfelder benötigt, die mehrere Werte gebündelt aufbewahren können. Einfache tabellarische Werte können aus einer bestehenden **Excel Tabelle** importiert werden:
+Um mit Komponenten arbeiten zu können, werden Kennfelder benötigt, die mehrere Werte gebündelt aufbewahren. Einfache tabellarische Werte können aus einer bestehenden **Excel Tabelle** importiert werden:
 
 [[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Installation_02.png]]
 
