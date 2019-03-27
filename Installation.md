@@ -20,4 +20,13 @@ Nach dem Ausführen der ***.exe** sollte das Programm starten und die Benutzerro
 
 [[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Installation_01.png]]
 
-Im Fenster wird eine Warnung über eine nicht vorhandene GIT-Repository angezeigt. Dies deutet darauf hin, dass noch keine Einrichtungen für Team-Arbeit durchgeführt wurden, und hat keinen Einfluss auf die eigenständige Arbeit auf der lokalen Maschine. In diesem Fenster kann die Benutzerrolle im Projekt frei gewählt werden. Bei noch unerfahrenen Benutzern wird empfohlen, sich als **Administrator** anzumelden.
+Im Fenster wird eine Warnung über eine nicht vorhandene GIT-Repository angezeigt. Dies deutet darauf hin, dass noch keine Einrichtungen für Team-Arbeit durchgeführt wurden, und hat keinen Einfluss auf die eigenständige Arbeit auf der lokalen Maschine. In diesem Fenster kann die Benutzerrolle im Projekt frei gewählt werden. Bei noch unerfahrenen Benutzern wird empfohlen, sich als **Administrator** (oben links) anzumelden.
+
+## Konfiguration
+
+Bei Windows 7 Nutzern: Unter Windows 7 gibt es unter Umständen bei der Synchronisierung über GIT ein Problem, welches mit Hilfe der folgenden Anleitung behoben werden kann: 
+[[https://support.microsoft.com/en-us/help/3140245/update-to-enable-tls-1-1-and-tls-1-2-as-default-secure-protocols-in-wi]]
+
+## Erste Schritte
+
+
