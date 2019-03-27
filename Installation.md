@@ -33,11 +33,9 @@ Um mit Komponenten arbeiten zu können, werden Kennfelder benötigt, die mehrere
 
 [[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Installation_02.png]]
 
-Als Testdatei kann die folgende Materialeigenschaftenaufstellung genutzt werden: 
+Als Testdatei können die folgenden [Wetterdaten](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Tabelle_8760x10.xlsx) genutzt werden,
 
-[Wetterdaten](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Tabelle_8760x10.xlsx) 
-
-oder auf der TU ownCloud unter folgendem Link
+oder über die TU ownCloud unter folgendem Link
 
 [[https://owncloud.tuwien.ac.at/index.php/s/3iocK1T7ncl0XmJ]]/Installation/Tabelle_8760x10.xlsx
 
@@ -48,4 +46,3 @@ Falls der Import korrekt funktioniert hat, sollte die Tabelle in der Liste der K
 Sollte stattdessen eine Fehlermeldung kommen, ist es notwendig die **Microsoft Access Database** über die TU ownCloud zu installieren:
 
 [[https://owncloud.tuwien.ac.at/index.php/s/nqnPNmmj93fR1iU]]/AccessDatabaseEngine_X64.zip
-(Access)
