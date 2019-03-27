@@ -24,8 +24,14 @@ Im Fenster wird eine Warnung über eine nicht vorhandene GIT-Repository angezeig
 
 ## Konfiguration
 
-Bei Windows 7 Nutzern: Unter Windows 7 gibt es unter Umständen bei der Synchronisierung über GIT ein Problem, welches mit Hilfe der folgenden Anleitung behoben werden kann: 
+**Bei Windows 7 Nutzern:** 
+
+Unter Windows 7 gibt es unter Umständen bei der Synchronisierung über GIT ein Problem, welches mit Hilfe der folgenden Anleitung behoben werden kann: 
 [[https://support.microsoft.com/en-us/help/3140245/update-to-enable-tls-1-1-and-tls-1-2-as-default-secure-protocols-in-wi]]
+
+Falls mache Buchstaben nicht angezeigt werden, fehlt ein Font, das über die TU ownCloud heruntergeladen werden kann:
+
+[[https://owncloud.tuwien.ac.at/index.php/s/nqnPNmmj93fR1iU]]/segoeuib.zip
 
 ## Erste Schritte
 
