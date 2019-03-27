@@ -49,6 +49,6 @@ Falls der Import korrekt funktioniert hat, sollte die Tabelle in der Liste der K
 
 [[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Installation_03.png]]
 
-Sollte stattdessen eine Fehlermeldung kommen, ist es notwendig die **Microsoft Access Database** über die TU ownCloud zu installieren:
+Sollte stattdessen eine Fehlermeldung kommen, ist es notwendig die **Microsoft Access Database** über die TU ownCloud herunterzuladen und zu installieren:
 
 [[https://owncloud.tuwien.ac.at/index.php/s/nqnPNmmj93fR1iU]]/AccessDatabaseEngine_X64.zip
