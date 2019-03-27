@@ -4,11 +4,12 @@ Das Programm wird derzeit als Zip-Archiv ausgeliefert.
 
 ## Simultan starten
 
-Die Installationsdatei **XYZ.zip** soll in einem Folder auf der lokalen Maschine entpackt werden, wo der Benutzer Lese- und Schreibrechte hat. Nach dem Entpacken sieht die Datenstruktur folgendermaßen aus:
-* ComponentBuilder
-  * bin
-    * Release
-      * <span style=\"color:blue\">de</span>
-      * lib
-      * plugins
-      * **ComponentBuilder.exe**
+Die Installationsdatei ***.zip** soll in einem Folder auf der lokalen Maschine entpackt werden, wo der Benutzer Lese- und Schreibrechte hat. Nach dem Entpacken sieht die Datenstruktur folgendermaßen aus:
+* ![#c0c0c0](https://placehold.it/15/c0c0c0/000000?text=+) `ComponentBuilder`
+  * ![#a0a0a0](https://placehold.it/15/a0a0a0/000000?text=+) `bin`
+    * ![#909090](https://placehold.it/15/909090/000000?text=+) `Release`
+      * ![#606060](https://placehold.it/15/606060/000000?text=+) `de`
+      * ![#606060](https://placehold.it/15/606060/000000?text=+) `lib`
+      * ![#606060](https://placehold.it/15/606060/000000?text=+) `plugins`
+      * ![#000000](https://placehold.it/15/000000/000000?text=+) `ComponentBuilder.exe`
+
