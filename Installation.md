@@ -32,3 +32,11 @@ Bei Windows 7 Nutzern: Unter Windows 7 gibt es unter Umständen bei der Synchron
 Um mit Komponenten arbeiten zu können, werden Kennfelder benötigt, die mehrere Werte gebündelt aufbewahren können. Einfache tabellarische Werte können aus einer bestehenden **Excel Tabelle** importiert werden:
 
 [[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Installation_02.png]]
+
+Als Testdatei kann die folgende Materialeigenschaftenaufstellung genutzt werden: 
+
+[Wetterdaten](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Tabelle_8760x10.xlsx) 
+
+oder auf der TU ownCloud unter folgendem Link
+
+[[https://owncloud.tuwien.ac.at/index.php/s/3iocK1T7ncl0XmJ]]/Installation/Tabelle_8760x10.xlsx
