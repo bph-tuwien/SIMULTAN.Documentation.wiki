@@ -7,4 +7,4 @@ Start editing here --bsteiner
 
 [[Baumkuchen|Baumkuchen]]
 
-[[Resource Manager|ResourceManager]]
+[[Resource Manager (Dateien an Komponenten hängen)|ResourceManager]]
