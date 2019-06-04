@@ -6,3 +6,5 @@ Start editing here --bsteiner
 [[Installation|Installation]]
 
 [[Baumkuchen|Baumkuchen]]
+
+[[Resource Manager|ResourceManager]]
