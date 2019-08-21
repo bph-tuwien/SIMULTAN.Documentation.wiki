@@ -42,10 +42,13 @@
 
 
 # **Just Fake It**
-**measure distance: **
+
+**measure distance:**
+
 unfortunately there is no special function for this (yet)
 	but you can perfectly fake it with  _>draw polyline<_
 
 **drawing only vertical or horizontal:**
+
 	there is no special button for it, but you can just fake it
 	use the viewer cube for this → just click on the a side of the cube on which the visible coordinates are only f.e. x,z 
