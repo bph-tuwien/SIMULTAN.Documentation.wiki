@@ -1,11 +1,13 @@
 # **Short Cuts:**
-* Save	 	>Strg< + >s<
-* Move		>g<
-* Connect 	>c<
-* Extrude	>e<
-* Copy		>Strg< + >c<
-* Paste		>Strg< + >v<
-* Step back	>Strg< + >z<
+* Save:	 	_>Strg< + >s<_
+* Move:		_>g<_
+* Connect: 	_>c<_
+* Extrude:	_>e<_
+* Copy:		_>Strg< + >c<_
+* Paste:	_>Strg< + >v<_
+* Step back:	_>Strg< + >z<_
+* Rotate:       _>r<_
+* switch coordination system
 
 # **Model Viewer:**
 * turn the whole model: 	right mouse button 
