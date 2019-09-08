@@ -7,7 +7,7 @@
 * Paste:	_>Strg< + >v<_
 * Step back:	_>Strg< + >z<_
 * Rotate:       _>r<_
-* switch coordination system
+* switch coordination system: _#_
 
 # **Model Viewer:**
 * turn the whole model: 	right mouse button 
