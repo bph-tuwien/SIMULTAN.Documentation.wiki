@@ -10,3 +10,5 @@ Start editing here --bsteiner
 [[Resource Manager (Dateien an Komponenten hängen)|ResourceManager]]
 
 [[GeometryViewer How-To|GeometryViewer---How-to-Draw-Guide]]
+
+[[Plugins]]
