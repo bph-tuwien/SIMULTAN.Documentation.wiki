@@ -1,14 +1,17 @@
 ## Rhino Exporter
 
-This plugIn provides functionality to export geometry from Rhinoceros 6 via command as SimGeo File.
+This plug-in provides functionality to export geometry from Rhinoceros 6 via command as SimGeo File.
 
 ### Installation
 
-In order to install this plu
-Zur Installation ist eine aktive Version von Rhinoceros 6 notwendig. Das PlugIn wird über den PlugInManager von Rhinoceros installiert. Dieser wird entweder über das Command _PlugInManager_ oder über _Werkzeuge (Tools)_ -> _Optionen (Options)_ -> _Plug-ins_ gestartet. Anschließend öffnet sich mit einem Click auf _Installieren (Install)_ eine Dateiauswahl. Hier muss die Datei _RhinoExporter.rhp_ ausgewählt werden. Schließlich sollte das PlugIn in der Liste mit dem Namen _RhinoExporter_ aufscheinen.
+This plug-in requires an activated version of Rhinoceros 6.
+Installation is handled via the plug-in manager which can be reached via the command _PlugInManager_ or _Tools_ -> _Options_ -> _Plug-ins_. Therefore, click on the button _Install_ and select the file _RhinoExporter.rhp_. Eventually, the plug-in should be visible in the list with the name _RhinoExporter_.
 
 ### Usage
 
-Der Export wird gestartet über das Command _ExportSimultan_.
-Zur Verfügung stehen folgende Optionen:
-* Collapse (
+This plug-in currently provides a single command which can be started via the command line.
+Command: _ExportSimultan_
+Options:
+* Collapse (default: yes): controls whether collinear points on a polyline should be collapsed.
+
+A file dialog is opened to select a target location to save the SimGeo file to.
