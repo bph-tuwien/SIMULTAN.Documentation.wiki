@@ -6,7 +6,7 @@ This plug-in provides functionality to export geometry from Rhinoceros 6 via com
 
 This plug-in requires an activated version of Rhinoceros 6.
 
-Installation is handled via the plug-in manager which can be reached via the command _PlugInManager_ or _Tools_ -> _Options_ -> _Plug-ins_. Therefore, click on the button _Install_ and select the file _RhinoExporter.rhp_. Eventually, the plug-in should be visible in the list with the name _RhinoExporter_.
+Installation is handled via the Rhinoceros plug-in manager which can be reached via the command _PlugInManager_ or _Tools_ -> _Options_ -> _Plug-ins_. Therefore, click on the button _Install_ and select the file _RhinoExporter.rhp_. Eventually, the plug-in should be visible in the list with the name _RhinoExporter_.
 
 ### Usage
 
