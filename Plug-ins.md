@@ -23,4 +23,4 @@ A file dialog is opened to select a target location to save the SimGeo file to.
 
 If certain meshes cannot be exported or the final cleanup fails, an error message is written to a log file in the format "Log\_ExportSimultan\_dd-MM-yyy\_HH-mm.txt" and export is cancelled.
 
-In addition, the plug-in tries to automatically detect enclosed volumes in the exported model. This might fail but doesn't cause the export to stop. Instead, no volumes are exported
+In addition, the plug-in tries to automatically detect enclosed volumes in the exported model. This might fail but doesn't cause the export to stop. Instead, no volumes are exported.
