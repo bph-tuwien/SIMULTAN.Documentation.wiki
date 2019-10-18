@@ -1,6 +1,6 @@
 ## Rhino Exporter
 
-This plug-in provides functionality to export geometry from Rhinoceros 6 via command as SimGeo File.
+This plug-in provides an export command to convert geometry from Rhinoceros 6 to the Simultan geometry format and save it as a SimGeo file.
 
 ### Installation
 
