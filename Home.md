@@ -11,4 +11,4 @@ Start editing here --bsteiner
 
 [[GeometryViewer How-To|GeometryViewer---How-to-Draw-Guide]]
 
-[[Plugins]]
+[[PlugIns]]
