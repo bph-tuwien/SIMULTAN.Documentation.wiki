@@ -6,7 +6,7 @@ This plug-in provides an export command to convert geometry from Rhinoceros 6 to
 
 This plug-in requires an activated version of Rhinoceros 6.
 
-Installation is handled via the Rhinoceros plug-in manager which can be reached via the command _PlugInManager_ or _Tools_ -> _Options_ -> _Plug-ins_. Therefore, click on the button _Install_ and select the file _RhinoExporter.rhp_. Eventually, the plug-in should be visible in the list with the name _RhinoExporter_.
+Installation is handled via the Rhinoceros plug-in manager which can be reached via the command _PlugInManager_ or _Tools_ -> _Options_ -> _Plug-ins_. In the plug-in manager click on the button _Install_ and select the file _RhinoExporter.rhp_. Eventually, the exporter should be visible in the plug-in list with the name _RhinoExporter_.
 
 ### Usage
 
@@ -15,7 +15,7 @@ This plug-in currently provides a single command which can be started via the co
 Command: _ExportSimultan_
 
 Options:
-* Collapse (default: yes): controls whether collinear points on a polyline should be collapsed.
+* _Collapse (default: yes)_: controls whether collinear points on a polyline should be collapsed.
 
 A file dialog is opened to select a target location to save the SimGeo file to.
 
