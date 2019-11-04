@@ -17,7 +17,11 @@ Command: _ExportSimultan_
 Options:
 * _Collapse (default: yes)_: controls whether collinear points on a polyline should be collapsed.
 
+Needed Input:
 A file dialog is opened to select a target location to save the SimGeo file to.
+
+Effect:
+Converts all existing _meshes_ from the currently openend file to the SIMULTAN geometry format, auto-detects volumes and exports it as a SimGeo file. **Note: Only objects of type mesh (open/closed) are exported!**
 
 ### Errors
 
