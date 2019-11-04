@@ -12,16 +12,15 @@ Installation is handled via the Rhinoceros plug-in manager which can be reached 
 
 This plug-in currently provides a single command which can be started via the command line.
 
-Command: _ExportSimultan_
+**Command:** _ExportSimultan_
 
-Options:
+**Options:**
 * _Collapse (default: yes)_: controls whether collinear points on a polyline should be collapsed.
 
-Needed Input:
+**Needed Input:**
 * A file dialog is opened to select a target location to save the SimGeo file to.
 
 **Effect:**
-
 Converts all existing _meshes_ from the currently openend file to the SIMULTAN geometry format, auto-detects volumes and exports it as a SimGeo file. **Note: Only objects of type mesh (open/closed) are exported!**
 
 ### Errors
