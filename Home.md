@@ -1,7 +1,5 @@
 Welcome to the SIMULTAN.Documentation wiki!
 
-Start editing here --bsteiner
-
 # Inhaltsverzeichnis
 [[Installation|Installation]]
 
@@ -12,3 +10,5 @@ Start editing here --bsteiner
 [[GeometryViewer How-To|GeometryViewer---How-to-Draw-Guide]]
 
 [[Plug-ins]]
+
+[[How to get a specific Wall Structure|How-to-get-a-specific-Wall-Structure]]
