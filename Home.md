@@ -12,3 +12,5 @@ Welcome to the SIMULTAN.Documentation wiki!
 [[Plug-ins]]
 
 [[How to get a specific Wall Structure|How-to-get-a-specific-Wall-Structure]]
+
+[[Mapping nach EXCEL: Mappingtiefe|Mapping-nach-EXCEL:-Mappingtiefe]]
