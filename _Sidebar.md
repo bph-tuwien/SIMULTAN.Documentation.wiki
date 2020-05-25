@@ -6,18 +6,18 @@ New UI
 
 
 Old UI
-- [[Installation|OldUI/Installation]]
+- [[Installation|InstallationOld]]
 
-- [[Baumkuchen|OldUI/Baumkuchen]]
+- [[Baumkuchen|BaumkuchenOld]]
 
-- [[Resource Manager (Dateien an Komponenten hängen)|OldUI/ResourceManager]]
+- [[Resource Manager (Dateien an Komponenten hängen)|ResourceManagerOld]]
 
-- [[GeometryViewer How-To|OldUI/GeometryViewer---How-to-Draw-Guide]]
+- [[GeometryViewer How-To|GeometryViewer---How-to-Draw-GuideOld]]
 
-- [[Plug-ins|OldUI/Plug-ins]]
+- [[Plug-ins|Plug-insOld]]
 
-- [[How to get a specific Wall Structure|OldUI/How-to-get-a-specific-Wall-Structure]]
+- [[How to get a specific Wall Structure|How-to-get-a-specific-Wall-StructureOld]]
 
-- [[Mapping nach EXCEL: Mappingtiefe|OldUI/Mapping-nach-EXCEL---Mappingtiefe]]
+- [[Mapping nach EXCEL: Mappingtiefe|Mapping-nach-EXCEL---MappingtiefeOld]]
 
-- [[Kennfelder|OldUI/Kennfelder]]
+- [[Kennfelder|KennfelderOld]]
