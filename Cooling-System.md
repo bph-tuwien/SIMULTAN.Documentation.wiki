@@ -2,7 +2,8 @@
 
 
 ## Exporter
-To export, the user must select the SimulationParameter component which holds the configuration for the parameters, and an electrical grid from the network list. After the selection, the export can be started from the "Tools" ribbon. 
+To export, the user must select the SimulationParameter component which holds the configuration for the parameters, the cooling network from the network list and the ChillersChi ValueField from the ValueFields window.
+After the selection, the export can be started from the "Tools" ribbon. 
 
 ## Exported Files
 
@@ -12,7 +13,8 @@ The exporter exports the following files:
 * verticies.csv - Contains all nodes of the network
 * edges.csv -  Contains all edges of the network
 * LoadProfile.csv - Contains the LoadProfile of all nodes which serve as a load (Verbraucher) in the cooling system
-
+* chillers.csv - Stores nodes which serve as chillers in the network. 
+* ChillersChi.csv - ""
 
 ## Component with settings (SimulationParameters)
 
@@ -119,11 +121,12 @@ required parameters:
 * Lambda_2 - ""
 * Zeta - ""
 ***
-
-## ValueField
-The ValueField set has to comply the followings: 
-
-* Is a Table
-* Only has one column.  (If there is more columns in a reference ValueField for a node, the first column will be exported.) 
+## ChillersChi
 
 
+## ValueFields
+
+**ChillersChi **- ""
+**LoadProfile** - represents the load profile for a node. Has to be a table and it must only contain one column. 
+
+ 
