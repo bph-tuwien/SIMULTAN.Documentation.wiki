@@ -44,6 +44,14 @@ A cooling network represents a cooling system. The nodes can represent object an
 * z_m
 
 
+***
+Abzweigung
+
+***
+Kältezentrale
+
+Lastprofil
+
 
 
 ### Edges
