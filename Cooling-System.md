@@ -124,7 +124,9 @@ required parameters:
 
 ## ValueFields
 
-**ChillersChi **- ""
+**ChillersChi**- ""
+
+
 **LoadProfile** - represents the load profile for a node. Has to be a table and it must only contain one column. 
 
  
