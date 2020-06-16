@@ -37,11 +37,11 @@ A cooling network represents a cooling system. The nodes can represent object an
 
 ### Nodes
 
-* ID
-* Benennung
-* x_m
-* y_m
-* z_m
+* ID - unique identifier
+* Benennung - the name of the node
+* x_m - position x of the node
+* y_m - position y of the node 
+* z_m - position z of the node
 
 Differnet kind of nodes: 
 
@@ -62,48 +62,49 @@ required parameters:
 * Z_EP - ""
 * Z_SP - ""
 ***
-**Lastprofil** - ""
+**Lastprofil** - These nodes represent the load in the network. 
 
 required parameters: 
-* Lastprofil
+* Lastprofil - The lastporifl stores the load profile for the node. The Lastprofil has to have a ValueField asigned with exactly on column. 
 
 ***
 
 ### Edges
 
-* ID
-* Benennung
-* Typ
-* von
-* bis
-* von_Benennung
-* bis_Benennung
-* Laenge_m
-* (optional) d_i
-* (optional) s_1
-* (optional) s_2
-* (optional) Lambda_1
-* (optional) Lambda_2
-* (optional) Alpha_a
-* (optional) Alpha_i
-* (optional) n_k
-* (optional) Beta_k
-* (optional) v_k
-* (optional) Zeta
-* (optional) Anteil
+* ID - unique identifier 
+* Benennung - the name of the edge 
+* Typ - the type of the edge 
+* von - Start node´s ID
+* bis - End node´s ID
+* von_Benennung - Start node´s name
+* bis_Benennung - End node´s name
+* Laenge_m - Length in meter
+* (optional) d_i - ""
+* (optional) s_1 - ""
+* (optional) s_2 - ""
+* (optional) Lambda_1 - ""
+* (optional) Lambda_2 - ""
+* (optional) Alpha_a - ""
+* (optional) Alpha_i - ""
+* (optional) n_k - ""
+* (optional) Beta_k - ""
+* (optional) v_k - ""
+* (optional) Zeta - ""
+* (optional) Anteil - ""
 
 Differnet kind of edges: 
 
 ***
 
 **Anschluss**
-
+ Stores the weighting factor of a lastprofil. Has to be an incoming edge of the lastprofil node. 
 
 required parameters: 
-* Anteil
+* Anteil - Stores numerical value of the weighting fator
 ***
 
 **Leitung**
+- ""
 
 required parameters: 
 * d_i - ""
