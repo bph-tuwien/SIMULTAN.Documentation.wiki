@@ -1,7 +1,7 @@
 # Electrical Grid Structure for Simulation
 Electrical grid and the related simulation require some structural rules. In the following these prerequisites will be introduced.
 
-## Exporter
+# Exporter
 To export, the user must select the SimulationParameter component which holds the configuration for the parameters, and an electrical grid from the network list. After the selection, the export can be started from the "Tools" ribbon. 
 
 ## Exported Files
@@ -27,7 +27,7 @@ The following parameters have to be defined in the SimulationParameters:
 6. outputXML  (text) - the output XML of the simulation
 
 
-## Structure of the Network 
+# Structure of the Network 
 
 LoadProfile - If a network or subnetwork contains at least one node with a parameter named "Lastprofil" and has its´ ValueField selected will be exported as a loadprofile. There has to be an incoming edge to that network node, which has parameter called "Anteil" assigned (a component assigned which has the paramter) the value of the "Anteil" parameter will 
 serve as the weighting factor. In addiiton the folowung rules have to be addressed: 
@@ -35,7 +35,7 @@ serve as the weighting factor. In addiiton the folowung rules have to be address
 * Nodes with a parameter "Latprofil" have to have an incoming edge with "Anteil" parameter 
 
 
-### Nodes
+## Nodes
 In the network nodes represnt different ind of objects int the elctrical grid. In the following enumarion these different koind of nodes will be introduced and the required parameters are listed. 
 
 The following parameters are automaticly generated when a node is added to the network. These are common properties among the different kind of nodes in the elecrical grid: 
@@ -73,7 +73,7 @@ required parameter:
 
 
 
-### Edges
+## Edges
 
 Edges are serving as connection (cables) in the electrical grid with differnet properties: 
 
