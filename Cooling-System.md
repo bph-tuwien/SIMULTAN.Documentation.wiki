@@ -121,8 +121,6 @@ required parameters:
 * Lambda_2 - ""
 * Zeta - ""
 ***
-## ChillersChi
-
 
 ## ValueFields
 
