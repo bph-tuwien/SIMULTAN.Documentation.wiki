@@ -38,7 +38,7 @@ The following rules have to be addressed:
 ## Nodes
 In the network nodes represent different kind of objects in the electrical grid. In the following enumeration of these different kind of nodes and related requirements will be listed. 
 
-The following parameters are automatically generated when a node is added to the network. These are common properties among the different kind of nodes in the electrical grid: 
+Some of the parameters are automatically generated when a node is added to the network. The others which hss to be added by the user marked as (optional) in the list.  
 
 * ID - Unique identifier 
 * Benennung - The name of the node
@@ -83,7 +83,7 @@ required parameter:
 
 ## Edges
 
-Edges are serving as connection (cables) in the electrical grid with different properties: 
+Edges are serving as connection (cables) in the electrical grid with different properties. Some of the parameters are automatically generated when a node is added to the network. The others which hss to be added by the user marked as (optional) in the list.  
 
 * ID - Unique identifier 
 * Benennung - The name of the node
@@ -106,22 +106,23 @@ Edges are serving as connection (cables) in the electrical grid with different p
 
 
 ***
-**Anschluss** -
+**Anschluss** - ""
 
 required parameter:
-* Anteil
-***
-**Leitung** - 
-
-required parameter:
-* Leitungsmaterial
-* Nennquerschnitt
-* Zustand
+* Anteil - ""
 
 ***
-**Zuordnung** -
+**Leitung** - ""
 
 required parameter:
+
+* Leitungsmaterial -
+* Nennquerschnitt -
+* Zustand -
+
+
+***
+**Zuordnung** - ""
 ***
 
 ## ValueField
