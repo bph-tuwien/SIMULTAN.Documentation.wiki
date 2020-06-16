@@ -43,16 +43,31 @@ A cooling network represents a cooling system. The nodes can represent object an
 * y_m
 * z_m
 
+Differnet kind of nodes: 
 
 ***
-Abzweigung
+**Abzweigung** - ""
+
+
 
 ***
-Kältezentrale
+**Kältezentrale **- ""
 
-Lastprofil
+required parameters: 
+* DW_max - ""
+* GW_o - ""
+* GW_u - ""
+* kap - ""
+* kap_Limit - ""
+* Z_EP - ""
+* Z_SP - ""
+***
+**Lastprofil** - ""
 
+required parameters: 
+* Lastprofil
 
+***
 
 ### Edges
 
@@ -64,19 +79,45 @@ Lastprofil
 * von_Benennung
 * bis_Benennung
 * Laenge_m
-* d_i
-* s_1
-* s_2
-* Lambda_1
-* Lambda_2
-* Alpha_a
-* Alpha_i
-* n_k
-* Beta_k
-* v_k
-* Zeta
-* Anteil
+* (optional) d_i
+* (optional) s_1
+* (optional) s_2
+* (optional) Lambda_1
+* (optional) Lambda_2
+* (optional) Alpha_a
+* (optional) Alpha_i
+* (optional) n_k
+* (optional) Beta_k
+* (optional) v_k
+* (optional) Zeta
+* (optional) Anteil
 
+Differnet kind of edges: 
+
+***
+
+**Anschluss**
+
+
+required parameters: 
+* Anteil
+***
+
+**Leitung**
+
+required parameters: 
+*dᵢ
+*nₖ
+*s₁
+*s₂
+*vₖ
+*αₐ
+*αᵢ
+*βₖ
+*ζ
+*λ₁
+*λ₂
+***
 
 ## ValueField
 The ValueField set has to comply the followings: 
