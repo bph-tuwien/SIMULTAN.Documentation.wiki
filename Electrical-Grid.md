@@ -19,7 +19,7 @@ To make a valid SimulationParameters component, the following parameters have to
 
 The following parameters have to be defined in the SimulationParameters:
 
-1. TimeStep (value) - the amount of time between ticks in the simulation. Maps to 
+1. TimeStep (value) - the amount of time between ticks in the simulation
 2. StartTime (textual) - start date of the simulation
 3. EndTime  (textual) - end date of the simulation
 4. CosPhi (value) -
