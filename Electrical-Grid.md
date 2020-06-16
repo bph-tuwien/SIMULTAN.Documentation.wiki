@@ -36,11 +36,35 @@ serve as the weighting factor. In addiiton the folowung rules have to be address
 
 
 ### Nodes
+In the network nodes represent the loads in the electricl grid. The exporter exports the load values of the nodes in an aggreageted form, meaning that if there is more nodes with "Lasptprofil" parameter, in a network or in a subnetwork, the values of those nodes will be aggregated. Aggreagation happens with a weight factor "Anteil", which has to be added to the incoming edge of the node. 
+
+Beside the load nodes the exporter also export all existing node of the network with the following properties:
+
+* ID
+* name
+* Type 
+* position (x, y, z)
+* Nennleistung_VA (if there is no parameter Nennleistung_VA, the exporter exports 0) 
+* Einspeisung
+
 
 
 
 
 ### Edges
+
+* ID
+* name
+* Type 
+* von 
+* bis
+* von_Benennung
+* bis_Benennung
+* Nennquerschnitt_mm2
+* Laenge_m
+* Kabeltyp_1_Cu_2_Al
+* Zustand 
+* Anteil
 
 
 ## ValueField
