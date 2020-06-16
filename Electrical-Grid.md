@@ -36,13 +36,16 @@ serve as the weighting factor. In addiiton the folowung rules have to be address
 
 
 ### Nodes
-In the network nodes represent the loads in the electricl grid. The exporter exports the load values of the nodes in an aggreageted form, meaning that if there is more nodes with "Lasptprofil" parameter, in a network or in a subnetwork, the values of those nodes will be aggregated. Aggreagation happens with a weight factor "Anteil", which has to be added to the incoming edge of the node. 
+In the network nodes represnt different ind of objects int the elctrical grid. In the following enumarion these different koind of nodes will be introduced and the required parameters are listed. 
 
-Beside the load nodes the exporter also export all existing node of the network with the following properties:
+The following parameters are automaticly generated when a node is added to the network. These are common properties among the different kind of nodes in the elecrical grid: 
+
 * ID - Unique identifier 
 * Benennung - The name of the node
 * Type  - Type of the node
 * position (x, y, z) - Position of the node
+
+
 
 **Objekt**
 * Lastprfil-  "" 
