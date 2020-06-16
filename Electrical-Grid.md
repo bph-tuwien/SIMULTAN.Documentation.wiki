@@ -45,7 +45,7 @@ The following parameters are automaticly generated when a node is added to the n
 * Type  - Type of the node
 * position (x, y, z) - Position of the node
 
-
+In the following the different kind of nodes (bold name) in the elctrical grid will be listed: 
 
 **Objekt**
 * Lastprfil-  "" 
