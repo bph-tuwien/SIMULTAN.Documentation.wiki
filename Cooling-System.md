@@ -32,7 +32,7 @@ The following parameters has to be contianed in the "SimulationParameters" compo
 
 ## Structure of the Network 
 
-
+A cooling network represents a cooling system. The nodes can represent object and loads in the system. If a node has to represent a load in the system, a "Lastprofil" parameter has to be added to its´ assigned component, which has a ValueField set. 
 
 
 ### Nodes
@@ -71,6 +71,8 @@ The following parameters has to be contianed in the "SimulationParameters" compo
 
 
 ## ValueField
-Each node needs a value field with exactly one column. If there is more columns in a reference ValueField for a node, the first column will be exported. 
+The ValueField set has to comply the followings: 
+
+* Each node needs a value field with exactly one column. (If there is more columns in a reference ValueField for a node, the first column will be exported.) 
 
 
