@@ -19,12 +19,12 @@ To make a valid SimulationParameters component, the following parameters have to
 
 The following parameters have to be defined in the SimulationParameters:
 
-1. TimeStep (value) - the amount of time between ticks in the simulation
-2. StartTime (textual) - start date of the simulation
-3. EndTime  (textual) - end date of the simulation
-4. CosPhi (value) -
-5. outputFolder  (textual) - the output folder of the simulation
-6. outputXML  (textual) - the output XML of the simulation
+1. TimeStep (number) - the amount of time between ticks in the simulation
+2. StartTime (text) - start date of the simulation
+3. EndTime  (text) - end date of the simulation
+4. CosPhi (number) -
+5. outputFolder  (text) - the output folder of the simulation
+6. outputXML  (text) - the output XML of the simulation
 
 
 ## Structure of the Network 
