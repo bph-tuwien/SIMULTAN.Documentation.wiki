@@ -40,12 +40,12 @@ In the network nodes represent the loads in the electricl grid. The exporter exp
 
 Beside the load nodes the exporter also export all existing node of the network with the following properties:
 
-* ID
-* name
-* Type 
-* position (x, y, z)
+* ID - Uniq identifier 
+* name - The name of the node
+* Type  - Type of the node
+* position (x, y, z) - Position of the node
 * Nennleistung_VA (if there is no parameter Nennleistung_VA, the exporter exports 0) 
-* Einspeisung
+* Einspeisung -  "" 
 
 
 
