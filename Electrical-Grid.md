@@ -44,6 +44,8 @@ The following parameters are automatically generated when a node is added to the
 * Benennung - The name of the node
 * Type  - Type of the node
 * position (x, y, z) - Position of the node
+* (optional) Nennleistung_VA
+* (optional) Einspeisung
 
 In the following the different kind of nodes (bold name) in the elctrical grid will be listed: 
 
