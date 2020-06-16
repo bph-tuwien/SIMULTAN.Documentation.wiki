@@ -73,6 +73,7 @@ A cooling network represents a cooling system. The nodes can represent object an
 ## ValueField
 The ValueField set has to comply the followings: 
 
-* Each node needs a value field with exactly one column. (If there is more columns in a reference ValueField for a node, the first column will be exported.) 
+* Is a Table
+* Only has one column.  (If there is more columns in a reference ValueField for a node, the first column will be exported.) 
 
 
