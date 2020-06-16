@@ -105,10 +105,12 @@ required parameter:
 * Anteil
 ***
 **Leitung** - 
+
+required parameter:
 * Leitungsmaterial
 * Nennquerschnitt
 * Zustand
-required parameter:
+
 ***
 **Zuordnung** -
 
