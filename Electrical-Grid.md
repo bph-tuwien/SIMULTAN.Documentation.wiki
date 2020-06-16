@@ -29,16 +29,16 @@ The following parameters have to be defined in the SimulationParameters:
 
 # Structure of the Network 
 
-LoadProfile - If a network or subnetwork contains at least one node with a parameter named "Lastprofil" and has its´ ValueField selected will be exported as a loadprofile. There has to be an incoming edge to that network node, which has parameter called "Anteil" assigned (a component assigned which has the paramter) the value of the "Anteil" parameter will 
-serve as the weighting factor. In addiiton the folowung rules have to be addressed: 
+The following rules have to be addressed: 
 * Each node and edge has to have a component assigned
-* Nodes with a parameter "Latprofil" have to have an incoming edge with "Anteil" parameter 
+* An "Objekt" node with “Lasptrofil” parameter has to have an incoming edge with an "Anteil" parameter 
+
 
 
 ## Nodes
-In the network nodes represnt different ind of objects int the elctrical grid. In the following enumarion these different koind of nodes will be introduced and the required parameters are listed. 
+In the network nodes represent different kind of objects in the electrical grid. In the following enumeration of these different kind of nodes and related requirements will be listed. 
 
-The following parameters are automaticly generated when a node is added to the network. These are common properties among the different kind of nodes in the elecrical grid: 
+The following parameters are automatically generated when a node is added to the network. These are common properties among the different kind of nodes in the electrical grid: 
 
 * ID - Unique identifier 
 * Benennung - The name of the node
@@ -48,10 +48,11 @@ The following parameters are automaticly generated when a node is added to the n
 In the following the different kind of nodes (bold name) in the elctrical grid will be listed: 
 
 ### **Objekt**
-These are the loads in the elctrical grid.  Exporter exports the load values of the nodes in an aggreageted form, meaning that if there is more nodes with "Lasptprofil" parameter, in a network or in a subnetwork, the values of those nodes will be aggregated. Aggreagation happens with a weight factor "Anteil", which has to be added to the incoming edge of the node. 
+These are the loads in the electrical grid.  Exporter exports the load values of the nodes in an aggreageted form, meaning that if there is more nodes with "Lasptprofil" parameter, in a network or in a subnetwork, the values of those nodes will be aggregated. Aggregation happens with a weight factor "Anteil", which has to be added to the incoming edge of the node. 
 
 required parameter: 
-* Lastprofil - parameter representing the loadprofile of the Objekt node
+* Lastprofil - parameter representing the load profile of the “Objekt” node
+* Nodes with a parameter "Latprofil" have to have an incoming edge with "Anteil" parameter 
 
 **Summenlastprofil**
 A technical node, which serve the start node of edges going to "Objekt"(s) with the "Anteil" parameter.
@@ -75,7 +76,7 @@ required parameter:
 
 ## Edges
 
-Edges are serving as connection (cables) in the electrical grid with differnet properties: 
+Edges are serving as connection (cables) in the electrical grid with different properties: 
 
 * ID - Unique identifier 
 * Benennung - The name of the node
@@ -92,7 +93,7 @@ Edges are serving as connection (cables) in the electrical grid with differnet p
 
 
 ## ValueField
-One valueField is representing the Load of an object (node in the network). Each node which serves as a load in the electrical network needs one and only one valuefield. 
+One “ValueField” is representing the Load of an object (node in the network). Each node which serves as a load in the electrical network needs one and only one “ValueField”. 
 The value field has to comply to the followings: 
 * Is a Table
 * Only has one column. 
