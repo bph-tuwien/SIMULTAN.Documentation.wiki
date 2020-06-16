@@ -11,23 +11,23 @@ The exporter exports the following files:
 * info_in.xml -  Contains links to all other files and settings parameters
 * verticies.csv - Contains all nodes of the network
 * edges.csv -  Contains all edges of the network
-* LoadProfile.csv - Contains the LoadProfile of all nodes which serve as a load (Verbraucher) in the electrical node
+* LoadProfile.csv - Contains the LoadProfile of all nodes which serve as a load (Verbraucher) in the cooling system
 
 
 ## Component with settings (SimulationParameters)
 
-The following parameters has to be contianed in the "SimulationParameters" component. 
+To make a valid SimulationParameters component, the following parameters have to be added to the SimulationParameters component, with the exact same name as they are listed below. In addition the values of the parameters, depending on the type of the parameter, have to be added to the numerical value field of the parameter or to the textual field of the parameter (in th elist below this will be noted for each parameter). 
 
-1. timeStep
-2. endTime
-3. startTime
-4. supplyTemperature
-5. outputFolder
-6. outputXML
-7. densityStart
-8. roughnessLambdaStart
-9. sectionPressureFL_start
-10. sectionPressureRL_start
+1. timeStep (number) - the amount of time between ticks in the simulation
+2. endTime (text) - end date of the simulation
+3. startTime (text) - start date of the simulation
+4. supplyTemperature (number) - ""
+5. outputFolder (text) - the output folder of the simulation
+6. outputXML (text) - the output XML of the simulation
+7. densityStart (number) - ""
+8. roughnessLambdaStart (number) - ""
+9. sectionPressureFL_start (number) - ""
+10. sectionPressureRL_start (number) - ""
 
 
 ## Structure of the Network 
