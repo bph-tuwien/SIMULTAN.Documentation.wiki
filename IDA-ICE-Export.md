@@ -7,7 +7,7 @@ With the ida ice exporter the user is capable to export Schedule-Data for object
 The configuration has to comply to the following rules: 
 * Has to be named: "config"
 * Has to have a parameter assigned named: "Innere Last"
-* The aforemnetioned parameters has to have  a value field assigned which is table. This table stores the values for the simulation. 
+* The aforemnetioned parameters has to have  a value field assigned which is a table. This table stores the values for the simulation. 
 
 ## Shcedule - ValueField 
 * Has to have numbers in the row headers, which will serve as the time steps in the simulation
