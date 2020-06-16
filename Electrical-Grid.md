@@ -72,8 +72,8 @@ Edges are serving as connection (cables) in the electrical grid with differnet p
 ## ValueField
 One valueField is representing the Load of an object (node in the network). Each node which serves as a load in the electrical network needs one and only one valuefield. 
 The value field has to comply to the followings: 
-1. Is a Table
-2. Only has one column. 
+* Is a Table
+* Only has one column. 
 
 
 
