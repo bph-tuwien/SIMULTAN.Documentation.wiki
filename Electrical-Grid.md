@@ -57,19 +57,17 @@ required parameter:
 A technical node, which serve the start node of edges going to "Objekt"(s) with the "Anteil" parameter.
 
 **Trafo**
-
+""
 required parameter: 
 * Nennleistung_VA (if there is no parameter Nennleistung_VA, the exporter exports 0) 
 
 **Umspannwerk**
-
+""
 required parameter: 
 * Einspeisung -  "" 
 
 **Station**
-
-
-* Nennleistung_VA (if there is no parameter Nennleistung_VA, the exporter exports 0) 
+""
 
 
 
