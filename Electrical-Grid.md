@@ -100,13 +100,19 @@ Edges are serving as connection (cables) in the electrical grid with different p
 
 ***
 **Anschluss** -
-_required parameter: _
+
+required parameter:
+* Anteil
 ***
 **Leitung** - 
-_required parameter: _
+* Leitungsmaterial
+* Nennquerschnitt
+* Zustand
+required parameter:
 ***
 **Zuordnung** -
-_required parameter: _
+
+required parameter:
 ***
 
 ## ValueField
