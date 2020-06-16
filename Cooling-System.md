@@ -46,7 +46,7 @@ A cooling network represents a cooling system. The nodes can represent object an
 Differnet kind of nodes: 
 
 ***
-**Abzweigung** - ""
+**Abzweigung*** - ""
 
 
 
