@@ -47,7 +47,7 @@ The following parameters are automaticly generated when a node is added to the n
 
 In the following the different kind of nodes (bold name) in the elctrical grid will be listed: 
 
-**Objekt**
+### **Objekt**
 These are the loads in the elctrical grid.  Exporter exports the load values of the nodes in an aggreageted form, meaning that if there is more nodes with "Lasptprofil" parameter, in a network or in a subnetwork, the values of those nodes will be aggregated. Aggreagation happens with a weight factor "Anteil", which has to be added to the incoming edge of the node. 
 
 required parameter: 
@@ -56,17 +56,17 @@ required parameter:
 **Summenlastprofil**
 A technical node, which serve the start node of edges going to "Objekt"(s) with the "Anteil" parameter.
 
-**Trafo**
+### **Trafo**
 ""
 required parameter: 
 * Nennleistung_VA (if there is no parameter Nennleistung_VA, the exporter exports 0) 
 
-**Umspannwerk**
+### **Umspannwerk**
 ""
 required parameter: 
 * Einspeisung -  "" 
 
-**Station**
+### **Station**
 ""
 
 
