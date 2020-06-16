@@ -92,6 +92,11 @@ Edges are serving as connection (cables) in the electrical grid with different p
 * Anteil - ""
 
 
+
+**Anschluss**
+**Leitung**
+**Zuordnung**
+
 ## ValueField
 One “ValueField” is representing the Load of an object (node in the network). Each node which serves as a load in the electrical network needs one and only one “ValueField”. 
 The value field has to comply to the followings: 
