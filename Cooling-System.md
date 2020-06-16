@@ -51,7 +51,7 @@ Differnet kind of nodes:
 
 
 ***
-**Kältezentrale **- ""
+**Kältezentrale**- ""
 
 required parameters: 
 * DW_max - ""
