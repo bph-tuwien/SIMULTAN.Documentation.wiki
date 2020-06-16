@@ -106,17 +106,17 @@ required parameters:
 **Leitung**
 
 required parameters: 
-*dᵢ
-*nₖ
-*s₁
-*s₂
-*vₖ
-*αₐ
-*αᵢ
-*βₖ
-*ζ
-*λ₁
-*λ₂
+* dᵢ
+* nₖ
+* s₁
+* s₂
+* vₖ
+* αₐ
+* αᵢ
+* βₖ
+* ζ
+* λ₁
+* λ₂
 ***
 
 ## ValueField
