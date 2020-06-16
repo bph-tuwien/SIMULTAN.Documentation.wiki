@@ -95,6 +95,11 @@ Edges are serving as connection (cables) in the electrical grid with different p
 * Kabeltyp_1_Cu_2_Al - Type of the cable
 * Zustand - ""
 * Anteil - ""
+* (optional) Nennquerschnitt_mm2 - Nominal cross section in mm
+* (optional) Laenge_m - Length in meter
+* (optional) Kabeltyp_1_Cu_2_Al - Type of the cable
+* (optional) Zustand - ""
+* (optional) Anteil - ""
 
 
 
