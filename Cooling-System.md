@@ -16,6 +16,18 @@ The exporter exports the following files:
 
 ## Component with settings (SimulationParameters)
 
+The following parameters has to be contianed in the "SimulationParameters" component. 
+
+1. timeStep
+2. endTime
+3. startTime
+4. supplyTemperature
+5. outputFolder
+6. outputXML
+7. densityStart
+8. roughnessLambdaStart
+9. sectionPressureFL_start
+10. sectionPressureRL_start
 
 
 ## Structure of the Network 
@@ -25,13 +37,40 @@ The exporter exports the following files:
 
 ### Nodes
 
+* ID
+* Benennung
+* x_m
+* y_m
+* z_m
+
 
 
 
 ### Edges
 
+* ID
+* Benennung
+* Typ
+* von
+* bis
+* von_Benennung
+* bis_Benennung
+* Laenge_m
+* d_i
+* s_1
+* s_2
+* Lambda_1
+* Lambda_2
+* Alpha_a
+* Alpha_i
+* n_k
+* Beta_k
+* v_k
+* Zeta
+* Anteil
+
 
 ## ValueField
-
+Each node needs a value field with exactly one column. If there is more columns in a reference ValueField for a node, the first column will be exported. 
 
 
