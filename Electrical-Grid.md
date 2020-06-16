@@ -52,8 +52,8 @@ In the following the different kind of nodes (bold name) in the elctrical grid w
 
  **Objekt**
 These are the loads in the electrical grid.  Exporter exports the load values of the nodes in an aggreageted form, meaning that if there is more nodes with "Lasptprofil" parameter, in a network or in a subnetwork, the values of those nodes will be aggregated. Aggregation happens with a weight factor "Anteil", which has to be added to the incoming edge of the node. 
-***
-required parameter: 
+
+_required parameter: _
 * Lastprofil - parameter representing the load profile of the “Objekt” node
 * Nodes with a parameter "Latprofil" have to have an incoming edge with "Anteil" parameter 
 
@@ -63,12 +63,12 @@ A technical node, which serve the start node of edges going to "Objekt"(s) with 
 ***
 **Trafo**
 ""
-required parameter: 
+_required parameter: _
 * Nennleistung_VA (if there is no parameter Nennleistung_VA, the exporter exports 0) 
 ***
 **Umspannwerk**
 ""
-required parameter: 
+_required parameter: _
 * Einspeisung -  "" 
 ***
 **Station**
@@ -99,10 +99,13 @@ Edges are serving as connection (cables) in the electrical grid with different p
 
 ***
 **Anschluss** -
+_required parameter: _
 ***
 **Leitung** - 
+_required parameter: _
 ***
 **Zuordnung** -
+_required parameter: _
 ***
 
 ## ValueField
