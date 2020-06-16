@@ -54,7 +54,7 @@ required parameter:
 * Lastprofil - parameter representing the load profile of the “Objekt” node
 * Nodes with a parameter "Latprofil" have to have an incoming edge with "Anteil" parameter 
 
-**Summenlastprofil**
+***Summenlastprofil***
 A technical node, which serve the start node of edges going to "Objekt"(s) with the "Anteil" parameter.
 
 ### **Trafo**
