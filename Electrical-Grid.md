@@ -40,7 +40,7 @@ In the network nodes represent the loads in the electricl grid. The exporter exp
 
 Beside the load nodes the exporter also export all existing node of the network with the following properties:
 
-* ID - Uniq identifier 
+* ID - Unique identifier 
 * name - The name of the node
 * Type  - Type of the node
 * position (x, y, z) - Position of the node
@@ -53,18 +53,20 @@ Beside the load nodes the exporter also export all existing node of the network 
 
 ### Edges
 
-* ID
-* name
-* Type 
-* von 
-* bis
-* von_Benennung
-* bis_Benennung
-* Nennquerschnitt_mm2
-* Laenge_m
-* Kabeltyp_1_Cu_2_Al
-* Zustand 
-* Anteil
+Edges are serving as connection (cables) in the electrical grid with differnet properties: 
+
+* ID - Unique identifier 
+* name - The name of the node
+* Type - Type of the node
+* von - Start node´s ID 
+* bis - End node´s ID
+* von_Benennung - Start node´s name
+* bis_Benennung - End node´s name 
+* Nennquerschnitt_mm2 - Nominal cross section in mm
+* Laenge_m - Length in meter
+* Kabeltyp_1_Cu_2_Al - Type of the cable
+* Zustand - ""
+* Anteil - ""
 
 
 ## ValueField
