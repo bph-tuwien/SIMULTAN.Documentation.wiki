@@ -86,7 +86,7 @@ Der Boden hat die Referenzlinie auf der Innen Gebäudeseite (Fußboden Oberkante
 - im Assign Component Feld den gewünschten Raum wählen
 
 
-#Bibliothek von einem anderen Projekt exportieren und ins neue Projekte importieren
+# Bibliothek von einem anderen Projekt exportieren und ins neue Projekte importieren
 Man kann entweder die Aufbauten einzeln oder mehrere gleichzeitig exportieren. Es werden alle exportierten Komponenten zusammen gelegt in eine Liste. 
 Man muss danach also ein bisschen aufräumen. 
 Tipp: Listen vorbereiten, welche nur Materiale beinhaltet soll. 
