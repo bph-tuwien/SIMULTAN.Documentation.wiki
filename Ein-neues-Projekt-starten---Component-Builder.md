@@ -1,3 +1,20 @@
+Layerstruktur vorbereiten um einen guten Überblick zu schaffen:
+Beispiel: 
+1. Bibliothek
+1.1. Materialbibiliothek
+1.2. Aufbautenbibilothek
+2. Gebäude
+2.1. Aufbauten
+2.2. Aufbautenzuweisungen
+2.3. Raumliste
+2.3.1. Erdgeschoß
+2.3.2. Obergeschoß 1
+2.3.3. Obergeschoß 2
+2.4. Energieeinkauf
+2.5. Nutzung
+2.6. TGA - Technische Gebäude Ausstattung
+usw.
+
 
 
 # Material erstellen
