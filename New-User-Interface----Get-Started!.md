@@ -1,6 +1,11 @@
+### Download und Installation
+Nach dem Download vom gezippten Ordner mit rechter Maustaste die Eigenschaften Ordner öffnen und bei "Zulassen, dass diese Datei Inhalte zusätzlich zu Dateieigenschaften indiziert werden" ein Hackerl setzen. 
+Danach den Ordner extrahieren.
+Nun kann im Ornder der Simultan Component Builder problemlos geöffnet werden.
+
 
 ### Start
-Nach dem Start von Simultan öffnet sich ein Fenster indem man entscheiden kann
+Nach dem Start vom Simultan Component Builder (Component Manager) öffnet sich ein Fenster indem man entscheiden kann
 -	ein neues Projekt zu starten 
 -	oder ein bereits bestehendes Projekt zu öffnen
 
