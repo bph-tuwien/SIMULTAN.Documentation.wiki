@@ -2,7 +2,7 @@
 
 New UI
 - [[First steps|New-User-Interface----Get-Started!]]
-- [[Neues Projekt|ein-neues-Projekt-starten]]
+- [[Neues Projekt|Ein-neues-Projekt-starten---Component-Builder]]
 - [[Short Cuts|Short-Cuts-Geometry-View]]
 
 
