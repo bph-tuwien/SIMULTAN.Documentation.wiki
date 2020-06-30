@@ -2,7 +2,7 @@
 
 New UI
 - [[First steps|New-User-Interface----Get-Started!]]
-- [[in-ein-neues-Projekt-starten]]
+- [[Neues Projekt|in-ein-neues-Projekt-starten]]
 
 
 Old UI
