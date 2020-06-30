@@ -72,7 +72,7 @@ Der Boden hat die Referenzlinie auf der Innen Gebäudeseite (Fußboden Oberkante
 - Im Assign Component Feld die gewünschte Aufbauzuweisung wählen 
 
 
-#Räume erstellen
+# Räume erstellen
 - Eine neue Komponente anlegen 
 - Im Property Editor bei Slot „Geometry Volumes“ auswählen
 - Bei Geometry Relation „Attaches to a geometry Volume“ auswählen 
