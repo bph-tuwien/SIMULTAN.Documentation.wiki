@@ -10,7 +10,7 @@ neue Komponente anlegen (Headnavigationsfeld „Components“ unter „Add Compo
 - Im Property Editor bei Slot „Material“ auswählen
 
 
-_ wichtige Einstellungen zum neuen Material_
+_wichtige Einstellungen zum neuen Material_
 - Material haben Parameter wie Dichte, Leitfähigkeit und müssen angelegt werden
 - um diesen Schritt zu erleichtern gibt es ein vorhandenes Material
 - daraus kopiert man die Parameter in das neu angelegte Material 
