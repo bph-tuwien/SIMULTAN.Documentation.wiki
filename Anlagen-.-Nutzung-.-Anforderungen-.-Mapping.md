@@ -33,4 +33,12 @@ Es können alle Value Fields wie z.B. die berechneten Lastprofile (wie z.B. Stro
 -Value Field auswählen und „Export to CSV“ auswählen
 
 
+### Mapping für Simulationstools / LCC Berechnung
+
+Wie im vorigen Abschnitt kann auch für die Lebenszykluskostenberechnung ein externes Simulationstool angesprochen werden. Hier wird die Simulation anhand einem sehr einfachen rudimentären LCC Excel Tool gezeigt.
+-Mit den aus der thermischen Simulation erhaltenen Parametern das LCC-Analysetool anstoßen
+-Tool auswählen
+-Entsprechend Mapping Regeln zu analysierende Komponenten auswählen
+-Simulation starten
+-In die Komponente LCC und Baukosten werden die Ergebnisse in das Modell zurückgespielt und mit den Grenzwerten verglichen
 
