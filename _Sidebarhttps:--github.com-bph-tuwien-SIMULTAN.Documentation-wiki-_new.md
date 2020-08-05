@@ -5,6 +5,7 @@ New UI
 - [[Neues Projekt|Ein-neues-Projekt-starten---Component-Builder]]
 - [[Short Cuts|Short-Cuts-Geometry-Viewer]]
 - [[Anlagen . Nutzung . Anforderungen . Mapping]]
+- [[Netzanalyse|Visualisierungstool Netze Grid Viewer]]
 
 
 Old UI
