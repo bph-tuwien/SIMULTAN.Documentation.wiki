@@ -7,9 +7,9 @@ Beispiel:
 - 2.1. Aufbauten
 - 2.2. Aufbautenzuweisungen
 - 2.3. Raumliste
--- 2.3.1. Erdgeschoß
--- 2.3.2. Obergeschoß 1
--- 2.3.3. Obergeschoß 2
+- - 2.3.1. Erdgeschoß
+- - 2.3.2. Obergeschoß 1
+- - 2.3.3. Obergeschoß 2
 - 2.4. Energieeinkauf
 - 2.5. Nutzung
 - 2.6. TGA - Technische Gebäude Ausstattung
