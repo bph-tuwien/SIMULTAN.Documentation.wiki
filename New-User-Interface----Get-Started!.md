@@ -86,14 +86,14 @@ kann auch erreicht werden unter „User List“ in der Toolbar direkt unter der 
        Simgeo-Dateien (Zeichen-Dateien) für den Geometry Viewer oder imortierte Excelldateien etc.
 
 - „Optionen“ sind weitere Einstellungen wie: 
-* „Environment“ / Umgebung:
--- Visual Color Theme / farbliches Layout der Software (Dark & Orchid, Dark & Orange, Light & Blue)
--- Sprache: Englisch und Deutsch (Deutsch wurde noch nicht übersetzt, deswegen sind auch hier die  
+  → „Environment“ / Umgebung:
+  *  Visual Color Theme / farbliches Layout der Software (Dark & Orchid, Dark & Orange, Light & Blue)
+  * Sprache: Englisch und Deutsch (Deutsch wurde noch nicht übersetzt, deswegen sind auch hier die  
         meisten Begriffe auf Englisch)
--- Updates: bei dieser Option, kann man auf eine vorige Version umsteigen um zum Beispiel zu 
+  * Updates: bei dieser Option, kann man auf eine vorige Version umsteigen um zum Beispiel zu 
         schauen, ob durch ein Update ein Fehler verursacht wurde und in einer alten Version nicht 
         vorkommt
-   * „Clear Settings“
+   → „Clear Settings“
      -- Clear Setting, Reset Layout und Clear Credentials: setzt alle vorigen Einstellung zurück. 
      -- Ist nötig, wenn man am Gerät mit der alten Simultan Version gearbeitet hat.
 
