@@ -23,7 +23,7 @@ Um diesen Schritt zu erleichtern gibt es ein bereits vorhandenes Material welche
 **→ linke Maustaste & <kbd>Strg</kbd>-Taste (KOPIEREN)**
 
 Oder Selbst erstellen eines Material 
-neue Komponente anlegen (Headnavigationsfeld „Components“ unter „Add Component“ --> danach im Property Editor (Einstellungen der Eigenschaften) bearbeiten 
+neue Komponente anlegen (Headnavigationsfeld „Components“ unter „Add Component“ → danach im Property Editor (Einstellungen der Eigenschaften) bearbeiten 
 - Eine neue Komponente anlegen 
 - Im Property Editor bei Slot „Material“ auswählen
 
