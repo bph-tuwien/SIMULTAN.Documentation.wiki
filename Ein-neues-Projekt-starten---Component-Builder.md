@@ -1,8 +1,8 @@
 Layerstruktur vorbereiten um einen guten Überblick zu schaffen:
 Beispiel: 
 1. Bibliothek
-1.1. Materialbibiliothek
-1.2. Aufbautenbibilothek
+* 1.1. Materialbibiliothek
+* 1.2. Aufbautenbibilothek
 2. Gebäude
 2.1. Aufbauten
 2.2. Aufbautenzuweisungen
