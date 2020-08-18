@@ -109,17 +109,15 @@ Z.B.: Ebenen-Struktur einer Komponente
 
 - Wandaufbau (Komponente)
 * * Schicht 1 (Komponente)
-
-→ Dicke (Parameter)
-→ Rohdichte (Parameter)
-→ Wärmeleitzahl (Parameter)
-→ Ect.
+* _Dicke (Parameter)_
+* _Rohdichte (Parameter)_
+* _Wärmeleitzahl (Parameter)_
+* _Ect._
 * * Schicht 2 (Komponente)
-
-→ Dicke (Parameter)
-→ Rohdichte (Parameter)
-→ Wärmeleitzahl (Parameter)
-→ Ect.
+* _Dicke (Parameter)_
+* _Rohdichte (Parameter)_
+* _Wärmeleitzahl (Parameter)_
+* _Ect._
 * * Schicht 3…ect (Komponente)
 ...
 
