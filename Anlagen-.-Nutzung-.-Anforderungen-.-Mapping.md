@@ -6,7 +6,7 @@
 - Neue Funktion entsprechend gewünschten Profil anlegen
 - X- und y-Achse skalieren (auf Achse zum Bearbeiten klicken) und Graphen zeichnen (Rechtsklick in das Funktionsfeld
 - Funktion als Tabelle exportieren
-- Mit Value Field des Parameters Profil verknüpfen (Tabelle per Drag&Drop in das Value-Feld des Parameters ziehen)
+- Mit Value Field des Parameters Profil verknüpfen (Tabelle via Drag&Drop in das Value-Field des Parameters ziehen)
 - Gleichung für Lastgang erstellen und berechnen lassen
 
 
@@ -21,16 +21,16 @@
 
 ### Mapping für Simulationstools / Thermische Simulation
 
-Um gewisse Simulationen und Berechnung durchzuführen können andere Tools angesprochen werden. Seitens des Forschungsbereichs wird das eigens entwickelte TopPhiCO2 Excel-Tool für eine thermische Simulation verwendet.
+Um gewisse Simulationen und Berechnung durchzuführen, können andere Tools angesprochen werden. Seitens des Forschungsbereichs wird das eigens entwickelte TopPhiCO2-Excel-Tool für eine thermische Simulation verwendet.
 
 - Im Reiter Tools das entsprechende Tool auswählen
 - Zuzuweisende Komponente auswählen und auf „Assign Components“ klicken
 - Gewünschte Regeln im Dropdown Menü den Input Parametern zuweisen
 - Mapping Regeln können mit der Funktion „Edit selected tool“ angepasst werden. Hier können sowohl Input, als auch Output Regeln definiert werden
-- Ergebnisse der thermischen Simulation werden laut Output-Regeln in die gewählten Parameter gespielt und mit den vordefinierten Grenzwerten verglichen. Überschrittene Grenzwerte werden visuell (rot) gekennzeichnet
+- Ergebnisse der thermischen Simulation werden laut Output-Regeln in die ausgewählten Parameter gespielt und mit den vordefinierten Grenzwerten verglichen. Überschrittene Grenzwerte werden visuell (rot) gekennzeichnet
 
-Es können alle Value Fields wie z.B. die berechneten Lastprofile (wie z.B. Strom, Kälte) exportiert werden um z.B. in anderen Projekten importiert und genutzt zu werden.
-- Value Field auswählen und „Export to CSV“ auswählen
+Es können alle Value Fields wie z.B. die berechneten Lastprofile (z.B. Strom, Kälte) exportiert werden um z.B. in anderen Projekten importiert und genutzt zu werden.
+- Value Fields auswählen und „Export to CSV“ auswählen
 
 
 ### Mapping für Simulationstools / LCC Berechnung
