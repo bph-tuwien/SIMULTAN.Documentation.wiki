@@ -5,14 +5,14 @@
 
 **# GEOMETRY VIEWER**
 
-* Speichern: >Strg< + >s<
+* Speichern: <kbd>Strg</kbd> + >s<
 * verschieben: >g<
 * verbinden: >c<
 * extrudieren: >e<
-* kopieren: >Strg< + >c<
-* einfügen: >Strg< + >v<
-* Schritt zurück: >Strg< + >z<
-* Schritt vorwärts: >Strg< + >y<
+* kopieren: <kbd>Strg</kbd> + >c<
+* einfügen: <kbd>Strg</kbd> + >v<
+* Schritt zurück: <kbd>Strg</kbd> + >z<
+* Schritt vorwärts: <kbd>Strg</kbd> + >y<
 * Rotieren, drehen: >r<
 * Koordinatensystem wechseln: #
 * Bestätigen: >Enter<
