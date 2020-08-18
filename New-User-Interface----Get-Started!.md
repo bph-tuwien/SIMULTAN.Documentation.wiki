@@ -121,6 +121,6 @@ Z.B.: Ebenen-Struktur einer Komponente
 * Schicht 3…ect (Komponente)
 ...
 
-rechts im Property Editor werden Einstellungen für diese Komponente bearbeiten
+rechts im Property Editor werden Einstellungen für diese Komponenten bearbeiten
 - Name, Funktion (Slot) der Komponente 
 - Bezug zur Geometrie (Geometry Relation) (flächenbezogen, volumenbezogen, begrenzend, etc.)
