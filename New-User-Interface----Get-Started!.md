@@ -109,17 +109,17 @@ Z.B.: Ebenen-Struktur einer Komponente
 
 - Wandaufbau (Komponente)
 
-* Schicht 1 (Komponente)
-* * Dicke (Parameter)
-* * Rohdichte (Parameter)
-* * Wärmeleitzahl (Parameter)
-* * Ect.
-* Schicht 2 (Komponente)
-* * Dicke (Parameter)
-* * Rohdichte (Parameter)
-* * Wärmeleitzahl (Parameter)
-* * Ect.
-* Schicht 3…ect (Komponente)
+* * Schicht 1 (Komponente)
+→ Dicke (Parameter)
+→ Rohdichte (Parameter)
+→ Wärmeleitzahl (Parameter)
+→ Ect.
+* * Schicht 2 (Komponente)
+→ Dicke (Parameter)
+→ Rohdichte (Parameter)
+→ Wärmeleitzahl (Parameter)
+→ Ect.
+* * Schicht 3…ect (Komponente)
 ...
 
 rechts im Property Editor werden Einstellungen für diese Komponente bearbeiten
