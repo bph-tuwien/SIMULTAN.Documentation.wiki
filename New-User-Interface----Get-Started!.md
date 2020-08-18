@@ -108,13 +108,14 @@ Eine Komponente kann als eine beliebige Funktion (Slot) definiert werden (Elemen
 Z.B.: Ebenen-Struktur einer Komponente
 
 - Wandaufbau (Komponente)
-
 * * Schicht 1 (Komponente)
+
 → Dicke (Parameter)
 → Rohdichte (Parameter)
 → Wärmeleitzahl (Parameter)
 → Ect.
 * * Schicht 2 (Komponente)
+
 → Dicke (Parameter)
 → Rohdichte (Parameter)
 → Wärmeleitzahl (Parameter)
