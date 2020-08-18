@@ -3,7 +3,7 @@
 New UI
 - [[First steps|New-User-Interface----Get-Started!]]
 - [[Neues Projekt|Ein-neues-Projekt-starten---Component-Builder]]
-- [[Short Cuts im Geometry Viewer|Short-Cuts-Geometry-Viewer]]
+- [[Short Cuts |Short-Cuts]]
 - [[Anlagen . Nutzung . Anforderungen . Mapping]]
 - [[Netzanalyse]]
 
