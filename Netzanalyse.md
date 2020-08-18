@@ -13,18 +13,18 @@ Kühllastprofil importieren: Value Fields → Import CSV
 Lastprofil mit dem Objekt verknüpfen, indem dem Objekt ein Parameter hinzugefügt wird und mit Set Value Field die importiere Lastprofiltabelle ausgewählt wird
 
 ### Verbraucher im Netz hinzufügen und verorten
--Verbraucher im Netz hinzufügen: Dazu den Reiter Networks auswählen --> Kaeltenetz --> Rechtsklick Edit Network --> Es öffnet sich die logische Sicht des Netzwerks
--Verbraucher im Netz hinzufügen bei der Leitung, wo das Objekt drangehängt wird
---> Rechtsklick auf Verbraucher „Open subnetwork“
+- Verbraucher im Netz hinzufügen: Dazu den Reiter Networks auswählen → Kaeltenetz → Rechtsklick Edit Network → Es öffnet sich die logische Sicht des Netzwerks
+- Verbraucher im Netz hinzufügen bei der Leitung, wo das Objekt dran gehängt wird
+→ Rechtsklick auf Verbraucher „Open subnetwork“
 
--Verbraucher „Logistikhalle hinzufügen
+- Verbraucher „Logistikhalle hinzufügen
 Plus auswählen und in die Zeichenfläche klicken
--Verbindung hinzufügen
-Plus Kante auswählen --> Knoten, die verbunden werden sollen, anklicken
--Zuordnung der logischen Komponenten zu der neu erstellten Kante und dem neu erstellten Knoten per Drag & Drop
--Gleiches für die Anschlusskante wiederholen
--Simgeo File öffnen und den Knoten an die richtige geographische Verortung setzen
--Fertiges Netz wie zuvor exportieren und simulieren (siehe Abschnitt 8) und Ergebnisvisualisierung anschauen
+- Verbindung hinzufügen
+Plus Kante auswählen → Knoten, die verbunden werden sollen, anklicken
+- Zuordnung der logischen Komponenten zu der neu erstellten Kante und dem neu erstellten Knoten per Drag & Drop
+- Gleiches für die Anschlusskante wiederholen
+- Simgeo File öffnen und den Knoten an die richtige geographische Verortung setzen
+- Fertiges Netz wie zuvor exportieren und simulieren (siehe Abschnitt 8) und Ergebnisvisualisierung anschauen
 
 
 ### Stromnetz
