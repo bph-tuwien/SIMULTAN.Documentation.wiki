@@ -1,7 +1,7 @@
 ### Kältenetz 
 Nach der Modellierung des einzelnen Objektes und Simulation seiner Lastgänge und LCC Kosten wird zur Netzanalyse gewechselt. Dazu wird das eigene Netzprojekt gestartet. Hier wird zuerst einmal das Kältenetz geöffnet. 
-Dieses Netz kann mit Hilfe einer externen Simulation bzgl. Auslastung analysiert werden. Hierzu werden die von der externen Simulation benötigten Werte (Components --> SimulationParameters, ValueFields --> ChillerChi, CollectorTemp, TemperatureIncrease, Networks → Kaeltenetz) markiert.
-Dann unter Tools --> Export Cooling System auswählen und einen Ordner für den Export auswählen
+Dieses Netz kann mit Hilfe einer externen Simulation bzgl. Auslastung analysiert werden. Hierzu werden die von der externen Simulation benötigten Werte (Components → SimulationParameters, ValueFields → ChillerChi, CollectorTemp, TemperatureIncrease, Networks → Kältenetz) markiert.
+Dann unter Tools → Export Cooling System auswählen und einen Ordner für den Export auswählen
 
 
 ### Objekt als Komponente hinzufügen
