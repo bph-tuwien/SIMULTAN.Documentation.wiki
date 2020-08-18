@@ -109,10 +109,10 @@ Z.B.: Ebenen-Struktur einer Komponente
 
 **Wandaufbau (Komponente)**
 * Schicht 1 (Komponente)
-   _Dicke (Parameter)_
-   _Rohdichte (Parameter)_
-   _Wärmeleitzahl (Parameter)_
-   _Ect._
+  * _Dicke (Parameter)_
+  * _Rohdichte (Parameter)_
+  * _Wärmeleitzahl (Parameter)_
+  * _Ect._
 * Schicht 2 (Komponente)
   * _Dicke (Parameter)_
   * _Rohdichte (Parameter)_
