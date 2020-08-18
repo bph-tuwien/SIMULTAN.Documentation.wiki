@@ -104,18 +104,30 @@ kann auch erreicht werden unter „User List“ in der Toolbar direkt unter der 
 _add Component_  neue Komponenten hinzufügen 
 Eine Komponente kann als eine beliebige Funktion (Slot) definiert werden (Element, Liste, Rechnung, Material, Geometrisches Objekt, Heizung, etc.). Komponenten können Subkomponenten und Parameter besitzen.
 Z.B.: Ebenen-Struktur einer Komponente
-1. Wandaufbau (Komponente)
-1. 1. Schicht 1 (Komponente)
-1. 1. 1. Dicke (Parameter)
-1. 1. 2. Rohdichte (Parameter)
-1. 1. 3. Wärmeleitzahl (Parameter)
-1. 1. 4. Ect.
-1. 2. Schicht 2 (Komponente)
-1. 2. 1. Dicke (Parameter)
-1. 2. 2. Rohdichte (Parameter)
-1. 2. 3. Wärmeleitzahl (Parameter)
-1. 2. 4. Ect.
-1. 3. Schicht 3…ect (Komponente)
+* Wandaufbau (Komponente)
+* * Schicht 1 (Komponente)
+* * * Dicke (Parameter)
+* * * Rohdichte (Parameter)
+* * * Wärmeleitzahl (Parameter)
+* * * Ect.
+* * Schicht 2 (Komponente)
+* * * Dicke (Parameter)
+* * * Rohdichte (Parameter)
+* * * Wärmeleitzahl (Parameter)
+* * * Ect.
+* * Schicht 3…ect (Komponente)
+* Wandaufbau (Komponente)
+* * Schicht 1 (Komponente)
+* * * Dicke (Parameter)
+* * * Rohdichte (Parameter)
+* * * Wärmeleitzahl (Parameter)
+* * * Ect.
+* * Schicht 2 (Komponente)
+* * * Dicke (Parameter)
+* * * Rohdichte (Parameter)
+* * * Wärmeleitzahl (Parameter)
+* * * Ect.
+* * Schicht 3…ect (Komponente)
 ...
 
 rechts im Property Editor werden Einstellungen für diese Komponente bearbeiten
