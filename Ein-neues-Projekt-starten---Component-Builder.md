@@ -32,7 +32,7 @@ _wichtige Einstellungen zum neuen Material_
 - Material haben Parameter wie Dichte, Leitfähigkeit und müssen angelegt werden
 - um diesen Schritt zu erleichtern gibt es ein vorhandenes Material
 - daraus kopiert man die Parameter in das neu angelegte Material 
-- Kopieren: <kbd>Strg</kbd> + linke Maustaste --> drag and drop
+- Kopieren: <kbd>Strg</kbd> + linke Maustaste → drag and drop
 - Links in der Liste oder im Property Editor werden Parameter geändert
 - Im Property Editor `Source` auf "User Input" stellen und materialbezogenen Werte eingeben
 
@@ -40,7 +40,7 @@ _wichtige Einstellungen zum neuen Material_
 Schichten haben eine Referenz zu einem bestimmten Material 
 - Eine neue Komponente anlegen 
 - Im Property Editor bei Slot „Layer“ auswählen
-- Referenz erstellen: <kbd>Alt</kbd> + linke Maustaste --> drag and drop
+- Referenz erstellen: <kbd>Alt</kbd> + linke Maustaste → drag and drop
 - Wert als „aus Referenz“ definieren (werden automatisch von Material übernommen)
 - Rechnung für R Widerstand erstellen = d/λ
 - Dicke und Lage müssen „Input“ bleiben und manuell eingegeben werden
@@ -49,7 +49,7 @@ Schichten haben eine Referenz zu einem bestimmten Material
 Wandaufbauen bestehen aus Schichten 
 - Eine neue Komponente anlegen 
 - Im Property Editor bei Slot „Composite“ auswählen
-- Die Schichten werden hinein gezogen nur linke Maustaste --> drag and drop
+- Die Schichten werden hinein gezogen nur linke Maustaste → drag and drop
 - Rechnung erstellen für Gesamtdicke = d1+d2+d3+d3+usw
 
 
@@ -59,7 +59,7 @@ Wandaufbauen bestehen aus Schichten
 - im Navigationsfeld „Components“ „Add Calculation“ anklicken
 - rechts im Property Editor bei „Expression“ eine Rechnung mit Variablen eingeben
 - Variablen erscheinen direkt darunter 
-- Parameter mit linke Maustaste  drag and drop ins Variabel Feld ziehen
+- Parameter mit linke Maustaste → drag and drop ins Variabel Feld ziehen
 
 
 # Aufbautenzuweisung
@@ -81,7 +81,7 @@ Der Boden hat die Referenzlinie auf der Innen Gebäudeseite (Fußboden Oberkante
 
 # Aufbauten (Aufbautenzuweisungen) im GeometryViewer Flächen zuweisen 
 - Vergewisserung, dass alle Aufbauten bei einer Aufbautenzuweisung referenziert wurden 
-- Aufbautenzuweisungen werden zum Zuweisen von Flächen benutzt --> nicht die Aufbauten direkt
+- Aufbautenzuweisungen werden zum Zuweisen von Flächen benutzt → nicht die Aufbauten direkt
 - Komponenten der Aufbautenzuweisung muss im Property Editor bei Geometry Relation „Attaches to a Geometry Face“ ausgewählt haben
 - die simgeo-Datei öffnen 
 - Fläche(n) auswählen welche einem bestimmten Aufbau (in diesem Fall AW01) zugewiesen werden sollen
@@ -108,4 +108,4 @@ Bibliothek von einem anderen Projekt exportieren und ins neue Projekte importier
 Man kann entweder die Aufbauten einzeln oder mehrere gleichzeitig exportieren. Es werden alle exportierten Komponenten zusammen gelegt in eine Liste. 
 Man muss danach also ein bisschen aufräumen. 
 Tipp: Listen vorbereiten, welche nur Materiale beinhaltet soll. 
-Da Aufbauten aus anderen Projekten referenziert werden auch Flächen, ist nun ein großes rotes X zu sehen im neuen Projekt. Um diese Verbindung zu lösen, Rechtsklick aufs X und auf „Remove missing Geo-References“ und im aufgehenden Feld auch „yes“ gehen.
+Da Aufbauten aus anderen Projekten referenziert werden auch Flächen, ist nun ein großes rotes X zu sehen im neuen Projekt. Um diese Verbindung zu lösen, Rechtsklick aufs `X` und auf „Remove missing Geo-References“ und im aufgehenden Feld auch „yes“ gehen.
