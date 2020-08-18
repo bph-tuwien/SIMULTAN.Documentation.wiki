@@ -104,7 +104,7 @@ kann auch erreicht werden unter „User List“ in der Toolbar direkt unter der 
 _add Component_  neue Komponenten hinzufügen 
 Eine Komponente kann als eine beliebige Funktion (Slot) definiert werden (Element, Liste, Rechnung, Material, Geometrisches Objekt, Heizung, etc.). Komponenten können Subkomponenten und Parameter besitzen.
 Z.B.: Ebenen-Struktur einer Komponente
-* Wandaufbau (Komponente)
+- Wandaufbau (Komponente)
 * * Schicht 1 (Komponente)
 * * * Dicke (Parameter)
 * * * Rohdichte (Parameter)
