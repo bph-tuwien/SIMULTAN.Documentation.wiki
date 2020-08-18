@@ -32,7 +32,7 @@ _wichtige Einstellungen zum neuen Material_
 - Material haben Parameter wie Dichte, Leitfähigkeit und müssen angelegt werden
 - um diesen Schritt zu erleichtern gibt es ein vorhandenes Material
 - daraus kopiert man die Parameter in das neu angelegte Material 
-- Kopieren: „Strg“ + linke Maustaste --> drag and drop
+- Kopieren: <kbd>Strg</kbd> + linke Maustaste --> drag and drop
 - Links in der Liste oder im Property Editor werden Parameter geändert
 - Wert als „Input“ definieren und materialbezogenen Werte eingeben
 
@@ -41,7 +41,7 @@ _wichtige Einstellungen zum neuen Material_
 Schichten haben eine Referenz zu einem bestimmten Material 
 - Eine neue Komponente anlegen 
 - Im Property Editor bei Slot „Layer“ auswählen
-- Referenz erstellen: „Alt“ + linke Maustaste --> drag and drop
+- Referenz erstellen: <kbd>Alt</kbd> + linke Maustaste --> drag and drop
 - Wert als „aus Referenz“ definieren (werden automatisch von Material übernommen)
 - Rechnung für R Widerstand erstellen = d/λ
 - Dicke und Lage müssen „Input“ bleiben und manuell eingegeben werden
