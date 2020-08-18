@@ -1,6 +1,10 @@
 **# COMPONENT MANAGER**
 
-* 
+* kopieren: <kbd>Strg</kbd> + linke Maustaste (Drag & Drop)
+* verlinken: <kbd>Alt</kbd> + linke Maustaste (Drag & Drop)
+* verschieben: linke Maustaste (Drag & Drop)
+* mehrere auswählen: <kbd>Strg</kbd> + linke Mausklicks
+* mehrere auswählen und die zwischen der den angeklickten Feldern: <kbd>Shift</kbd> + linke Mausklick
 
 
 **# GEOMETRY VIEWER**
