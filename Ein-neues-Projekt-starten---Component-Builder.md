@@ -67,6 +67,9 @@ Da in einem Projekt mehrere Simgeodateien abgelegt werden können und auch Aufba
 Es werden Komponenten erstellt die als Referenz einen Aufbau haben und zusätzlich einen Parameter Gesamtdicke.
 Komponenten der Aufbautenzuweisung muss im Property Editor bei Geometry Relation „Attaches to a Geometry Face“ ausgewählt haben
 
+![Aufbauzuweisung](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/attaches%20to%20a%20geometry%20face%20(2).png)
+![attaches to faces](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/attaches%20to%20a%20geometry%20face%20(3)_LI.jpg)
+
 Zuweisung wie unten erklärt durchführen!
 Danach:
 Es werden automatisch din und dout kreiert welche die Wanddicke im Geometry Viewer anzeigen. 
@@ -87,6 +90,10 @@ Der Boden hat die Referenzlinie auf der Innen Gebäudeseite (Fußboden Oberkante
 - Fläche(n) auswählen welche einem bestimmten Aufbau (in diesem Fall AW01) zugewiesen werden sollen
 - im Property Editor den Button mit den 3 Punkten unter „No components“ drücken
 - Im Assign Component Feld die gewünschte Aufbauzuweisung wählen 
+
+![No Component /click to assign](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/3%20punkte_face.jpg)
+![assign wall](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/assign%20component.png)
+
 
 
 # Räume erstellen
