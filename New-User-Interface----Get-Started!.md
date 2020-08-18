@@ -86,6 +86,7 @@ kann auch erreicht werden unter „User List“ in der Toolbar direkt unter der 
        Simgeo-Dateien (Zeichen-Dateien) für den Geometry Viewer oder imortierte Excelldateien etc.
 
 - „Optionen“ sind weitere Einstellungen wie: 
+
   → „Environment“ / Umgebung:
   *  Visual Color Theme / farbliches Layout der Software (Dark & Orchid, Dark & Orange, Light & Blue)
   * Sprache: Englisch und Deutsch (Deutsch wurde noch nicht übersetzt, deswegen sind auch hier die  
