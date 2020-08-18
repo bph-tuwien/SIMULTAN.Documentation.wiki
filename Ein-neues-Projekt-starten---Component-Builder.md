@@ -34,7 +34,7 @@ _wichtige Einstellungen zum neuen Material_
 - daraus kopiert man die Parameter in das neu angelegte Material 
 - Kopieren: <kbd>Strg</kbd> + linke Maustaste --> drag and drop
 - Links in der Liste oder im Property Editor werden Parameter geändert
-- Im Property Editor Source auf "User Input" stellen und materialbezogenen Werte eingeben
+- Im Property Editor `Source` auf "User Input" stellen und materialbezogenen Werte eingeben
 
 # Schicht erstellen
 Schichten haben eine Referenz zu einem bestimmten Material 
