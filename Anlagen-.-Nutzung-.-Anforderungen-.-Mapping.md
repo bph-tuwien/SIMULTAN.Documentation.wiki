@@ -2,12 +2,32 @@
 
 - Komponente anlegen und beschriften
 - Parameter Lastgang, Profil und Stromverbrauch anlegen
+
+![Anlagen1](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/Anlagen1.png)
+
 - In Reiter „Value Fields“ ein neues Function Field zeichnen
+
+![Anlagen2](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/Anlagen2.png)
+
 - Neue Funktion entsprechend gewünschten Profil anlegen
-- X- und y-Achse skalieren (auf Achse zum Bearbeiten klicken) und Graphen zeichnen (Rechtsklick in das Funktionsfeld
+
+![Anlagen3](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/Anlagen3.png)
+
+- X- und y-Achse skalieren (auf Achse zum Bearbeiten klicken) und Graphen zeichnen (Rechtsklick in das Funktionsfeld)
+
+![Anlagen4](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/Anlagen4.png)
+
 - Funktion als Tabelle exportieren
+
+![Anlagen5](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/Anlagen5.png)
+
 - Mit Value Field des Parameters Profil verknüpfen (Tabelle via Drag&Drop in das Value-Field des Parameters ziehen)
+
+![Anlagen6](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/Anlagen6.png)
+
 - Gleichung für Lastgang erstellen und berechnen lassen
+
+![Anlagen7](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/Anlagen7.png)
 
 
 ### Erstellung von Anforderungen
