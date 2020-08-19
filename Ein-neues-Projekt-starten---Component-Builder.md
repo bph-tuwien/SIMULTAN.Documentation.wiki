@@ -68,7 +68,7 @@ Es werden Komponenten erstellt die als Referenz einen Aufbau haben und zusätzli
 Komponenten der Aufbautenzuweisung muss im Property Editor bei Geometry Relation „Attaches to a Geometry Face“ ausgewählt haben
 
 ![Aufbauzuweisung](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/attaches%20to%20a%20geometry%20face%20(2).png)
-![attaches to faces](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/attaches%20to%20a%20geometry%20face%20(3)_LI.jpg)
+![assign wall](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/surfaces_attaches%20to%20a%20surface.png)
 
 Zuweisung wie unten erklärt durchführen!
 Danach:
@@ -91,7 +91,7 @@ Der Boden hat die Referenzlinie auf der Innen Gebäudeseite (Fußboden Oberkante
 - im Property Editor den Button mit den 3 Punkten unter „No components“ drücken
 - Im Assign Component Feld die gewünschte Aufbauzuweisung wählen 
 
-![No Component /click to assign](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/3%20punkte_face.jpg)
+![assign wall](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/Faces%20Aufbau%20zuweisen_3%20Punkte.png)
 ![assign wall](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/assign%20component.png)
 
 
@@ -102,7 +102,7 @@ Der Boden hat die Referenzlinie auf der Innen Gebäudeseite (Fußboden Oberkante
 - Bei Geometry Relation „Attaches to a geometry Volume“ auswählen 
 
 ![volumen room](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/attaches%20to%20a%20volume.png)
-![attaches to a volume](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/volumen%20(2)_LI.jpg)
+![assign a rrrom](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/Volumes_attaches%20to%20a%20volume.png)
 
 # Räume im GeometryViewer Volumen zuweisen 
 - Komponenten der Räume in der Raumliste muss im Property Editor bei Geometry Relation „Attaches to a Geometry Volume“ ausgewählt haben
@@ -111,7 +111,7 @@ Der Boden hat die Referenzlinie auf der Innen Gebäudeseite (Fußboden Oberkante
 - im Property Editor den Button mit den 3 Punkten unter „No components“ drücken
 - im Assign Component Feld den gewünschten Raum wählen
 
-![no components assigned](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/volume%203%20punkte_LI.jpg)
+![assign a rrrom](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/Volumes%20Raum%20zuweisen_3%20Punkte.png.png)
 ![assign a rrrom](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/assign%20room.png)
 
 # Bibliothek importieren
