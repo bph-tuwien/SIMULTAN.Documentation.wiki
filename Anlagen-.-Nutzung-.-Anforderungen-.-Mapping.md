@@ -46,15 +46,24 @@
 Um gewisse Simulationen und Berechnung durchzuführen, können andere Tools angesprochen werden. Seitens des Forschungsbereichs wird das eigens entwickelte TopPhiCO2-Excel-Tool für eine thermische Simulation verwendet.
 
 - Im Reiter Tools das entsprechende Tool auswählen
-![mappingTollWaehlen](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingTollWaehlen.png)
+![mappingToolWaehlen](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingTollWaehlen.png)
 
 - Zuzuweisende Komponente auswählen und auf „Assign Components“ klicken
+![mappingAssignComponents](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingAssignComponents.png)
+
 - Gewünschte Regeln im Dropdown Menü den Input Parametern zuweisen
+![mappingInputParam](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingInputParam.png)
+
 - Mapping Regeln können mit der Funktion „Edit selected tool“ angepasst werden. Hier können sowohl Input, als auch Output Regeln definiert werden
+![mappingEditSelectedTool](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingEditSelectedTool.png)
+
 - Ergebnisse der thermischen Simulation werden laut Output-Regeln in die ausgewählten Parameter gespielt und mit den vordefinierten Grenzwerten verglichen. Überschrittene Grenzwerte werden visuell (rot) gekennzeichnet
+![mappingGrenzwerte](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingGrenzwerte.png)
+
 
 Es können alle Value Fields wie z.B. die berechneten Lastprofile (z.B. Strom, Kälte) exportiert werden um z.B. in anderen Projekten importiert und genutzt zu werden.
 - Value Fields auswählen und „Export to CSV“ auswählen
+![mappingExportCSV](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingExportCSV.png)
 
 
 ### Mapping für Simulationstools / LCC Berechnung
@@ -62,7 +71,15 @@ Es können alle Value Fields wie z.B. die berechneten Lastprofile (z.B. Strom, K
 Wie im vorigen Abschnitt kann auch für die Lebenszykluskostenberechnung ein externes Simulationstool angesprochen werden. Hier wird die Simulation anhand einem sehr einfachen rudimentären LCC Excel Tool gezeigt.
 - Mit den aus der thermischen Simulation erhaltenen Parametern das LCC-Analysetool anstoßen
 - Tool auswählen
+![lccTool](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/lccTool.png)
+
 - Entsprechend Mapping Regeln zu analysierende Komponenten auswählen
+![lccRegeln](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/lccRegeln.png)
+
 - Simulation starten
+![lccStart](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/lccStart.png)
+
 - In die Komponente LCC und Baukosten werden die Ergebnisse in das Modell zurückgespielt und mit den Grenzwerten verglichen
+![lccGrenzwerte](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/lccGrenzwerte.png)
+
 
