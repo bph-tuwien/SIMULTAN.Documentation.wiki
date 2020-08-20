@@ -80,6 +80,7 @@ Wie im vorigen Abschnitt kann auch für die Lebenszykluskostenberechnung ein ext
 ![lccStart](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/lccStart.png)
 
 - In die Komponente LCC und Baukosten werden die Ergebnisse in das Modell zurückgespielt und mit den Grenzwerten verglichen
+
 ![lccGrenzwerte](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/lccGrenzwerte.png)
 
 
