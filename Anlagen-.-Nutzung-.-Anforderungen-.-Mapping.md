@@ -46,6 +46,8 @@
 Um gewisse Simulationen und Berechnung durchzuführen, können andere Tools angesprochen werden. Seitens des Forschungsbereichs wird das eigens entwickelte TopPhiCO2-Excel-Tool für eine thermische Simulation verwendet.
 
 - Im Reiter Tools das entsprechende Tool auswählen
+![mappingTollWaehlen](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingTollWaehlen.png)
+
 - Zuzuweisende Komponente auswählen und auf „Assign Components“ klicken
 - Gewünschte Regeln im Dropdown Menü den Input Parametern zuweisen
 - Mapping Regeln können mit der Funktion „Edit selected tool“ angepasst werden. Hier können sowohl Input, als auch Output Regeln definiert werden
