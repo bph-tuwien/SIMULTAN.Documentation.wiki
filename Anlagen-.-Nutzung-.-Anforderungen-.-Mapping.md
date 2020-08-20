@@ -38,6 +38,8 @@
 - Funktion auf Export umstellen
 - Grenzwerte definieren
 
+![anforderungen](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/anforderungen.png)
+
 
 ### Mapping für Simulationstools / Thermische Simulation
 
