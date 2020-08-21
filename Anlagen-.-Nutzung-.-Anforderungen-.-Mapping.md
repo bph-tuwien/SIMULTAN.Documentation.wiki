@@ -55,21 +55,21 @@ Um gewisse Simulationen und Berechnung durchzuführen, können andere Tools ange
 
 - Gewünschte Regeln im Dropdown Menü den Input Parametern zuweisen
 
-![mappingInputParam](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingInputParam.png)
+![mappingInputParam](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingInputParam.PNG)
 
 - Mapping Regeln können mit der Funktion „Edit selected tool“ angepasst werden. Hier können sowohl Input, als auch Output Regeln definiert werden
 
-![mappingEditSelectedTool](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingEditSelectedTool.png)
+![mappingEditSelectedTool](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingEditSelectedTool.PNG)
 
 - Ergebnisse der thermischen Simulation werden laut Output-Regeln in die ausgewählten Parameter gespielt und mit den vordefinierten Grenzwerten verglichen. Überschrittene Grenzwerte werden visuell (rot) gekennzeichnet
 
-![mappingGrenzwerte](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingGrenzwerte.png)
+![mappingGrenzwerte](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingGrenzwerte.PNG)
 
 
 Es können alle Value Fields wie z.B. die berechneten Lastprofile (z.B. Strom, Kälte) exportiert werden um z.B. in anderen Projekten importiert und genutzt zu werden.
 - Value Fields auswählen und „Export to CSV“ auswählen
 
-![mappingExportCSV](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingExportCSV.png)
+![mappingExportCSV](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/mappingExportCSV.PNG)
 
 
 ### Mapping für Simulationstools / LCC Berechnung
@@ -78,18 +78,18 @@ Wie im vorigen Abschnitt kann auch für die Lebenszykluskostenberechnung ein ext
 - Mit den aus der thermischen Simulation erhaltenen Parametern das LCC-Analysetool anstoßen
 - Tool auswählen
 
-![lccTool](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/lccTool.png)
+![lccTool](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/lccTool.PNG)
 
 - Entsprechend Mapping Regeln zu analysierende Komponenten auswählen
 
-![lccRegeln](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/lccRegeln.png)
+![lccRegeln](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/lccRegeln.PNG)
 
 - Simulation starten
 
-![lccStart](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/lccStart.png)
+![lccStart](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/lccStart.PNG)
 
 - In die Komponente LCC und Baukosten werden die Ergebnisse in das Modell zurückgespielt und mit den Grenzwerten verglichen
 
-![lccGrenzwerte](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/lccGrenzwerte.png)
+![lccGrenzwerte](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/NewUI/lccGrenzwerte.PNG)
 
 
