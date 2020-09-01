@@ -8,4 +8,5 @@ Find the first steps about it under
 - [[Neues Projekt|Ein-neues-Projekt-starten---Component-Builder]]
 - [[Short Cuts|Short-Cuts]]
 - [[Anlagen . Nutzung . Anforderungen . Mapping]]
+- [[Electrical Grid Simulation|ElectricalGridSimulation]]
 - [[Netzanalyse]]
