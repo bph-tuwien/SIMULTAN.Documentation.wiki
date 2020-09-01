@@ -1,4 +1,14 @@
-# How to build an electrical grid
+# Configuration Component
+
+Stores settings for a simulation run. Has to contain exactly the following parameters:
+* `TimeStep` (Number, Range: [0, inf]): Time between consecutive steps, given in minutes
+* `CosPhi` (Double)
+* `StartTime` (Text, DateTime format: `YYYY-MM-DD HH:mm`) 
+* `EndTime` (Text, DateTime format: `YYYY-MM-DD HH:mm`)
+* `outputFolder` (Text): Path to a output folder
+* `outputXML` (Text): Path to a output file
+
+# Parts of an electrical grid
 
 ## Nodes
 
