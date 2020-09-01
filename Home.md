@@ -1,6 +1,8 @@
-﻿Welcome to the SIMULTAN.Documentation wiki!
+﻿Welcome to the SIMULTAN.Documentation Wiki!
 
-The Simultan New UI is released.
+The Simultan New UI is released! [[Download|https://proserv1.bph.tuwien.ac.at/SimultanService//api/SimultanAutoUpdate/branches/stable/versions/latest]]
+
+
 Find the first steps about it under
 - [[First steps|New-User-Interface----Get-Started!]]
 - [[Neues Projekt|Ein-neues-Projekt-starten---Component-Builder]]
