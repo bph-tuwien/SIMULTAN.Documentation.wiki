@@ -15,7 +15,7 @@ Stores settings for a simulation run. Has to contain exactly the following param
 There are 5 different types of nodes
 
 * **Verbraucher/Erzeuger**: Each of them has their own component. Components attached to this type of node have to have the following parameters:
- *  `LastProfil` (Table) which is attached to a Table ValueField with exactly one column and rows for each timestep. See [LastProfil](#LastProfil) for details about the Lastprofil ValueFields
+  *  `LastProfil` (Table) which is attached to a Table ValueField with exactly one column and rows for each timestep. See [LastProfil](#LastProfil) for details about the Lastprofil ValueFields
 * **Summenlastprofil**: Sum up the Lastprofil ValueFields of nodes connected by a Anschluss edge (see [Edges](#Edges)), weighted by the `Anteil` parameter of edges. Edges have to be drawn from Summenlastprofil to Verbraucher/Erzeuger. The component attached doesn't need any parameters.
 * **Trafo**: The name say it all. Connects to a single Summenlastprofil or Verbraucher/Erzeuger node via a Anschluss edge pointing from Trafo to the attached node. The Anteil is used to distribute the incoming load to multiple Trafos. The attached component needs the following parameters:
   *  `Nennleistung` (Double, Range [0, inf]): Rated maximum power in Watt (W)
