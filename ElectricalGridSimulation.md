@@ -21,7 +21,7 @@ There are 5 different types of nodes
   *  `Nennleistung` (Double, Range [0, inf]): Rated maximum power in Watt (W)
 * **Station**: Contains multiple Trafos connected via Zuordnung edges (going from Station to Trafo). Describes the n-1 security. In case of failure, the station will switch between the attached Trafos. The component attached to this node doesn't need any parameters.
 * **Umspannwerk**: Electrical Substation. Connects to Station nodes via Leitung edges. Parameter:
-  * Einspeisung (Either 0 or 1): Defines wether this node is a feeder (0 = no / 1 = yes)
+  * `Einspeisung` (Either 0 or 1): Defines whether this node is a feeder (0 = no / 1 = yes)
 
 ## Edges
 
