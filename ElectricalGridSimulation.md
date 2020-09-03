@@ -28,7 +28,7 @@ There are 5 different types of nodes
 * **Anschluss**: Describes which Verbraucher/Erzeuger are attached to a Summenlastprofil. Parameters:
   * `Anteil` (Double, Range: [0, 1]): Weighting factor for the Lastprofil ValueFields of a Verbraucher/Erzeuger. A value of 0 means that 0 * Lastprofil will be added to the Summenlastprofil. 1 means that 100% of the ValueField are used.
 * **Zuordnung**: Connects a Station with its Trafos. Doesn't need any parameters.
-* **Leitung**: Connects Stations with each other. The direction is unspecified and can be drawn in both directions. Leitungen have to have a geometric representation in the GeometryViewer to get their length. Parameters:
+* **Leitung**: Connects Stations with each other or Stations with an Umspannwerk. The direction is unspecified and can be drawn in both directions. Leitungen have to have a geometric representation in the GeometryViewer to get their length. Parameters:
   * `Leitungsmaterial` (Either 1 or 2): Material of the wire. 1 = Copper, 2 = Aluminium
   * `Nennquerschnitt` (Double, Range: [0, inf]): Area of the crossection of the wire in square milimeter (mm²)
   * `Zustand` (Either 0 or 1): Status of the wire. 0 means that the wire may not be used, 1 means that the wire is fine.
