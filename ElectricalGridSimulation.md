@@ -25,7 +25,7 @@ There are 5 different types of nodes
 
 ## Edges
 
-* **Anschluss**: Describes which Verbraucher/Erzeuger are attached to a Summenlastprofil. Parameters:
+* **Anschluss**: Describes which Verbraucher/Erzeuger are attached to a Summenlastprofil or which Summenlastprofil is attached to a Trafo. Parameters:
   * `Anteil` (Double, Range: [0, 1]): Weighting factor for the Lastprofil ValueFields of a Verbraucher/Erzeuger. A value of 0 means that 0 * Lastprofil will be added to the Summenlastprofil. 1 means that 100% of the ValueField are used.
 * **Zuordnung**: Connects a Station with its Trafos. Doesn't need any parameters.
 * **Leitung**: Connects Stations with each other or Stations with an Umspannwerk. The direction is unspecified and can be drawn in both directions. Leitungen have to have a geometric representation in the GeometryViewer to get their length. Parameters:
