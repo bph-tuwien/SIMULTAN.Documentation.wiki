@@ -10,3 +10,6 @@ Find the first steps about it under
 - [[Anlagen . Nutzung . Anforderungen . Mapping]]
 - [[Electrical Grid Simulation|ElectricalGridSimulation]]
 - [[Netzanalyse]]
+
+Plugins
+- [[List of available Plugins|Plugin_List]]
