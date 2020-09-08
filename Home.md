@@ -13,3 +13,5 @@ Find the first steps about it under
 
 Plugins
 - [[List of available Plugins|Plugin_List]]
+
+[[License|License]]
