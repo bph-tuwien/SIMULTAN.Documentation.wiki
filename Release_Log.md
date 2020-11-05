@@ -1,3 +1,10 @@
+### 0.2.78
+
+Bugfixes:
+ * SIM-1786: Reenabled several cleanup operations
+
+***
+
 ### 0.2.77
 
 Bugfixes:
