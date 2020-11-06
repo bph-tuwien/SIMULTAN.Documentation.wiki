@@ -1,3 +1,10 @@
+### 0.2.79
+
+New Features:
+  * Excel Rule Traversal can be performed with a dynamic offset (set the Traversal version of the rule to 1 in the property editor)
+
+***
+
 ### 0.2.78
 
 Bugfixes:
