@@ -18,3 +18,7 @@ Bugfixes:
  * SIM-1773: Fixed crash when switching from a Geometry-State filter to some other filter in the Excel Mapping UI
 
 ***
+
+### Upcoming
+
+ * Calculator Mappings: Calculations in components can be used by other components
