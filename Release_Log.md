@@ -1,3 +1,10 @@
+### 0.2.80
+
+Bugfixes:
+ * SIM-1791: Reenabled offset surfaces
+
+***
+
 ### 0.2.79
 
 New Features:
