@@ -1,3 +1,10 @@
+### 0.2.81
+
+Changes:
+  * Reworked Geometry Manager UI.
+
+***
+
 ### 0.2.80
 
 Bugfixes:
