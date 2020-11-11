@@ -7,6 +7,8 @@ Bugfixes:
  * SIM-1769: Crash when editing a duplicated Excel Tool
  * SIM-1774: Excel mapping: Table headers are not scrolling horizontally
 
+***
+
 ### 0.2.81
 
 Changes:
