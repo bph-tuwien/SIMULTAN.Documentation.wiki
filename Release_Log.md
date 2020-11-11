@@ -1,3 +1,12 @@
+### 0.2.82
+
+New Features:
+ * Calculator Mappings: Calculations in components can be used by other components [\[Video Tutorial\]](https://youtu.be/bWtvbFNPgso)
+
+Bugfixes:
+ * SIM-1769: Crash when editing a duplicated Excel Tool
+ * SIM-1774: Excel mapping: Table headers are not scrolling horizontally
+
 ### 0.2.81
 
 Changes:
@@ -34,7 +43,3 @@ Bugfixes:
 ***
 
 ### Upcoming
-
- * Calculator Mappings: Calculations in components can be used by other components [\[Video Tutorial\]](https://youtu.be/bWtvbFNPgso)
- * SIM-1769: Crash when editing a duplicated Excel Tool
- * SIM-1774: Excel mapping: Table headers are not scrolling horizontally
