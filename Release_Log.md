@@ -35,6 +35,6 @@ Bugfixes:
 
 ### Upcoming
 
- * Calculator Mappings: Calculations in components can be used by other components
+ * Calculator Mappings: Calculations in components can be used by other components [Video Tutorial](https://youtu.be/bWtvbFNPgso)
  * SIM-1769: Crash when editing a duplicated Excel Tool
  * SIM-1774: Excel mapping: Table headers are not scrolling horizontally
