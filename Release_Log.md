@@ -1,3 +1,10 @@
+### 0.2.83
+
+Bugfixes:
+ * SIM-1818: Fixed crashes when component names contain < > & "
+
+***
+
 ### 0.2.82
 
 New Features:
