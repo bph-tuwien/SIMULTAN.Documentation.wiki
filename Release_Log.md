@@ -2,6 +2,11 @@
 
 Bugfixes:
  * SIM-1818: Fixed crashes when component names contain < > & "
+ * SIM-1810: GeometryManager search bar now scales correctly
+ * SIM-1764: Show selection only now really shows all selected geometry
+
+Upcoming Features:
+ * obj geometry file import for network nodes as ProxyGeometry
 
 ***
 
