@@ -65,3 +65,6 @@ Bugfixes:
 ***
 
 ### Upcoming
+
+Improvement:
+ * Improved error messages when a face split failed with the name of the face.
