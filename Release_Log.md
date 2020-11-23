@@ -1,3 +1,11 @@
+### 0.2.84
+
+Bugfixes:
+ * SIM-1820: Cleanup crashes in some line-line intersection configurations
+ * SIM-1823: GeometryManager search doesn't show correct layers when filtering by Geometry ID
+
+***
+
 ### 0.2.83
 
 Bugfixes:
