@@ -68,3 +68,8 @@ Bugfixes:
 
 Improvement:
  * Improved error messages when a face split failed with the name of the face.
+
+Bugfixes:
+ * SIM-1829: Fixed a cleanup crash caused by a wrong order of newly created EdgeLoop Vertices
+ * SIM-1830: Extrude crashes no longer
+ * SIM-1831: Volumes selection is again visible in the 3D view
