@@ -68,6 +68,7 @@ Bugfixes:
 
 Improvement:
  * Improved error messages when a face split failed with the name of the face.
+ * Improved overall performance of the GeometryViewer
 
 Bugfixes:
  * SIM-1829: Fixed a cleanup crash caused by a wrong order of newly created EdgeLoop Vertices
