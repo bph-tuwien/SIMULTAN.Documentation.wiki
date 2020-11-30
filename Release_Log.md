@@ -1,3 +1,9 @@
+### 0.2.85
+Bugfixes:
+ * 1807: The sub-components of components connected to geometry are updated properly (cut out a hole in a face and switch btw. Keep and Delete multiple times)
+ * 1828: The component topology mapps correctly under application of the Excel Mapping Tools
+ * 1832: All fonts relevant for symbols in the UI are restored
+
 ### 0.2.84
 
 Bugfixes:
