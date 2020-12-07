@@ -85,3 +85,9 @@ Bugfixes:
  * SIM-1773: Fixed crash when switching from a Geometry-State filter to some other filter in the Excel Mapping UI
 
 ***
+
+Upcoming:
+
+Changes:
+ * SIM-1839: Sub-Geometry is moved with the selected geometry when assigning a new layer
+ * SIM-1846: Hole faces are not displayed as selected when selecting a Volume
