@@ -1,3 +1,15 @@
+### 0.2.87
+
+Changes:
+ * SIM-1839: Sub-Geometry is moved with the selected geometry when assigning a new layer
+ * SIM-1846: Hole faces are not displayed as selected when selecting a Volume
+
+Bugfixes:
+ * SIM-1841: Fixed layout problems in the Layer drop-down menu
+ * SIM-1843: Enabled mouse-wheel scrolling in the Layer drop-down menu
+ * SIM-1835: Cleanup is (hopefully) not creating any duplicate components anymore
+
+
 ### 0.2.86
 
 Improvement:
@@ -87,7 +99,3 @@ Bugfixes:
 ***
 
 Upcoming:
-
-Changes:
- * SIM-1839: Sub-Geometry is moved with the selected geometry when assigning a new layer
- * SIM-1846: Hole faces are not displayed as selected when selecting a Volume
