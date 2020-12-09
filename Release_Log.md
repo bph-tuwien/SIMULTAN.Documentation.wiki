@@ -9,6 +9,7 @@ Bugfixes:
  * SIM-1843: Enabled mouse-wheel scrolling in the Layer drop-down menu
  * SIM-1835: Cleanup is (hopefully) not creating any duplicate components anymore
 
+***
 
 ### 0.2.86
 
