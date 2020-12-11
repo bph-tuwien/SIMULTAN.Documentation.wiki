@@ -1,3 +1,9 @@
+### 0.2.88
+
+Bugfixes:
+ * SIM-1851: Fixed crash when deleting Table columns/rows
+ * SIM-1850: Cleanup caused problems when several degenerated faces are adjacent to each other
+
 ### 0.2.87
 
 Changes:
