@@ -1,3 +1,11 @@
+### 0.2.89
+
+Bugfixes:
+ * SIM-1858: Excel to Parameter mappings are now stored correctly.
+ * Fixed problems with vector calculations
+
+***
+
 ### 0.2.88
 
 Bugfixes:
