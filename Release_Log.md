@@ -1,3 +1,9 @@
+### 0.2.90
+
+ * Really fixed the problem with vector calculations we tried to fix in 0.2.89
+
+***
+
 ### 0.2.89
 
 Bugfixes:
