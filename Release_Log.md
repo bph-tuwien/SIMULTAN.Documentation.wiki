@@ -128,3 +128,4 @@ Bugfixes:
  * SIM-1875, SIM-1876: Components are disassociated when merging volumes
  * Generated subcomponents are automatically removed when a face is deleted
  * SIM-1882: Fixed "Remove missing geometric references" menu entry (enabled it)
+ * SIM-1881: Electrical Grid Simulation no longer crashes when a Consumer node is not attached to a Load Profile node.
