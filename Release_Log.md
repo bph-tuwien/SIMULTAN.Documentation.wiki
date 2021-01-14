@@ -1,3 +1,21 @@
+### 0.2.91
+
+New Features:
+
+ * Parameter which are used as Ouput in Vector Calculations now copy the ValueField when copying the Component
+ * ValueField pointer can be duplicate on Parameters (see ContextMenu of Parameters)
+
+Bugfixes:
+
+ * SIM-1875, SIM-1876: Components are disassociated when merging volumes
+ * Generated subcomponents are automatically removed when a face is deleted
+ * SIM-1882: Fixed "Remove missing geometric references" menu entry (enabled it)
+ * SIM-1881: Electrical Grid Simulation no longer crashes when a Consumer node is not attached to a Load Profile node.
+ * SIM-1854: MultiValuePointer displays the correct value now in the selection dialog for MultiValueTables
+ * SIM-1853: MultiValueTable names could not be modified from the editor
+
+***
+
 ### 0.2.90
 
  * Really fixed the problem with vector calculations we tried to fix in 0.2.89
@@ -122,10 +140,3 @@ Bugfixes:
 ***
 
 Upcoming:
-
-Bugfixes:
-
- * SIM-1875, SIM-1876: Components are disassociated when merging volumes
- * Generated subcomponents are automatically removed when a face is deleted
- * SIM-1882: Fixed "Remove missing geometric references" menu entry (enabled it)
- * SIM-1881: Electrical Grid Simulation no longer crashes when a Consumer node is not attached to a Load Profile node.
