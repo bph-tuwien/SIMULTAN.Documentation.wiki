@@ -6,6 +6,8 @@ New Features:
 Bugfixes:
  * SIM-1890: "Remove Reference" now works on all selected references
 
+***
+
 ### 0.2.91
 
 New Features:
