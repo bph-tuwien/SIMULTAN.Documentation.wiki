@@ -2,6 +2,7 @@
 
 New Features:
  * Targets of References and Reference Placeholders can be selected via Dialog (ContextMenu > Select Component)
+ * Added special selection for selecting edges where a volume is not closed
 
 Bugfixes:
  * SIM-1890: "Remove Reference" now works on all selected references
