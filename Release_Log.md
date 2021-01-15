@@ -1,3 +1,11 @@
+### 0.2.92
+
+New Features:
+ * Targets of References and Reference Placeholders can be selected via Dialog (ContextMenu > Select Component)
+
+Bugfixes:
+ * SIM-1890: "Remove Reference" now works on all selected references
+
 ### 0.2.91
 
 New Features:
