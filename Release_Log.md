@@ -1,3 +1,17 @@
+### 0.2.93
+
+New Features:
+
+ * .obj and .fbx 3D-model support for network nodes [[Tutorial Video]](https://owncloud.tuwien.ac.at/index.php/s/KNyF4WAJ8S6oH1n)
+
+Changes:
+
+ * Network node default scale set to 1.0
+ 
+Bugfixes:
+
+ * SIM-1836: .mtl files for obj models are not necessary anymore
+
 ### 0.2.92
 
 New Features:
