@@ -22,6 +22,8 @@ Bugfixes:
 
  * SIM-1836: .mtl files for obj models are not necessary anymore
 
+***
+
 ### 0.2.92
 
 New Features:
