@@ -165,3 +165,9 @@ Bugfixes:
 ***
 
 Upcoming:
+
+Bugfixes: 
+ * SIM-1903: Fixed multiple imports when GeometryViewer is reopened
+ * SIM-1902 & SIM-1904: Updated to newer Assimp version so it does not crash on NaN/Inf values in Texture coordinates
+ * SIM-1906: Event now propagated properly so the changes on the proxy geometry persist correctly
+ * SIM-1905: Assimp error message now included when an import error occurrs
