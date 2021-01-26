@@ -9,7 +9,7 @@ Find the first steps about it under
 - [[Short Cuts|Short-Cuts]]
 - [[Anlagen . Nutzung . Anforderungen . Mapping]]
 - [[Electrical Grid Simulation|ElectricalGridSimulation]]
-- [[Cooling Network Simultaion Files|CoolingNetworkFiles]]
+- [[Cooling Network Simulation Files|CoolingNetworkFiles]]
 - [[Netzanalyse]]
 
 Plugins
