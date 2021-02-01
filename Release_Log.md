@@ -1,3 +1,10 @@
+### 0.2.95
+
+Bugfixes:
+ * SIM-1917: assimp.dll is now correctly deployed, fixing obj/fbx not working.
+
+***
+
 ### 0.2.94
 
 Bugfixes: 
