@@ -1,3 +1,11 @@
+### 0.2.96
+
+Bugfixes:
+ * SIM-1921: Creating a new ValueField (Field3D) no longer crashes
+ * SIM-1922: Aggregate no longer crashes
+
+***
+
 ### 0.2.95
 
 Bugfixes:
