@@ -198,6 +198,6 @@ Bugfixes:
 
 Changes:
  * Excel Rules can now filter for "Describes Face" and "Describes Volume" Geometric-Relations
- * Changed default values for Excel Mapping Rules:
+ * Changed default values for Excel Mapping Rules (hope this now prevents crashing too often):
    * MaxHierarchy = 10, MaxElements = 10
    * By default only the subtree is traversed
