@@ -192,3 +192,12 @@ Bugfixes:
 ***
 
 Upcoming:
+
+Bugfixes:
+ * SIM-1927: Fixed another crash during aggregation
+
+Changes:
+ * Excel Rules can now filter for "Describes Face" and "Describes Volume" Geometric-Relations
+ * Changed default values for Excel Mapping Rules:
+   * MaxHierarchy = 10, MaxElements = 10
+   * By default only the subtree is traversed
