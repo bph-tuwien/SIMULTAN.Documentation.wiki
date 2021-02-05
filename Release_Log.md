@@ -1,3 +1,23 @@
+### 0.2.97
+
+Changes:
+ * Excel Rules can now filter for "Describes Face" and "Describes Volume" Geometric-Relations
+ * Changed default values for Excel Mapping Rules (hope this now prevents crashing too often):
+   * MaxElements = 10, MaxHierarchy = 3
+   * By default only the subtree is traversed
+ * MaxElements has to be between 0 and 100
+ * MaxHierarchy has to be between 0 and 10
+
+Bugfixes:
+ * SIM-1927: Fixed another crash during aggregation
+ * SIM-1894: MultiValueTable Editor: Insert above and Insert below are no longer exchanged
+ * SIM-1925: Fixed crash when importing zip-file with components that have more than one geometric relation
+ * SIM-1928: Fixed crash when exporting components and using a name that already exists
+ * SIM-1819: Fixed another crash when importing exported components
+ * SIM-1697: Fixed problem with missing references after importing a component library
+
+***
+
 ### 0.2.96
 
 Bugfixes:
@@ -192,15 +212,3 @@ Bugfixes:
 ***
 
 Upcoming:
-
-Bugfixes:
- * SIM-1927: Fixed another crash during aggregation
- * SIM-1894: MultiValueTable Editor: Insert above and Insert below are no longer exchanged
-
-Changes:
- * Excel Rules can now filter for "Describes Face" and "Describes Volume" Geometric-Relations
- * Changed default values for Excel Mapping Rules (hope this now prevents crashing too often):
-   * MaxElements = 10, MaxHierarchy = 3
-   * By default only the subtree is traversed
- * MaxElements has to be between 0 and 100
- * MaxHierarchy has to be between 0 and 10
