@@ -195,9 +195,12 @@ Upcoming:
 
 Bugfixes:
  * SIM-1927: Fixed another crash during aggregation
+ * SIM-1894: MultiValueTable Editor: Insert above and Insert below are no longer exchanged
 
 Changes:
  * Excel Rules can now filter for "Describes Face" and "Describes Volume" Geometric-Relations
  * Changed default values for Excel Mapping Rules (hope this now prevents crashing too often):
-   * MaxHierarchy = 10, MaxElements = 10
+   * MaxElements = 10, MaxHierarchy = 3
    * By default only the subtree is traversed
+ * MaxElements has to be between 0 and 100
+ * MaxHierarchy has to be between 0 and 10
