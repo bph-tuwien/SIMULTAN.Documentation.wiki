@@ -1,3 +1,10 @@
+### 0.2.98
+
+Bugfixes:
+ * SIM-1879: Fixed not all Bauteilaufbauten are mapped to Excel
+ * SIM-1930: Fixed the offset behaviour when mapping topology
+ * SIM-1872: Fixed the Excel export error due to mapping out of the sheet's range
+
 ### 0.2.97
 
 Changes:
