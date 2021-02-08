@@ -1,3 +1,10 @@
+### 0.2.99
+
+Changes:
+  * MaxElements has to be between 0 and 500 (obviously, 100 was too low :))
+
+***
+
 ### 0.2.98
 
 Bugfixes:
