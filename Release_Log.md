@@ -232,3 +232,6 @@ Bugfixes:
 ***
 
 Upcoming:
+
+New Features:
+ * Import CSV File into existing MultiValue Table while preserving value pointer
