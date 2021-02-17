@@ -1,7 +1,7 @@
 ### 0.2.101
 
 New Features:
-  * Added S3ElevationProvider plugin for worldwide elevation data
+  * Added S3ElevationProvider plugin for worldwide elevation data [[Tutorial Video]](https://owncloud.tuwien.ac.at/index.php/s/nuEDDT1XwEz6qUr)
   * GeoMaps can now use elevation data provided by elevation providers (if one is installed as a plugin)
     * In Siteplanner select a GeoMap, change the provider in the Property Editor, optionally change the grid resolution
   * The height value of geo references can now be retrieved from an elevation provider
