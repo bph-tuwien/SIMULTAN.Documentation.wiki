@@ -1,3 +1,17 @@
+### 0.2.101
+
+New Features:
+  * Added S3ElevationProvider plugin for worldwide elevation data
+  * GeoMaps can now use elevation data provided by elevation providers (if one is installed as a plugin)
+    * In Siteplanner select a GeoMap, change the provider in the Property Editor, optionally change the grid resolution
+  * The height value of geo references can now be retrieved from an elevation provider
+    * Click the get height button in the geo reference dialog, select provider to use
+
+Changes:
+  * The delete button in the Siteplanner is now a single button for both buildings and GeoMaps
+
+***
+
 ### 0.2.100
 
   * MaxElements has to be between 0 and 20000 (obviously, 500 was still too low :))
