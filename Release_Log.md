@@ -1,3 +1,10 @@
+### 0.2.102
+
+Bugfixes:
+ * SIM-1942, SIM-1941: GeoMaps can now be imported again into the siteplanner
+
+***
+
 ### 0.2.101
 
 New Features:
