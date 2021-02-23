@@ -3,6 +3,7 @@
 Bugfixes:
  * SIM-1955: Fixed crash when deleting a network edge while syncing with the GeometryViewer
  * SIM-1951: Tables now work correctly after duplicating them
+ * SIM-1948: Fixed cleanup problem with opening faces
  * SIM-1918: Fixed problem with removing missing Geo-References
 
 ***
