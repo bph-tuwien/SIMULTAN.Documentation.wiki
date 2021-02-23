@@ -1,3 +1,12 @@
+### 0.2.103
+
+Bugfixes:
+ * SIM-1950: Fixed crash when deleting a network edge (still problems when the edge is redrawn)
+ * SIM-1951: Tables now work correctly after duplicating them
+ * SIM-1918: Fixed problem with removing missing Geo-References
+
+***
+
 ### 0.2.102
 
 Bugfixes:
