@@ -264,3 +264,6 @@ Bugfixes:
 ***
 
 Upcoming:
+
+Bugfixes:
+ * SIM-1949: Fixed display of Table Units
