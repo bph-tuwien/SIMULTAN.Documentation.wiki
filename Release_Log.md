@@ -268,6 +268,9 @@ Bugfixes:
 
 Upcoming:
 
+New Features:
+ * Added Icon buttons to add resources with fewer clicks
+
 Bugfixes:
  * SIM-1949: Fixed display of Table Units
  * SIM-1954: Fixed crash when removing/readding edge and then deleting another edge
