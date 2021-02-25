@@ -268,3 +268,4 @@ Upcoming:
 Bugfixes:
  * SIM-1949: Fixed display of Table Units
  * SIM-1954: Fixed crash when removing/readding edge and then deleting another edge
+ * SIM-1958: Fixed endless loop while executing Excel mappings along references
