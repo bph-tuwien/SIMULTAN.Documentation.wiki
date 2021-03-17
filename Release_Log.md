@@ -1,3 +1,13 @@
+### 0.2.105
+
+New Features:
+ * GeometryViewer: Added buttons for faster creation of room lists
+
+Improvements:
+ * Slightly faster synchronization between geometry and components
+
+***
+
 ### 0.2.104
 
 New Features:
