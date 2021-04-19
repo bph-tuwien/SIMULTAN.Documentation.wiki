@@ -10,7 +10,7 @@ Nach dem Start vom Simultan Component Builder (Component Manager) kann man entwe
 - oder ein bereits bestehendes Projekt öffnen
 
 
-### Neues Projekt starten - Benutzer anlegen - Datensicherheit
+### Neues Projekt starten & Benutzer anlegen 
 Im Headernavigationsbereich auf „File“ bzw. „Datei“, danach auf „New“ klicken. 
 Jede Simultan-Datei hat einen Administrator. Neben dem Administrator gibt es noch weitere Rollen (wie unten beschrieben), welche durch den Administrator vergeben werden können. Bestimmte Rollen, können im Simultan-Projekt nur jene Bereiche ändern, zu welchen sie auch Berechtigungen bekommen haben. 
 Alle Benutzer sind durch einen Benutzernamen und ein Benutzerpasswort gesichert.
