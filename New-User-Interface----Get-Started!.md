@@ -60,13 +60,13 @@ Die verschiedenen Rollen:
 
 # Headnagivationsfelder
 
-### File
+### "File"
 - öffnen bestehender Projekte
 - anlegen neuer Projekte
 - Datei speichern 
 - Datei schließen
 
-## Generell
+### "General"
 - Benutzer/User Management 
 anlegen neuer Benutzer 
 kann auch erreicht werden unter „User List“ in der Toolbar direkt unter der Headnavigation
@@ -103,9 +103,9 @@ kann auch erreicht werden unter „User List“ in der Toolbar direkt unter der 
    * Ist nötig, wenn man am Gerät mit der alten Simultan Version gearbeitet hat.
 
 
-### Tools
+### "Tools"
 
-### Components
+### "Components"
 _add Component_  neue Komponenten hinzufügen 
 Eine Komponente kann als eine beliebige Funktion (Slot) definiert werden (Element, Liste, Rechnung, Material, Geometrisches Objekt, Heizung, etc.). Komponenten können Subkomponenten und Parameter besitzen.
 Z.B.: Ebenen-Struktur einer Komponente
