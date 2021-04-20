@@ -1,7 +1,7 @@
-Bednar, T. et al.
-2018
+Bednar, T. et al. <br />
+2018 <br />
 SIMULTAN - Simultane Planungsumgebung für Gebäudecluster in resilienten, ressourcen- und höchst energieeffizienten Stadtteilen
-Wien: Bundesministerium für Verkehr, Innovation und Technologie.
+Wien: Bundesministerium für Verkehr, Innovation und Technologie. <br />
 https://nachhaltigwirtschaften.at/resources/sdz_pdf/schriftenreihe-2020-04-simultan.pdf
 
 
