@@ -1,15 +1,15 @@
 ### Kältenetz 
-Nach der Modellierung des einzelnen Objektes und Simulation seiner Lastgänge und LCC Kosten wird zur Netzanalyse gewechselt. Dazu wird das eigene Netzprojekt gestartet. Hier wird zuerst einmal das Kältenetz geöffnet. 
-Dieses Netz kann mit Hilfe einer externen Simulation bzgl. Auslastung analysiert werden. Hierzu werden die von der externen Simulation benötigten Werte (Components → SimulationParameters, ValueFields → ChillerChi, CollectorTemp, TemperatureIncrease, Networks → Kältenetz) markiert.
+Nach der Modellierung des einzelnen Objektes und Simulation seiner Lastgänge und LCC Kosten wird zur Netzanalyse gewechselt. Dazu wird das eigene Netzprojekt gestartet. Hier wird zuerst einmal das Kältenetz geöffnet. <br /> 
+Dieses Netz kann mit Hilfe einer externen Simulation bzgl. Auslastung analysiert werden. Hierzu werden die von der externen Simulation benötigten Werte (Components → SimulationParameters, ValueFields → ChillerChi, CollectorTemp, TemperatureIncrease, Networks → Kältenetz) markiert.<br /> 
 Dann unter Tools → Export Cooling System auswählen und einen Ordner für den Export auswählen
 
 
 ### Objekt als Komponente hinzufügen
-Im Kältenetz das neue Objekt (in diesem Fall die neue Logistikhalle) hinzufügen. Objektliste → add Component
+Im Kältenetz das neue Objekt (in diesem Fall die neue Logistikhalle) hinzufügen. Objektliste → add Component<br /> 
 Objekt kennzeichnen, dass es in einem Netzwerk verortet werden kann
 
 ### Lastprofil importieren
-Kühllastprofil importieren: Value Fields → Import CSV
+Kühllastprofil importieren: Value Fields → Import CSV<br /> 
 Lastprofil mit dem Objekt verknüpfen, indem dem Objekt ein Parameter hinzugefügt wird und mit Set Value Field die importiere Lastprofiltabelle ausgewählt wird
 
 ### Verbraucher im Netz hinzufügen und verorten
@@ -17,9 +17,9 @@ Lastprofil mit dem Objekt verknüpfen, indem dem Objekt ein Parameter hinzugefü
 - Verbraucher im Netz hinzufügen bei der Leitung, wo das Objekt dran gehängt wird
 → Rechtsklick auf Verbraucher „Open subnetwork“
 
-- Verbraucher „Logistikhalle hinzufügen
+- Verbraucher „Logistikhalle hinzufügen<br /> 
 Plus auswählen und in die Zeichenfläche klicken
-- Verbindung hinzufügen
+- Verbindung hinzufügen<br /> 
 Plus Kante auswählen → Knoten, die verbunden werden sollen, anklicken
 - Zuordnung der logischen Komponenten zu der neu erstellten Kante und dem neu erstellten Knoten per Drag & Drop
 - Gleiches für die Anschlusskante wiederholen
@@ -30,15 +30,15 @@ Plus Kante auswählen → Knoten, die verbunden werden sollen, anklicken
 ### Stromnetz
 Nach der Kältenetzwerksimulation wird das Stromnetz analysiert. Dazu wird das eigene Stromnetzprojekt gestartet. 
 
-SIMULATIONSEXPORT
-Dieses Netz kann mit Hilfe einer externen Simulation bzgl. Auslastung analysiert werden. Hierzu werden die von der externen Simulation benötigten Werte (Components → SimulationParameters, Networks → Stromnetz) markiert.
+SIMULATIONSEXPORT<br /> 
+Dieses Netz kann mit Hilfe einer externen Simulation bzgl. Auslastung analysiert werden. Hierzu werden die von der externen Simulation benötigten Werte (Components → SimulationParameters, Networks → Stromnetz) markiert.<br /> 
 Dann unter Tools → Export Electric Grid auswählen und einen Ordner für den Export auswählen
 
 Das Hinzufügen von Objekten im Stromnetz erfolgt vollkommen ident zum Hinzufügen und Verorten von Objekten im Kältenetz und wird daher hier nicht noch einmal gesondert aufgezeigt. Schritte sind gleich zu Abschnitt Objekt als Komponente hinzufügen
 
 
 ### Visualisierungstool Netze / Grid Viewer
-Visualisierung von Netzen, Daten Ergebnissen von SIMULTAN Netzwerken und Daten
+Visualisierung von Netzen, Daten Ergebnissen von SIMULTAN Netzwerken und Daten<br /> 
 Auswahl eines Ordners mit den Inputdaten der durchgeführten Simulation / Default mäßigt wird der GridViewer direkt mit den Daten der durchgeführten Simulation geöffnet.
 
 Project Tree: Übersicht im Projekt
