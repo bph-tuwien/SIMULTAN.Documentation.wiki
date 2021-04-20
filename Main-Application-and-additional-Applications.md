@@ -24,7 +24,7 @@ Tool libraries (rules) can be transferred from one to another Simultan project.
 This tool defines networks. 
 More details in German can be found here: [[Netzanalyse]]
 
-### ** Value Editor**
+### **Value Editor**
 Value tables, 3D value fields and functions fields can be created and edited with this tool. 
 Parameters can be defined by a value pointer tt reused values of these elements.
 
