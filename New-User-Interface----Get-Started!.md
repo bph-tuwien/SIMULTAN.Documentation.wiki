@@ -66,7 +66,7 @@ Die verschiedenen Rollen:
 - Datei speichern 
 - Datei schließen
 
-## General
+## Generell
 - Benutzer/User Management 
 anlegen neuer Benutzer 
 kann auch erreicht werden unter „User List“ in der Toolbar direkt unter der Headnavigation
