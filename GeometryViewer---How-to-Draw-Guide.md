@@ -48,7 +48,7 @@
 5. change the colour if you want to
 
 
-# **Just Fake It**
+# **Tips and Tricks**
 
 **measure distance:**
 
@@ -57,3 +57,8 @@ unfortunately there is no special function for this (yet), but you can perfectly
 **drawing only vertical or horizontal:**
 
 there is no special button for it, but you can just fake it --> use the viewer cube for this → just click on the a side of the cube on which the visible coordinates are only f.e. x,z 
+
+
+
+# **export of the geometrical model**
+The building can be saved as OBJ-file to be reused in other model viewers.
