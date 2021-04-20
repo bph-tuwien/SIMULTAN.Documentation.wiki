@@ -7,6 +7,7 @@ New UI
 - [[Short Cuts |Short-Cuts]]
 - [[Anlagen . Nutzung . Anforderungen . Mapping]]
 - [[Netzanalyse]]
+- [[Main Application and additional Applications]]
 
 
 Old UI
