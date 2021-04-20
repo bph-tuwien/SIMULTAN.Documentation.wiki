@@ -18,7 +18,7 @@ Old UI
 
 - [[Plug-ins|Plug-insOld]]
 
-- [[How to get a specific Wall Structure|How-to-get-a-specific-Wall-StructureOld]]
+- [[How to create a specific Wall Structure|How-to-create-a-specific-Wall-StructureOld]]
 
 - [[Mapping nach EXCEL: Mappingtiefe|Mapping-nach-EXCEL---MappingtiefeOld]]
 
