@@ -13,7 +13,7 @@
 * select surfaces: >3<
 * select volumes:  >4<
 
- **Model Viewer:**
+# **Model Viewer:**
 * turn the whole model: 	right mouse button 
 * move the model: 		Shift and right mouse button
 * zoom: 			>Strg< and right mouse button
@@ -21,7 +21,7 @@
 
 
 
-**# Tips & Tricks:**
+** Tips & Tricks:**
 **move Volume:**
 1. select volumen with Short-cut 4 or by clicking the “select volume” symbol
 2. F1 for selecting a point
