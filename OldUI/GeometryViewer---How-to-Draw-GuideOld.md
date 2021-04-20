@@ -1,13 +1,17 @@
 # **Short Cuts:**
-* Save:	 	_>Strg< + >s<_
-* Move:		_>g<_
-* Connect: 	_>c<_
-* Extrude:	_>e<_
-* Copy:		_>Strg< + >c<_
-* Paste:	_>Strg< + >v<_
-* Step back:	_>Strg< + >z<_
-* Rotate:       _>r<_
+* Save:	 	   _>Strg< + >s<_
+* Move:		   _>g<_
+* Connect: 	   _>c<_
+* Extrude:	   _>e<_
+* Copy:		   _>Strg< + >c<_
+* Paste:	   _>Strg< + >v<_
+* Step back:	   _>Strg< + >z<_
+* Rotate:          _>r<_
 * switch coordination system: _#_
+* select vertices: >1<
+* select edges:    >2<
+* select surfaces: >3<
+* select volumes:  >4<
 
 # **Model Viewer:**
 * turn the whole model: 	right mouse button 
@@ -19,7 +23,7 @@
 
 **# Tips & Tricks:**
 **move Volume:**
-1. select volumen with Short-cut F4 or by clicking the “select volume” symbol
+1. select volumen with Short-cut 4 or by clicking the “select volume” symbol
 2. F1 for selecting a point
 3. keep pressing Shift and select a certain point
 4. Short-Cut >g< or click the “move” symbol
