@@ -1,4 +1,4 @@
-# **Short Cuts:**
+## **Short Cuts:**
 * Save:	 	   _>Strg< + >s<_
 * Move:		   _>g<_
 * Connect: 	   _>c<_
@@ -13,7 +13,7 @@
 * select surfaces: >3<
 * select volumes:  >4<
 
-# **Model Viewer:**
+## **Model Viewer:**
 * turn the whole model: 	right mouse button 
 * move the model: 		Shift and right mouse button
 * zoom: 			>Strg< and right mouse button
