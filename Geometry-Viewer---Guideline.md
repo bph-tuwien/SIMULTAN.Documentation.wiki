@@ -2,28 +2,28 @@
 can be found here: [[Short Cuts |Short-Cuts]]
 
 ## **Model Viewer:**
-* turn the whole model: 	right mouse button 
-* move the model: 		Shift and right mouse button
-* zoom: 			>Strg< and right mouse button
+* turn the whole model: right mouse button 
+* move the model: Shift and right mouse button
+* zoom: <kbd>Strg</kbd> and right mouse button
 
 
 
 
 
 **move Volume:**
-1. select volumen with Short-cut 4 or by clicking the “select volume” symbol
-2. F1 for selecting a point
-3. keep pressing Shift and select a certain point
-4. Short-Cut >g< or click the “move” symbol
+1. select volumen with Short-cut <kbd>4</kbd> or by clicking the “select volume” symbol
+2. <kbd>1</kbd> for selecting a point
+3. keep pressing <kbd>shift</kbd> and select a certain point
+4. Short-Cut <kbd>g</kbd> or click the “move” symbol
 5. just move the volume 
 
 
 **copy Volumes:**
-1. select volumen with Short-cut F4 or by clicking the “select volume” symbol
-2. F1 for selecting a point
-3. keep pressing Shift and select a certain point
-4. Short-Cut >Strg< + >c< or click the “copy” symbol
-5. Short-Cut >Strg< + >v< or click the “paste” symbol
+1. select volumen with Short-cut <kbd>4</kbd> or by clicking the “select volume” symbol
+2. <kbd>1</kbd> for selecting a point
+3. keep pressing <kbd>shift</kbd> and select a certain point
+4. Short-Cut <kbd>Strg</kbd> + <kbd>c</kbd> or click the “copy” symbol
+5. Short-Cut <kbd>Strg</kbd> + <kbd>v</kbd> or click the “paste” symbol
 6. just drop it at the wanted point by clicking the left mouse button 
 
 
