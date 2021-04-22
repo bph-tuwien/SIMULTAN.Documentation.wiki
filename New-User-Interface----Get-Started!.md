@@ -1,6 +1,6 @@
 ### Download und Installation
-Nach dem Download vom gezippten Ordner mit rechter Maustaste die Eigenschaften Ordner öffnen und bei "Zulassen, dass diese Datei Inhalte zusätzlich zu Dateieigenschaften indiziert werden" ein Hackerl setzen. 
-Danach den Ordner extrahieren.
+Nach dem Download vom gezippten Ordner mit rechter Maustaste die Eigenschaften Ordner öffnen und bei "Zulassen, dass diese Datei Inhalte zusätzlich zu Dateieigenschaften indiziert werden" ein Hackerl setzen.\
+Danach den Ordner extrahieren.\
 Nun kann im Ornder der Simultan Component Builder problemlos geöffnet werden.
 
 
@@ -11,33 +11,33 @@ Nach dem Start vom Simultan Component Builder (Component Manager) kann man entwe
 
 
 ### Neues Projekt starten & Benutzer anlegen 
-Im Headernavigationsbereich auf „File“ bzw. „Datei“, danach auf „New“ klicken. 
-Jede Simultan-Datei hat einen Administrator. Neben dem Administrator gibt es noch weitere Rollen (wie unten beschrieben), welche durch den Administrator vergeben werden können. Bestimmte Rollen, können im Simultan-Projekt nur jene Bereiche ändern, zu welchen sie auch Berechtigungen bekommen haben. 
+Im Headernavigationsbereich auf „File“ bzw. „Datei“, danach auf „New“ klicken.\
+Jede Simultan-Datei hat einen Administrator. Neben dem Administrator gibt es noch weitere Rollen (wie unten beschrieben), welche durch den Administrator vergeben werden können. Bestimmte Rollen, können im Simultan-Projekt nur jene Bereiche ändern, zu welchen sie auch Berechtigungen bekommen haben.\
 Alle Benutzer sind durch einen Benutzernamen und ein Benutzerpasswort gesichert.
 
 
 _VORSICHT!_
 **_Das Passwort des Administrators kann nicht zurückgesetzt werden._** 
-Es ist sicherzustellen, dass Benutzername und Benutzerpasswort nicht vergessen werden.
-Das Projekt ist ansonsten nicht mehr verfügbar.
+Es ist sicherzustellen, dass Benutzername und Benutzerpasswort nicht vergessen werden.\
+Das Projekt ist ansonsten nicht mehr verfügbar.\
 Das Zurücksetzen von Passwörtern der anderen Benutzerrollen (Architekt, Building Developer, Building, Contractor, Guest, Fire Safety, etc.) ist durch den Administrator möglich.
 
 
  
 ### Bestehendes Projekt öffnen
-Im Headernavigationsbereich auf „File“, danach auf „Browse“ klicken und das Projekt wählen.
-Es können nur bestehend Projekte geöffnet werden, welche als Simultan-Datei gespeichert wurden. 
-Das Umwandeln der alten User-Interface-Dateien wird vom Simultan-Team der TU Wien durchgeführt. 		
+Im Headernavigationsbereich auf „File“, danach auf „Browse“ klicken und das Projekt wählen.\
+Es können nur bestehend Projekte geöffnet werden, welche als Simultan-Datei gespeichert wurden.\
+Das Umwandeln der alten User-Interface-Dateien wird vom Simultan-Team der TU Wien durchgeführt.\		
 E-Mail an: simultantechnikteam@tuwien.ac.at
 
 
 ### Anlegen neuer Benutzter/User und Datensicherheit
-Im Headernavigationsbereich auf „General“, danach auf „User Management“ klicken. 
+Im Headernavigationsbereich auf „General“, danach auf „User Management“ klicken.\
 Rechte Maustaste drücken und neue Benutzer „Add User“ mit Rollen und Passwörtern anlegen.
 
 Benutzer und deren Rollen:
-Jedem Benutzer wird bewusst eine Rolle geben, somit Berechtigungen in diesem Projekt.
-Benutzer können nur jene Bereiche editieren, welche in den Zuständigkeitsbereich der Rolle fallen.
+Jedem Benutzer wird bewusst eine Rolle geben, somit Berechtigungen in diesem Projekt.\
+Benutzer können nur jene Bereiche editieren, welche in den Zuständigkeitsbereich der Rolle fallen.\
 Dies ermöglicht eine zusätzliche hohe Datensicherheit.
 
 Die verschiedenen Rollen:
@@ -107,7 +107,8 @@ kann auch erreicht werden unter „User List“ in der Toolbar direkt unter der 
 
 ### "Components"
 _add Component_  neue Komponenten hinzufügen 
-Eine Komponente kann als eine beliebige Funktion (Slot) definiert werden (Element, Liste, Rechnung, Material, Geometrisches Objekt, Heizung, etc.). Komponenten können Parameter, Kennfelder, Gleichungen, Kennfelder und Subkomponenten besitzen.
+Eine Komponente kann als eine beliebige Funktion (Slot) definiert werden (Element, Liste, Rechnung, Material, Geometrisches Objekt, Heizung, etc.).\
+Komponenten können Parameter, Kennfelder, Gleichungen, Kennfelder und Subkomponenten besitzen.\
 Z.B.: Ebenen-Struktur einer Komponente
 
 **Wandaufbau (Komponente)**
