@@ -27,7 +27,7 @@ Das Zurücksetzen von Passwörtern der anderen Benutzerrollen (Architekt, Buildi
 ### Bestehendes Projekt öffnen
 Im Headernavigationsbereich auf „File“, danach auf „Browse“ klicken und das Projekt wählen.\
 Es können nur bestehend Projekte geöffnet werden, welche als Simultan-Datei gespeichert wurden.\
-Das Umwandeln der alten User-Interface-Dateien wird vom Simultan-Team der TU Wien durchgeführt.\		
+Das Umwandeln der alten User-Interface-Dateien wird vom Simultan-Team der TU Wien durchgeführt.\	
 E-Mail an: simultantechnikteam@tuwien.ac.at
 
 
