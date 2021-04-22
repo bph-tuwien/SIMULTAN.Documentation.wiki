@@ -3,7 +3,7 @@
 New UI
 - [[First steps|New-User-Interface----Get-Started!]]
 - [[Neues Projekt|Ein-neues-Projekt-starten---Component-Builder]]
-- [[GeometryViewer How-To|GeometryViewer---How-to-Draw-Guide]]
+- [[Geometry Viewer Guideline|Geometry Viewer - Guideline]]
 - [[Short Cuts |Short-Cuts]]
 - [[Anlagen . Nutzung . Anforderungen . Mapping]]
 - [[Netzanalyse]]
