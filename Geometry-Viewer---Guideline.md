@@ -1,17 +1,5 @@
 ## **Short Cuts:**
-* Save:	 	   _>Strg< + >s<_
-* Move:		   _>g<_
-* Connect: 	   _>c<_
-* Extrude:	   _>e<_
-* Copy:		   _>Strg< + >c<_
-* Paste:	   _>Strg< + >v<_
-* Step back:	   _>Strg< + >z<_
-* Rotate:          _>r<_
-* switch coordination system: _#_
-* select vertices: >1<
-* select edges:    >2<
-* select surfaces: >3<
-* select volumes:  >4<
+can be found here: [[Short Cuts |Short-Cuts]]
 
 ## **Model Viewer:**
 * turn the whole model: 	right mouse button 
