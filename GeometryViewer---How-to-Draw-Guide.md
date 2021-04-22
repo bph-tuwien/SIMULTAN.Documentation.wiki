@@ -21,7 +21,6 @@
 
 
 
-**Tips & Tricks:**
 
 **move Volume:**
 1. select volumen with Short-cut 4 or by clicking the “select volume” symbol
@@ -48,7 +47,7 @@
 5. change the colour if you want to
 
 
-# **Tips and Tricks**
+## **Tips and Tricks**
 
 **measure distance:**
 
@@ -60,5 +59,5 @@ there is no special button for it, but you can just fake it --> use the viewer c
 
 
 
-# **export of the geometrical model**
+## **export of the geometrical model**
 The building can be saved as OBJ-file to be reused in other model viewers.
