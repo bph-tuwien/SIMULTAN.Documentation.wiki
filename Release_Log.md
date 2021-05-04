@@ -3,6 +3,7 @@
 New Features:
  * Added dynamic terrain to the siteplanner
  * Exporter plugin for pressure calculation in flow-networks
+ * New UI for MultiValue calculations
 
 Reworking of:
 * MultiValues
