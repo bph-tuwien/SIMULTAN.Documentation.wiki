@@ -1,3 +1,17 @@
+### 0.2.106
+
+New Features:
+ * Added dynamic terrain to the siteplanner
+ * Exporter plugin for pressure calculation in flow-networks
+
+Reworking of:
+* MultiValues
+* Parameters
+* Calculations
+* Calculator Mappings
+
+***
+
 ### 0.2.105
 
 New Features:
@@ -291,13 +305,3 @@ Bugfixes:
 ***
 
 Upcoming:
-
-New Features:
- * Added dynamic terrain to the siteplanner
- * Exporter plugin for pressure calculation in flow-networks
-
-Reworking of:
-* MultiValues
-* Parameters
-* Calculations
-* Calculator Mappings
