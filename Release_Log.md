@@ -1,3 +1,11 @@
+### 0.2.107
+
+Bugfixes:
+  * SIM-2036: Fixed crash when copying components which have references attached
+  * SIM-2037: Fixed problem with unauthorized write accesses while loading Geometry files.
+
+***
+
 ### 0.2.106
 
 New Features:
