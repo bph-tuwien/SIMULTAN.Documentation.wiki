@@ -1,3 +1,10 @@
+### 0.2.108
+
+Bugfixes:
+  * SIM-2038: Walls in Volume Components are duplicated
+
+***
+
 ### 0.2.107
 
 Bugfixes:
