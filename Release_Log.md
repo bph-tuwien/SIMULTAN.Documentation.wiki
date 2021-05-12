@@ -3,6 +3,8 @@
 Bugfixes:
  * SIM-2046: Fixed component export when referenced components are in the same subtree
 
+***
+
 ### 0.2.109
 
 Changes:
@@ -10,6 +12,8 @@ Changes:
 
 Bugfixes:
  * SIM-2049: Corrupted projects with duplicate Ids can be opened
+
+***
 
 ### 0.2.108
 
