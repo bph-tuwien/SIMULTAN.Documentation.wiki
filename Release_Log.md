@@ -1,3 +1,11 @@
+### 0.2.109
+
+Changes:
+ * When importing projects with duplicate ids an error log is produced
+
+Bugfixes:
+ * SIM-2049: Corrupted projects with duplicate Ids can be opened
+
 ### 0.2.108
 
 Bugfixes:
