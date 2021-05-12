@@ -1,3 +1,8 @@
+### 0.2.110
+
+Bugfixes:
+ * SIM-2046: Fixed component export when referenced components are in the same subtree
+
 ### 0.2.109
 
 Changes:
