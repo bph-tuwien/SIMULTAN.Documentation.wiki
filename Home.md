@@ -12,7 +12,4 @@ Find the first steps about it under
 - [[Cooling Network Simulation Files|CoolingNetworkFiles]]
 - [[Netzanalyse]]
 
-Plugins
-- [[List of available Plugins|Plugin_List]]
-
 [[License|License]]
