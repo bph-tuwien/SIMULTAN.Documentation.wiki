@@ -1,4 +1,4 @@
-### 0.2.114:
+### 0.2.114 & 0.2.115:
 
 Bugfixes:
  * SIM-2056: Improved Geometric Orientation calculation for excel mapping
