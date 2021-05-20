@@ -1,3 +1,11 @@
+### 0.2.116:
+
+Bugfixes:
+ * SIM-2060: Added file version to SitePlanner files
+ * SIM-2062: Fixed crash when the batch timer runs after removing a GeometryModel from the ModelStore
+
+***
+
 ### 0.2.114 & 0.2.115:
 
 Bugfixes:
