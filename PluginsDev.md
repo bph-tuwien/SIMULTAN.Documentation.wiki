@@ -23,7 +23,7 @@
     [SimPluginDescription("")] //Descriptive text for the plugin
     [SimPluginXamlIcon("")] //Language key to a xaml icon file
     ``` 
-    All of them support either direct string values or a key in the language file (preferred).
+    All of them support either direct string values or a key in the language file (preferred). They may not contain an empty string.
 3. Implement your plugin :)
    - Hook yourself into the `Initialize` method of the Plugin to add your own code
 
