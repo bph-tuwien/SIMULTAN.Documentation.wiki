@@ -1,3 +1,15 @@
+### 0.2.118
+
+New Features:
+  * Buildings without geo references can be put into the SitePlanner
+  * Buildings can now be moved and rotated in the SitePlanner
+  * Building geometry can now be opened by double clicking in the SitePlanner
+
+Bugfixes:
+  * SIM-2078: Fixed crash when using a reference parameter in a calculation that doesn't have a valid target
+
+***
+
 ### 0.2.117
 
 Internal changes needed for SDK Releases
