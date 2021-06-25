@@ -403,3 +403,6 @@ Bugfixes:
 ***
 
 Upcoming:
+
+Changes:
+ * Enabled HTTPS certificate validation for AutoUpdate
