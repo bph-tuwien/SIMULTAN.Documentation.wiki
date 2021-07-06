@@ -406,3 +406,6 @@ Upcoming:
 
 Changes:
  * Enabled HTTPS certificate validation for AutoUpdate
+
+Bugfixes:
+ * SIM-2086: Fixed initial georeference coordinates not generating properly for simple meshes
