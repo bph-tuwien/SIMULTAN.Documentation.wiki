@@ -1,3 +1,14 @@
+### 0.2.119
+
+Changes:
+ * Enabled HTTPS certificate validation for AutoUpdate
+
+Bugfixes:
+ * SIM-2086: Fixed initial georeference coordinates not generating properly for simple meshes
+ * SIM-2087: fixed move and rotate operation not working when CTRL is pressed
+
+***
+
 ### 0.2.118
 
 New Features:
@@ -403,9 +414,3 @@ Bugfixes:
 ***
 
 Upcoming:
-
-Changes:
- * Enabled HTTPS certificate validation for AutoUpdate
-
-Bugfixes:
- * SIM-2086: Fixed initial georeference coordinates not generating properly for simple meshes
