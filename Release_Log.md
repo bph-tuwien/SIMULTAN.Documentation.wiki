@@ -1,3 +1,15 @@
+### 0.2.120
+
+Info:
+
+ * Added [[Georeferencing Documentation|GeoReferencing]]
+
+Bugfixes:
+
+ * SIM-2095: Made initial estimate more robust, added better error message when no suitable vertices for Georeferencing could be found, buildings that failed Georeferencing can now be deleted properly
+
+***
+
 ### 0.2.119
 
 Changes:
@@ -5,7 +17,7 @@ Changes:
 
 Bugfixes:
  * SIM-2086: Fixed initial georeference coordinates not generating properly for simple meshes
- * SIM-2087: fixed move and rotate operation not working when CTRL is pressed
+ * SIM-2087: Fixed move and rotate operation not working when CTRL is pressed
 
 ***
 
