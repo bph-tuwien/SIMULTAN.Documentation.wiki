@@ -1,3 +1,17 @@
+### 0.2.121
+
+New Features:
+  * Added User Component Lists (UCL)
+    * Can be added and opened in the Project Explorer
+    * Any Component can be added to multiple UCLs
+    * Components can be added to the top level of the UCL via drag and drop or the context menu
+    * Top level Components in the UCL can only be detached and not directly deleted to mitigate possible unwanted deletions
+
+Changes:
+ * Refactored Instances. 
+
+***
+
 ### 0.2.120
 
 Info:
