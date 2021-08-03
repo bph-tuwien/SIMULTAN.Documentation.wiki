@@ -1,3 +1,10 @@
+### 0.2.122
+
+Bugfixes:
+  * SIM-2124: Fixed problem with instance state filter in excel mapping
+
+***
+
 ### 0.2.121
 
 New Features:
