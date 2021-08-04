@@ -1,3 +1,10 @@
+### 0.2.123
+
+Bugfixes:
+  * SIM-2126: Fixed a problem with geometric properties not being transferred by the Excel Mapping
+
+***
+
 ### 0.2.122
 
 Bugfixes:
