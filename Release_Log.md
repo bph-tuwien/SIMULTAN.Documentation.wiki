@@ -1,3 +1,10 @@
+### 0.2.124
+
+Bugfixes:
+  * SIM-2131: Fixed performance problems with opening geometry models which have conflicting structures in components
+
+***
+
 ### 0.2.123
 
 Bugfixes:
