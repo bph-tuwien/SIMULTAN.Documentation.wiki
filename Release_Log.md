@@ -1,3 +1,9 @@
+### 0.2.125
+
+Bugfixes:
+  * SIM-2129: All components in user component list now loaded correctly.
+
+***
 ### 0.2.124
 
 Bugfixes:
