@@ -1,7 +1,14 @@
+### 0.2.126
+
+Bugfixes:
+  * SIM-2134: Fixed project loading error (due to duplicate Ids)
+
+***
+
 ### 0.2.125
 
 Bugfixes:
-  * SIM-2129: All components in user component list now loaded correctly.
+  * SIM-2129: All components in user component list are now loaded correctly.
 
 ***
 ### 0.2.124
