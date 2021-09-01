@@ -481,3 +481,12 @@ Bugfixes:
 ***
 
 Upcoming:
+
+### 0.2.128
+
+Bugfixes:
+  * SIM-2132: New components can be added to sub-components in user component lists.
+  * SIM-2072: Prevent creation of recursive component hierarchies causing stack overflows.
+  * SIM-2141: Deleting Component and its´ children at the same time throws NullReferenceException
+  * SIM-2139: Entering too many numbers in the move window causes a numeric overflow
+  * SIM-2138: Cleanup deletes parent-child relations
