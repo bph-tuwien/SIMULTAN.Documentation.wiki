@@ -1,3 +1,10 @@
+### 0.2.127
+
+Bugfixes:
+  * Fixed problem with loading plugins with certain configurations
+
+***
+
 ### 0.2.126
 
 Bugfixes:
