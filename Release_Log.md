@@ -1,7 +1,13 @@
+### 0.2.129
+
+Bugfixes:
+ * SIM-2144: New Project/Save Project As crashes with message "This file's last write access lies in the future!"
+
+***
+
 ### 0.2.128
 
 Bugfixes:
-
   * SIM-2072: Prevent creation of recursive component hierarchies causing stack overflows.
   * SIM-2132: New components can be added to sub-components in user component lists.
   * SIM-2138: Cleanup deletes parent-child relations
