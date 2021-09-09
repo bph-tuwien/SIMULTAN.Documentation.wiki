@@ -1,3 +1,8 @@
+### 0.2.130
+
+Bugfixes:
+ * SIM-2097: Submeshes are now correctly initially georeferenced and networks are ignored.
+
 ### 0.2.129
 
 Bugfixes:
