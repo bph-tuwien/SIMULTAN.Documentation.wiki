@@ -1,7 +1,17 @@
 ### 0.2.130
 
+New Features:
+  * Shortcuts in the Component List:
+    * Delete in the ComponentList (DEL)
+    * Copy Cut Paste in the ComponentList (CTRL+C, CTRL+X, CTRL+V)
+    * Save project (CTRL+S)
+
 Bugfixes:
- * SIM-2097: Submeshes are now correctly initially georeferenced and networks are ignored.
+ * SIM-2097: Submeshes now have correct initial GeorefReferences and networks are ignored.
+ * SIM-2110: Fixed problem with passwords that contain an &
+ * Fixed a bug where users couldn't get a role assigned
+
+***
 
 ### 0.2.129
 
