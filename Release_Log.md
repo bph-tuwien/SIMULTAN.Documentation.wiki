@@ -1,3 +1,10 @@
+### 0.2.131
+
+Bugfixes:
+  * SIM-2058, SIM-2156: Fixed crash of the plugin manager when plugins do not provide an icon
+
+***
+
 ### 0.2.130
 
 New Features:
