@@ -522,3 +522,6 @@ Bugfixes:
 ***
 
 Upcoming:
+
+Bugfixes:
+ * SIM-2158: Renaming Faces in the GeometryViewer does not change Component names
