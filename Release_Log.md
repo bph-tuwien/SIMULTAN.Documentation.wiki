@@ -526,3 +526,4 @@ Upcoming:
 Bugfixes:
   * SIM-2168: Fixed crash when opening projects with empty component placeholder
   * SIM-2172: Unable to assign multiple outputs to calculation
+  * SIM-2173: Geometry viewer doesn't work anymore
