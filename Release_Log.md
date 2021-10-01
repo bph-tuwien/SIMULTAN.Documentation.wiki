@@ -10,6 +10,16 @@ Bugfixes:
 
 ***
 
+### 0.2.132
+
+Improvements:
+  * Reduced the size of the application package by several MB
+
+Bugfixes:
+  * SIM-2158: Renaming Faces in the GeometryViewer does not change Component names
+
+***
+
 ### 0.2.131
 
 Bugfixes:
