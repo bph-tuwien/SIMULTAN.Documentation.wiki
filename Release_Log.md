@@ -1,3 +1,15 @@
+### 0.2.132
+
+New Features:
+  * Converter for converting offset faces to a regular geometry model
+
+Bugfixes:
+  * SIM-2168: Fixed crash when opening projects with empty component placeholder
+  * SIM-2172: Unable to assign multiple outputs to calculation
+  * SIM-2173: Geometry viewer doesn't work anymore
+
+***
+
 ### 0.2.131
 
 Bugfixes:
@@ -523,7 +535,3 @@ Bugfixes:
 
 Upcoming:
 
-Bugfixes:
-  * SIM-2168: Fixed crash when opening projects with empty component placeholder
-  * SIM-2172: Unable to assign multiple outputs to calculation
-  * SIM-2173: Geometry viewer doesn't work anymore
