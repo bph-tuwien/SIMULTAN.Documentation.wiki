@@ -1,3 +1,16 @@
+### 0.2.134
+
+New Features:
+  * Camera panning around the globe
+    * Pan the camera with the mouse wheel button, or the right mouse button when zoomed out
+
+Changes:
+  * When zooming out in the siteplanner, right mouse button acts as panning instead of rotation
+  * Better in memory tile caching
+  * Tile errors should appear less often
+
+***
+
 ### 0.2.133
 
 New Features:
