@@ -1,3 +1,11 @@
+### 0.2.135
+
+Bugfixes:
+  * SIM-2176: Fixed AccessDeniedException when propagating a referenced parameter value in a multi user setup
+  * SIM-2177: Camera not stuck anymore when panning around and camera position gets too close to target.
+
+***
+
 ### 0.2.134
 
 New Features:
