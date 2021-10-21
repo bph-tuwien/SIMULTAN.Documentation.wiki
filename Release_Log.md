@@ -1,3 +1,10 @@
+### 0.2.136
+
+Bugfixes:
+  * Fixed documentation not deploying properly.
+
+***
+
 ### 0.2.135
 
 Bugfixes:
