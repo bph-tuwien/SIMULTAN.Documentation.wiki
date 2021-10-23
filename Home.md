@@ -144,7 +144,11 @@ Basic setup of Building
 
      Analysis
          Shading
+            Calculation Setup
+            
+
          Outdoor Noise
+
          Thermal Comfort and Energy Need
             SimulationSetup
             Results
