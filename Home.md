@@ -70,11 +70,9 @@ Basic setup of Building
        Basement -1
           Zone 0002
           
-
        Ground Floor
           Zone 0003
           
-
        1st Floor
           Zone 0004
           
@@ -99,8 +97,36 @@ Basic setup of Building
        Curtain Walls (EN ISO 12631 or measured xxx)
        Stairs
 
+    Building Services
+
+      Water
+        ColdWater
+        HotWater
+      Lighting
+      Ventilation
+      Heating
+      Cooling
+
+      Shading
+      Building Automation
+
+
+      Transportation
+        Elevators
+        Escalators 
+        Rolling Belts
+
+      Fire Safety
+      Security and Alarm System
+
+      Refrigaration
+
+      Seminar, Meeting Conference Rooms
+      Workshops
+      Laboratories
+      
+
        
-    HVAC
 
     UsageUnits
 
