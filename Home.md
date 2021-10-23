@@ -22,6 +22,8 @@ External Tools
 
 ***
 
+_
+
 Basic setup of Building
 
  Surroundings
@@ -63,7 +65,7 @@ Basic setup of Building
             
       
 
-    List_of_Volumes
+    List of Volumes
        Basement -2
           Zone 0001
           
@@ -83,7 +85,7 @@ Basic setup of Building
           Room 0003
           Room 0004
 
-    Allocation_of_Constructions
+    Allocation of Constructions
        Walls
        Ceilings
        Roofs
@@ -196,8 +198,9 @@ Basic setup of Building
                    District Cooling
       
 
-              
-         
+_
+
+
     
 
 [[License|License]]
