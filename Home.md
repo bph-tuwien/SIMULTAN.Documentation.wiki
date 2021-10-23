@@ -222,12 +222,24 @@ Basic setup of Building
      Analysis
          Shading
             Calculation Setup
-            
-
+           
          Outdoor Noise
 
          Thermal Comfort and Energy Need
             SimulationSetup
+
+            Boundary Conditions
+              Attached Building
+              Conditioned Appartment
+              Unconditioned Appartment
+
+              Ground Temperature
+                  Virtual Temperature/Humidity below Slab on Ground
+                  Virtual Temperature/Humidity close to Basement Walls
+
+
+
+
             Results
               Scenario 01
                  Thermal Comfort
