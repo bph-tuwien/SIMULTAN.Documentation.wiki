@@ -47,7 +47,7 @@ Basic setup of Building
        geographic altitude  (Seehöhe)
 
      Measurement Setup
-       https://library.wmo.int/doc_num.php?explnum_id=10616
+       [https://library.wmo.int/doc_num.php?explnum_id=10616]
 
        Sourrounding
        Sensors  
