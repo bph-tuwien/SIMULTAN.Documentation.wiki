@@ -18,4 +18,151 @@ External Tools
 - [[Electrical Grid Simulation|ElectricalGridSimulation]]
 - [[Cooling Network Simulation Files|CoolingNetworkFiles]]
 
+Basic setup of Building
+
+ Surroundings
+   Objects
+   Protected Trees
+   Streets
+
+   Outdoor Air Quality
+   Outdoor Noise
+   Ground Water
+   Flood Risk
+
+   
+ Property
+
+   Building regulations
+
+   Infrastructure
+     Electricity
+     Gas
+     District Heating
+     District Cooling
+   Protected Trees
+      
+ Object A
+    Performance
+      Economic sustainabilty
+      Social sustainabilty
+      Environmental sustainabilty
+
+      Thermal Comfort
+      Acoustic Comfort
+      Visual Comfort
+
+      Energy Need
+      Water Need
+      Gridload
+            
+      
+
+    List_of_Volumes
+       Basement -2
+          Zone 0001
+          
+       Basement -1
+          Zone 0002
+          
+
+       Ground Floor
+          Zone 0003
+          
+
+       1st Floor
+          Zone 0004
+          
+       2st Floor
+          Zone 0004
+          Room 0001
+          Room 0002
+          Room 0003
+          Room 0004
+
+    Allocation_of_Constructions
+       Walls
+       Ceilings
+       Roofs
+       Windows
+       Doors
+       Stairs
+
+    Constructions
+       HomInhomLayered_Walls_Roofs_Ceilings (EN ISO 6946 or measured  xxx)
+       Windows and Doors  (EN ISO 10077 or measured EN ISO 12567)
+       Curtain Walls (EN ISO 12631 or measured xxx)
+       Stairs
+
+       
+    HVAC
+
+    UsageUnits
+
+      Storage Rooms
+        Basement
+           Cellar
+              REF Zone0001
+        Ground Floor (UK)
+        1st Floor (UK)
+        
+      Staircase
+      Shaft 
+
+      Apartments
+         Ground Floor (UK)
+         1st Floor (UK)
+             Appartment 0101
+                REF Zone0001
+                REF Scaleable Profil
+          Appartment 0102
+                REF Room 0001
+                REF Room 0002
+                REF Room 0003
+                REF AbsProfil
+
+      Retailer
+
+      Restaurant
+
+
+              
+      UsageProfiles
+
+        Appartment _ Scaleable Profils
+           Appartment 1Person Absolut Profil
+           Appartment 2Person Absolut Profil
+
+        Retailer _ Scaleable Profils
+           RetailerTypA Absolut Profil
+           RetailerTypB Absolut Profil
+
+     Analysis
+         Shading
+         Outdoor Noise
+         Thermal Comfort and Energy Need
+            SimulationSetup
+            Results
+              Scenario 01
+                 Thermal Comfort
+
+                 Room Heating Cooling Load
+                 Room Electricity Load
+
+                 Building Heating Cooling Generation Load
+                 Building Electricity Generation Load
+
+                 Energy Need
+
+                 GridLoad
+                   Electricity
+                   Biomass
+                   District Heating
+                   District Cooling
+      
+
+              
+         
+    
+
 [[License|License]]
