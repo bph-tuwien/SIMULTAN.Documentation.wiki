@@ -27,6 +27,10 @@ External Tools
 Basic setup of Building
 
  Surroundings
+
+   geographic coordinate system
+     Reference Ellipsoid
+
    Objects
    Protected Trees
    Streets
@@ -36,8 +40,51 @@ Basic setup of Building
    Ground Water
    Flood Risk
 
+   Nearby Weather Stations
+     Wien Hohe Warte
+       geographical longitude  (Längengrad)
+       geographical latitude   (Breitengrad) 
+       geographic altitude  (Seehöhe)
+
+     Measurement Setup
+       https://library.wmo.int/doc_num.php?explnum_id=10616
+
+       Sourrounding
+       Sensors  
+         Air Temperature
+         Humidity
+         Air Pressure
+         Radiation
+           Solar Direct  
+           Global and Diffuse Sky
+           Total and Long-Wave Radiation
+           Daylight 
+
+         Surface Wind
+
+         Precipitation 
+         Skytemperature
+
+         Clouds
+
+         Upper Wind
+         
+
+
+
+
+     Donaufeld
+
+     BOKU
+
+
    
  Property
+   Identification
+     Katastralgemeinde
+     Einlagenkennzahl
+     Adresses
+
 
    Building regulations
 
@@ -48,6 +95,9 @@ Basic setup of Building
      District Cooling
 
    Protected Trees
+
+
+      
       
  Object A
     Performance
