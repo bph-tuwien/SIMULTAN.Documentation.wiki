@@ -1,3 +1,10 @@
+### 0.2.137
+
+Changes:
+ * Increased a magical limit in the Excel-Mapping to temporarily solve a problem with missing mappings.
+
+***
+
 ### 0.2.136
 
 Bugfixes:
