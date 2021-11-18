@@ -1,3 +1,15 @@
+### 0.2.138
+
+Changes:
+ * OffsetFace Openings are now grouped by reference EdgeLoop
+
+Bugfixes:
+ * SIM-2155: Copy and paste shortcuts do not work in textboxes in the component list
+ * SIM-2215: Faces missing on geometry in SitePlanner
+ * SIM-2216: Live connection between GeometryViewer and SitePlanner lagging behind
+
+***
+
 ### 0.2.137
 
 Changes:
@@ -579,8 +591,3 @@ Bugfixes:
 ***
 
 Upcoming:
-
-Bugfixes:
- * SIM-2155: Copy and paste shortcuts do not work in textboxes in the component list
- * SIM-2215: Faces missing on geometry in SitePlanner
- * SIM-2216: Live connection between GeometryViewer and SitePlanner lagging behind
