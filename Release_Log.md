@@ -1,3 +1,10 @@
+### 0.2.139
+
+Changes:
+ * Refactored components and related classes
+
+***
+
 ### 0.2.138
 
 Changes:
