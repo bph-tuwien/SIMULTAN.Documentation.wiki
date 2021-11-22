@@ -1,3 +1,10 @@
+### 0.2.140
+
+Bugfixes:
+ * SIM-2219: Fixed bug where wrong type names where used in the ExcelMapping serialization
+
+***
+
 ### 0.2.139
 
 Changes:
