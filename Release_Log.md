@@ -1,3 +1,11 @@
+### 0.2.141
+
+Bugfixes:
+ * SIM-XXXX: Fixed problem with comparing slots of references in the Excel Mapping
+ * SIM-XXXX: Fixed problem with deserializing SimInstanceType
+
+***
+
 ### 0.2.140
 
 Bugfixes:
