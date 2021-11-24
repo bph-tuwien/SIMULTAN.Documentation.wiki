@@ -1,3 +1,10 @@
+### 0.2.142
+
+Bugfixes:
+ * SIM-2221: Assets loading is now working again
+
+***
+
 ### 0.2.141
 
 Bugfixes:
