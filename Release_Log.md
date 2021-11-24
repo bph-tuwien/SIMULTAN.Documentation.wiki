@@ -2,6 +2,7 @@
 
 Bugfixes:
  * SIM-2221: Assets loading is now working again
+ * SIM-2222: Fixed crash when deleting a parameter that is used in a ExcelUnmappingRule
 
 ***
 
