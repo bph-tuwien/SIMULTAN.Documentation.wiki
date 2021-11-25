@@ -1,3 +1,11 @@
+### 0.2.143
+
+Bugfixes:
+ * SIM-2223: Fixed crash when opening projects where calculations can't find parameters
+ * SIM-2224: Copy calculation does not unset parameters
+
+***
+
 ### 0.2.142
 
 Bugfixes:
