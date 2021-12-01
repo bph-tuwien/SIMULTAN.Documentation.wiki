@@ -1,3 +1,10 @@
+### 0.2.144
+
+Bugfixes:
+ * SIM-2225 - Fixed crash in Save As
+
+***
+
 ### 0.2.143
 
 Bugfixes:
