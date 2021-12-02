@@ -1,3 +1,10 @@
+### 0.2.145
+
+Bugfixes:
+ * SIM-2226: Fixed missing references after SaveAs 
+
+***
+
 ### 0.2.144
 
 Bugfixes:
