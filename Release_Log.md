@@ -1,3 +1,11 @@
+### 0.2.146
+
+Bugfixes:
+  * SIM-2247: Fixed missing Display Text for Rules in the Excel Mapping Window
+  * SIM-2248: Crash after Login
+
+***
+
 ### 0.2.145
 
 Bugfixes:
