@@ -1,3 +1,18 @@
+### 0.2.147
+
+Changes:
+ * Reworked references
+ * Size of Vertices can be adjusted in the GeometryViewer (see View menu)
+
+Bugfixes
+  * SIM-2249: Crash when dropping non top level components into a custom component list
+  * SIM-2250: Fixed error in german translation
+  * SIM-2251: Fixed crash when assigning a parameter with wrong InfoFlow to a Calculation by adding appropriate error messages
+  * SIM-2252: Fixed crash when adding a component to a UserComponentList and then closing the application
+  * SIM-2253: Fixed wrong item count in slot groups after adding/removing components
+
+***
+
 ### 0.2.146
 
 Bugfixes:
