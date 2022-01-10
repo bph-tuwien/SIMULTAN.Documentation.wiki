@@ -10,6 +10,7 @@ Bugfixes
   * SIM-2251: Fixed crash when assigning a parameter with wrong InfoFlow to a Calculation by adding appropriate error messages
   * SIM-2252: Fixed crash when adding a component to a UserComponentList and then closing the application
   * SIM-2253: Fixed wrong item count in slot groups after adding/removing components
+  * SIM-2255: Fixed crash when removing components from a custom component list
 
 ***
 
