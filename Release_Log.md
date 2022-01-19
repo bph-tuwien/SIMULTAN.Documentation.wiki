@@ -668,3 +668,6 @@ Bugfixes:
 ***
 
 Upcoming:
+
+Bugfixes:
+ * SIM-2259: Fixed crash when opening a SitePlanner project
