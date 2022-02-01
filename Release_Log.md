@@ -669,5 +669,9 @@ Bugfixes:
 
 Upcoming:
 
+Changes:
+ * Simultan does not react to file name changes on the filesystem level anymore due to current problems in the project handling. Will be reworked once the project management will be reworked.
+
 Bugfixes:
+ * SIM-2258: Simultan no longer crashed once an external program saves a file in the working directory.
  * SIM-2259: Fixed crash when opening a SitePlanner project
