@@ -1,8 +1,10 @@
 ### 0.2.148
 
+New Features:
+ * Adjustable Transparency for GeometryViewer (see View Menu)
+
 Changes:
  * Major rework of the project structure. Reduced number of Projects/Dlls
- * Adjustable Transparency for GeometryViewer (see View Menu)
  * Simultan does not react to file name changes on the filesystem level anymore due to current problems in the project handling. Will be reworked once the project management will be reworked.
 
 Bugfixes:
