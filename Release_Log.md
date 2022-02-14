@@ -1,3 +1,17 @@
+### 0.2.148
+
+Changes:
+ * Major rework of the project structure. Reduced number of Projects/Dlls
+ * Adjustable Transparency for GeometryViewer (see View Menu)
+ * Simultan does not react to file name changes on the filesystem level anymore due to current problems in the project handling. Will be reworked once the project management will be reworked.
+
+Bugfixes:
+ * SIM-2258: Simultan no longer crashed when an external program saves a file in the working directory.
+ * SIM-2259: Fixed crash when opening a SitePlanner project
+ * SIM-2256: VectorCalculationEditor: Average and All Results mode buttons are no longer interchanged
+
+***
+
 ### 0.2.147
 
 Changes:
@@ -668,10 +682,3 @@ Bugfixes:
 ***
 
 Upcoming:
-
-Changes:
- * Simultan does not react to file name changes on the filesystem level anymore due to current problems in the project handling. Will be reworked once the project management will be reworked.
-
-Bugfixes:
- * SIM-2258: Simultan no longer crashed once an external program saves a file in the working directory.
- * SIM-2259: Fixed crash when opening a SitePlanner project
