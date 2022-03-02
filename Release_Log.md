@@ -1,3 +1,13 @@
+### 0.2.149
+
+Bugfixes:
+ * SIM-2276: UserComponentLists are now properly cleared when changing projects.
+ * SIM-2308: Simultan does not crash anymore when you change a custom building color in the Siteplanner.
+ * SIM-2315: Fixed crash when assigning components in the SitePlanner.
+ * SIM-2324: Copying an Excel Tool no longer causes the mappings to be bound to the copy.
+
+***
+
 ### 0.2.148
 
 New Features:
