@@ -1,10 +1,12 @@
 ### 0.2.150
 
+New Features:
+ * SIM-2333: Added help text for the mode selection button (OEM2) in the GeometryViewer
+
 Bugfixes:
  * SIM-2327: Remove component button in GeometryViewer now has an icon
  * SIM-2332: Fixed crash when Attributes2D components point to invalid geometry types
  * SIM-2328: Fixed crash during aggregation
- * SIM-2333: Added help text for the mode selection button (OEM2) in the GeometryViewer
 
 ***
 
