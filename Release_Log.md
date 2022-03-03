@@ -1,3 +1,10 @@
+### 0.2.150
+
+Bugfixes:
+  * SIM-2327: Remove component button in GeometryViewer now has an icon
+
+***
+
 ### 0.2.149
 
 Bugfixes:
