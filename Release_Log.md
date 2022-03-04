@@ -705,4 +705,9 @@ Bugfixes:
 
 ***
 
+[Old Versions|OldVersions]
+
 Upcoming:
+
+Bugfixes:
+ * SIM-2335: Textboxes for X/Y/Z on Vertices are working well now
