@@ -1,3 +1,18 @@
+### 0.2.151
+
+New Features:
+  * Rework of the Component - Geometry Synchronization
+  * Components can now be assigned to Vertices and Edges
+  * Multiple components can be assigned to the same Geometry
+
+Changes:
+ * New Icons for Geometry Relations
+
+Bugfixes:
+ * SIM-2396: Fixed crash on reopening after network duplication
+
+***
+
 ### 0.2.150
 
 New Features:
