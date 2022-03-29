@@ -1,3 +1,9 @@
+### 0.2.152
+
+Bugfixes:
+  * SIM-2399: Entity3D subcomponents now get renamed when the Geometry name changes
+  * SIM-2400: Fixed references from SitePlannerProjects to other resources when using SaveAs
+
 ### 0.2.151
 
 New Features:
