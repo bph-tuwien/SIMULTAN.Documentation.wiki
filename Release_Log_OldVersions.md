@@ -1,0 +1,612 @@
+### 0.2.140
+
+Bugfixes:
+ * SIM-2219: Fixed bug where wrong type names where used in the ExcelMapping serialization
+
+***
+
+### 0.2.139
+
+Changes:
+ * Refactored components and related classes
+
+***
+
+### 0.2.138
+
+Changes:
+ * OffsetFace Openings are now grouped by reference EdgeLoop
+
+Bugfixes:
+ * SIM-2155: Copy and paste shortcuts do not work in textboxes in the component list
+ * SIM-2215: Faces missing on geometry in SitePlanner
+ * SIM-2216: Live connection between GeometryViewer and SitePlanner lagging behind
+
+***
+
+### 0.2.137
+
+Changes:
+ * Increased a magical limit in the Excel-Mapping to temporarily solve a problem with missing mappings.
+
+***
+
+### 0.2.136
+
+Bugfixes:
+  * Fixed documentation not deploying properly.
+
+***
+
+### 0.2.135
+
+Bugfixes:
+  * SIM-2176: Fixed AccessDeniedException when propagating a referenced parameter value in a multi user setup
+  * SIM-2177: Camera not stuck anymore when panning around and camera position gets too close to target.
+
+***
+
+### 0.2.134
+
+New Features:
+  * Camera panning around the globe
+    * Pan the camera with the mouse wheel button, or the right mouse button when zoomed out
+
+Changes:
+  * When zooming out in the siteplanner, right mouse button acts as panning instead of rotation
+  * Better in memory tile caching
+  * Tile errors should appear less often
+
+***
+
+### 0.2.133
+
+New Features:
+  * Converter for converting offset faces to a regular geometry model
+
+Bugfixes:
+  * SIM-2168: Fixed crash when opening projects with empty component placeholder
+  * SIM-2172: Unable to assign multiple outputs to calculation
+  * SIM-2173: Geometry viewer doesn't work anymore
+
+***
+
+### 0.2.132
+
+Improvements:
+  * Reduced the size of the application package by several MB
+
+Bugfixes:
+  * SIM-2158: Renaming Faces in the GeometryViewer does not change Component names
+
+***
+
+### 0.2.131
+
+Bugfixes:
+  * SIM-2058, SIM-2156: Fixed crash of the plugin manager when plugins do not provide an icon
+
+***
+
+### 0.2.130
+
+New Features:
+  * Shortcuts in the Component List:
+    * Delete in the ComponentList (DEL)
+    * Copy Cut Paste in the ComponentList (CTRL+C, CTRL+X, CTRL+V)
+    * Save project (CTRL+S)
+
+Bugfixes:
+ * SIM-2097: Submeshes now have correct initial GeorefReferences and networks are ignored.
+ * SIM-2110: Fixed problem with passwords that contain an &
+ * Fixed a bug where users couldn't get a role assigned
+
+***
+
+### 0.2.129
+
+Bugfixes:
+ * SIM-2144: New Project/Save Project As crashes with message "This file's last write access lies in the future!"
+
+***
+
+### 0.2.128
+
+Bugfixes:
+  * SIM-2072: Prevent creation of recursive component hierarchies causing stack overflows.
+  * SIM-2132: New components can be added to sub-components in user component lists.
+  * SIM-2138: Cleanup deletes parent-child relations
+  * SIM-2139: Entering too many numbers in the move window causes a numeric overflow
+  * SIM-2141: Deleting Component and its´ children at the same time throws NullReferenceException
+  * SIM-2143: Aggregate crashes with a NullReferenceException
+
+***
+
+### 0.2.127
+
+Bugfixes:
+  * Fixed problem with loading plugins with certain configurations
+
+***
+
+### 0.2.126
+
+Bugfixes:
+  * SIM-2134: Fixed project loading error (due to duplicate Ids)
+
+***
+
+### 0.2.125
+
+Bugfixes:
+  * SIM-2129: All components in user component list are now loaded correctly.
+
+***
+### 0.2.124
+
+Bugfixes:
+  * SIM-2131: Fixed performance problems with opening geometry models which have conflicting structures in components
+
+***
+
+### 0.2.123
+
+Bugfixes:
+  * SIM-2126: Fixed a problem with geometric properties not being transferred by the Excel Mapping
+
+***
+
+### 0.2.122
+
+Bugfixes:
+  * SIM-2124: Fixed problem with instance state filter in excel mapping
+
+***
+
+### 0.2.121
+
+New Features:
+  * Added User Component Lists (UCL)
+    * Can be added and opened in the Project Explorer
+    * Any Component can be added to multiple UCLs
+    * Components can be added to the top level of the UCL via drag and drop or the context menu
+    * Top level Components in the UCL can only be detached and not directly deleted to mitigate possible unwanted deletions
+
+Changes:
+ * Refactored Instances. 
+
+***
+
+### 0.2.120
+
+Info:
+
+ * Added [[Georeferencing Documentation|GeoReferencing]]
+
+Bugfixes:
+
+ * SIM-2095: Made initial estimate more robust, added better error message when no suitable vertices for Georeferencing could be found, buildings that failed Georeferencing can now be deleted properly
+
+***
+
+### 0.2.119
+
+Changes:
+ * Enabled HTTPS certificate validation for AutoUpdate
+
+Bugfixes:
+ * SIM-2086: Fixed initial georeference coordinates not generating properly for simple meshes
+ * SIM-2087: Fixed move and rotate operation not working when CTRL is pressed
+
+***
+
+### 0.2.118
+
+New Features:
+  * Buildings without geo references can be put into the SitePlanner
+  * Buildings can now be moved and rotated in the SitePlanner
+  * Building geometry can now be opened by double clicking in the SitePlanner
+
+Bugfixes:
+  * SIM-2078: Fixed crash when using a reference parameter in a calculation that doesn't have a valid target
+
+***
+
+### 0.2.117
+
+Internal changes needed for SDK Releases
+
+***
+
+### 0.2.116:
+
+Bugfixes:
+ * SIM-2060: Added file version to SitePlanner files
+ * SIM-2062: Fixed crash when the batch timer runs after removing a GeometryModel from the ModelStore
+
+***
+
+### 0.2.114 & 0.2.115:
+
+Bugfixes:
+ * SIM-2056: Improved Geometric Orientation calculation for excel mapping
+
+***
+
+### 0.2.113
+
+Changes:
+ * Reworked IPluginData for Plugins
+ * Enabled InstanceViewer for all users
+
+Bugfixes
+ * SIM-2053: GeometryViewer - Exit now closes the GeometryViewer window only
+ * SIM-2054: Parameter IsAutoGenerated gets saved
+ * SIM-2055: Fixed crash when creating and opening a new SitePlanner resource
+ * SIM-2043: Dynamic tile viewport calculation now takes actual distance to the earths geoid into account, so that it fills out the window better in most cases.
+
+***
+
+### 0.2.112
+
+Bugfixes:
+ * Fixed bugs and forgot to write the message before forgetting what I did :)
+
+***
+
+### 0.2.111
+
+Bugfixes
+ * Fixed problem with global locations in the SAVE AS functionality
+ * Fixed another problem due to missing version in multivalue file
+ * Fixed problem with ids when loading projects with public component files
+ * Fixed bug where parameters didn't update their value when switching propagation to REF_IN
+ * Fixed problem with excel tool importing (parameter unmapping rules)
+
+***
+
+### 0.2.110
+
+Bugfixes:
+ * SIM-2046: Fixed component export when referenced components are in the same subtree
+
+***
+
+### 0.2.109
+
+Changes:
+ * When importing projects with duplicate ids an error log is produced
+
+Bugfixes:
+ * SIM-2049: Corrupted projects with duplicate Ids can be opened
+
+***
+
+### 0.2.108
+
+Bugfixes:
+  * SIM-2038: Walls in Volume Components are duplicated
+
+***
+
+### 0.2.107
+
+Bugfixes:
+  * SIM-2036: Fixed crash when copying components which have references attached
+  * SIM-2037: Fixed problem with unauthorized write accesses while loading Geometry files.
+
+***
+
+### 0.2.106
+
+New Features:
+ * Added dynamic terrain to the siteplanner
+ * Exporter plugin for pressure calculation in flow-networks
+ * New UI for MultiValue calculations
+
+Reworking of:
+* MultiValues
+* Parameters
+* Calculations
+* Calculator Mappings
+
+***
+
+### 0.2.105
+
+New Features:
+ * GeometryViewer: Added buttons for faster creation of room lists
+
+Improvements:
+ * Slightly faster synchronization between geometry and components
+
+***
+
+### 0.2.104
+
+New Features:
+ * Added Icon buttons to add resources with fewer clicks
+
+Bugfixes:
+ * SIM-1949: Fixed display of Table Units
+ * SIM-1954: Fixed crash when removing/readding edge and then deleting another edge
+ * SIM-1958: Fixed endless loop while executing Excel mappings along references
+ * SIM-1944: Fixed crash when copy and open a map
+ * SIM-1958: Fixed endless loop while executing Excel mappings along references
+
+***
+
+### 0.2.103
+
+Bugfixes:
+ * SIM-1955: Fixed crash when deleting a network edge while syncing with the GeometryViewer
+ * SIM-1951: Tables now work correctly after duplicating them
+ * SIM-1948: Fixed cleanup problem with opening faces
+ * SIM-1918: Fixed problem with removing missing Geo-References
+
+***
+
+### 0.2.102
+
+Bugfixes:
+ * SIM-1942, SIM-1941: GeoMaps can now be imported again into the siteplanner
+
+***
+
+### 0.2.101
+
+New Features:
+  * Added S3ElevationProvider plugin for worldwide elevation data [[Tutorial Video]](https://owncloud.tuwien.ac.at/index.php/s/nuEDDT1XwEz6qUr) [[GeoRef clarification video]](https://owncloud.tuwien.ac.at/index.php/s/F6PMT0KjBO4JRZc)
+  * GeoMaps can now use elevation data provided by elevation providers (if one is installed as a plugin)
+    * In Siteplanner select a GeoMap, change the provider in the Property Editor, optionally change the grid resolution
+  * The height value of geo references can now be retrieved from an elevation provider
+    * Click the get height button in the geo reference dialog, select provider to use
+  * Import CSV File into existing MultiValue Table while preserving value pointer
+
+Changes:
+  * The delete button in the Siteplanner is now a single button for both buildings and GeoMaps
+
+***
+
+### 0.2.100
+
+Changes:
+  * MaxElements has to be between 0 and 20000 (obviously, 500 was still too low :))
+
+***
+
+### 0.2.99
+
+Changes:
+  * MaxElements has to be between 0 and 500 (obviously, 100 was too low :))
+
+***
+
+### 0.2.98
+
+Bugfixes:
+ * SIM-1879: Fixed not all Bauteilaufbauten are mapped to Excel
+ * SIM-1930: Fixed the offset behaviour when mapping topology
+ * SIM-1872: Fixed the Excel export error due to mapping out of the sheet's range
+
+***
+
+### 0.2.97
+
+Changes:
+ * Excel Rules can now filter for "Describes Face" and "Describes Volume" Geometric-Relations
+ * Changed default values for Excel Mapping Rules (hope this now prevents crashing too often):
+   * MaxElements = 10, MaxHierarchy = 3
+   * By default only the subtree is traversed
+ * MaxElements has to be between 0 and 100
+ * MaxHierarchy has to be between 0 and 10
+
+Bugfixes:
+ * SIM-1927: Fixed another crash during aggregation
+ * SIM-1894: MultiValueTable Editor: Insert above and Insert below are no longer exchanged
+ * SIM-1925: Fixed crash when importing zip-file with components that have more than one geometric relation
+ * SIM-1928: Fixed crash when exporting components and using a name that already exists
+ * SIM-1819: Fixed another crash when importing exported components
+ * SIM-1697: Fixed problem with missing references after importing a component library
+
+***
+
+### 0.2.96
+
+Bugfixes:
+ * SIM-1921: Creating a new ValueField (Field3D) no longer crashes
+ * SIM-1922: Aggregate no longer crashes
+
+***
+
+### 0.2.95
+
+Bugfixes:
+ * SIM-1917: assimp.dll is now correctly deployed, fixing obj/fbx not working.
+
+***
+
+### 0.2.94
+
+Bugfixes: 
+ * SIM-1903: Fixed multiple imports when GeometryViewer is reopened
+ * SIM-1902 & SIM-1904: Updated to newer Assimp version so it does not crash on NaN/Inf values in Texture coordinates
+ * SIM-1906: Event now propagated properly so the changes on the proxy geometry persist correctly
+ * SIM-1905: Assimp error message now included when an import error occurrs
+
+***
+
+### 0.2.93
+
+New Features:
+
+ * .obj and .fbx 3D-model support for network nodes [[Tutorial Video]](https://owncloud.tuwien.ac.at/index.php/s/KNyF4WAJ8S6oH1n)
+
+Changes:
+
+ * Network node default scale set to 1.0
+ 
+Bugfixes:
+
+ * SIM-1836: .mtl files for obj models are not necessary anymore
+
+***
+
+### 0.2.92
+
+New Features:
+ * Targets of References and Reference Placeholders can be selected via Dialog (ContextMenu > Select Component)
+ * Added special selection for selecting edges where a volume is not closed
+
+Bugfixes:
+ * SIM-1890: "Remove Reference" now works on all selected references
+
+***
+
+### 0.2.91
+
+New Features:
+
+ * Parameter which are used as Ouput in Vector Calculations now copy the ValueField when copying the Component
+ * ValueField pointer can be duplicate on Parameters (see ContextMenu of Parameters)
+
+Bugfixes:
+
+ * SIM-1875, SIM-1876: Components are disassociated when merging volumes
+ * Generated subcomponents are automatically removed when a face is deleted
+ * SIM-1882: Fixed "Remove missing geometric references" menu entry (enabled it)
+ * SIM-1881: Electrical Grid Simulation no longer crashes when a Consumer node is not attached to a Load Profile node.
+ * SIM-1854: MultiValuePointer displays the correct value now in the selection dialog for MultiValueTables
+ * SIM-1853: MultiValueTable names could not be modified from the editor
+
+***
+
+### 0.2.90
+
+ * Really fixed the problem with vector calculations we tried to fix in 0.2.89
+
+***
+
+### 0.2.89
+
+Bugfixes:
+ * SIM-1858: Excel to Parameter mappings are now stored correctly.
+ * Fixed problems with vector calculations
+
+***
+
+### 0.2.88
+
+Bugfixes:
+ * SIM-1851: Fixed crash when deleting Table columns/rows
+ * SIM-1850: Cleanup caused problems when several degenerated faces are adjacent to each other
+
+***
+
+### 0.2.87
+
+Changes:
+ * SIM-1839: Sub-Geometry is moved with the selected geometry when assigning a new layer
+ * SIM-1846: Hole faces are not displayed as selected when selecting a Volume
+
+Bugfixes:
+ * SIM-1841: Fixed layout problems in the Layer drop-down menu
+ * SIM-1843: Enabled mouse-wheel scrolling in the Layer drop-down menu
+ * SIM-1835: Cleanup is (hopefully) not creating any duplicate components anymore
+
+***
+
+### 0.2.86
+
+Improvement:
+ * Improved error messages when a face split failed with the name of the face.
+ * Improved overall performance of the GeometryViewer
+
+Bugfixes:
+ * SIM-1829: Fixed a cleanup crash caused by a wrong order of newly created EdgeLoop Vertices
+ * SIM-1830: Extrude crashes no longer
+ * SIM-1831: Volumes selection is again visible in the 3D view
+
+***
+
+### 0.2.85
+Bugfixes:
+ * Error messages during clean-up improved
+ * 1807: The sub-components of components connected to geometry are updated properly (cut out a hole in a face and switch btw. Keep and Delete multiple times)
+ * 1828: The component topology maps correctly under application of the Excel Mapping Tools
+ * 1832: All fonts relevant for symbols in the UI are restored
+
+***
+
+### 0.2.84
+
+Bugfixes:
+ * SIM-1820: Cleanup crashes in some line-line intersection configurations
+ * SIM-1823: GeometryManager search doesn't show correct layers when filtering by Geometry ID
+
+***
+
+### 0.2.83
+
+Bugfixes:
+ * SIM-1818: Fixed crashes when component names contain < > & "
+ * SIM-1810: GeometryManager search bar now scales correctly
+ * SIM-1764: Show selection only now really shows all selected geometry
+
+Upcoming Features:
+ * obj geometry file import for network nodes as ProxyGeometry
+
+***
+
+### 0.2.82
+
+New Features:
+ * Calculator Mappings: Calculations in components can be used by other components [\[Video Tutorial\]](https://youtu.be/bWtvbFNPgso)
+
+Bugfixes:
+ * SIM-1769: Crash when editing a duplicated Excel Tool
+ * SIM-1774: Excel mapping: Table headers are not scrolling horizontally
+
+***
+
+### 0.2.81
+
+Changes:
+  * Reworked Geometry Manager UI.
+
+***
+
+### 0.2.80
+
+Bugfixes:
+ * SIM-1791: Reenabled offset surfaces
+
+***
+
+### 0.2.79
+
+New Features:
+  * Excel Rule Traversal can be performed with a dynamic offset (set the Traversal version of the rule to 1 in the property editor)
+
+***
+
+### 0.2.78
+
+Bugfixes:
+ * SIM-1786: Reenabled several cleanup operations
+
+***
+
+### 0.2.77
+
+Bugfixes:
+ * SIM-1773: Fixed crash when switching from a Geometry-State filter to some other filter in the Excel Mapping UI
+
+***
+
+[Old Versions|OldVersions]
+
+Upcoming:
+
+Bugfixes:
+ * SIM-2335: Textboxes for X/Y/Z on Vertices are working well now
