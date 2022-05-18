@@ -1,3 +1,11 @@
+### 0.2.154
+
+Bugfixes:
+  * SIM-2410: double.MaxValue and double.PositiveInfinity are handled inconsistently
+  * SIM-2415: Fixed crash when importing old project with duplicate Ids
+  * SIM-2416: Fixed crash when opening a SitePlanner file with missing GeoMap
+
+***
 
 ### 0.2.153
 
