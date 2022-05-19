@@ -1,3 +1,10 @@
+### 0.2.155
+
+Bugfixes:
+ * SIM-2417: Fixed problem with Siteplanner not loading references to non-toplevel components
+
+***
+
 ### 0.2.154
 
 Bugfixes:
