@@ -1,3 +1,12 @@
+### 0.2.156
+
+Bugfixes:
+ * SIM-2418: Fixed SitePlanner crashing when a building is deleted
+ * SIM-2419: Fixed JumpTo for referencing components
+ * SIM-2420: ReferencedBy displays the correct components (owner instead of target)
+
+***
+
 ### 0.2.155
 
 Bugfixes:
