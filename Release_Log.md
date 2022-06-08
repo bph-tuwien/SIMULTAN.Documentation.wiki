@@ -1,3 +1,10 @@
+### 0.2.157
+
+Bugfixes:
+ * SIM-2450: Added autogeneration for din/dout in Face components
+
+***
+
 ### 0.2.156
 
 Bugfixes:
