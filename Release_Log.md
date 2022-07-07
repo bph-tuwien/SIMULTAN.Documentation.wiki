@@ -1,3 +1,12 @@
+### 0.2.158
+
+Release Log Message:
+
+Bugfixes:
+  * Fixed problem with textbox content jumping by two pixels
+
+***
+
 ### 0.2.157
 
 Bugfixes:
