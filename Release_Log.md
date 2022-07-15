@@ -1,6 +1,19 @@
-### 0.2.158
+### 0.2.160 [dev]
 
-Release Log Message:
+Bugfix: 
+ * SIM-2485: Fixed problem with creating new projects
+
+***
+
+### 0.2.159 [dev]
+
+New Feature:
+ * New DXF Serializer
+ * New Networks (Block-Port Networks)
+
+***
+
+### 0.2.158
 
 Bugfixes:
   * Fixed problem with textbox content jumping by two pixels
