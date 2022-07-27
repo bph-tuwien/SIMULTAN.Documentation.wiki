@@ -1,3 +1,17 @@
+### 0.2.161 [dev]
+
+Changes:
+ * Updated plugins for the newest Version
+
+Bugfixes:
+ * SIM-2488	New Network Editor - Crash after deleting port
+ * SIM-2489	New Network Editor - Crash after removing port in component view
+ * SIM-2490	New Network Editor - Warning message when re-enabling propagation
+ * SIM-2491	New Network Editor - Propagation checkbox appears to be faulty
+ * SIM-2492	New Network Editor - Change subnetwork block appearance
+
+***
+
 ### 0.2.160 [dev]
 
 Bugfix: 
