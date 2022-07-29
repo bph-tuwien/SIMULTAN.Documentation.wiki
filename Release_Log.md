@@ -1,3 +1,13 @@
+### 0.2.162
+
+Bugfixes:
+ * SIM-2468: Deleting expanded component list yields in crash
+ * SIM-2495: Crash when trying to open old network
+ * SIM-2496: DXFSerializer misses instance to network assignments
+ * SIM-2497: Improved import of old masterfiles
+
+***
+
 ### 0.2.161 [dev]
 
 Changes:
