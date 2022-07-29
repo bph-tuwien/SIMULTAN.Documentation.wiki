@@ -1,10 +1,25 @@
 ### 0.2.162
 
+New Features:
+ * New DXF Serializer
+ * New Networks (Block-Port Networks)
+
+Changes:
+ * Updated plugins for the newest Version
+
 Bugfixes:
  * SIM-2468: Deleting expanded component list yields in crash
+ * SIM-2485: Fixed problem with creating new projects
+ * SIM-2488: New Network Editor - Crash after deleting port
+ * SIM-2489: New Network Editor - Crash after removing port in component view
+ * SIM-2490: New Network Editor - Warning message when re-enabling propagation
+ * SIM-2491: New Network Editor - Propagation checkbox appears to be faulty
+ * SIM-2492: New Network Editor - Change subnetwork block appearance
  * SIM-2495: Crash when trying to open old network
  * SIM-2496: DXFSerializer misses instance to network assignments
  * SIM-2497: Improved import of old masterfiles
+
+Releases Dev Versions 0.2.159-0.2.161
 
 ***
 
