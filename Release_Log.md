@@ -1,3 +1,27 @@
+### 0.2.163
+
+Release Log Message:
+
+New Features:
+* OnImportCoolingNetworkCommand --> StartImport happens with parallelization. (Task)
+
+Changes:
+* StartImport happens with parallelization. (Task)
+
+Bugfixes:
+* VentillationExporter had Deprecated packages.
+* SIM-2498: Fixed associated components on geometry do not get removed anymore on cleanup. Split and merged geometry also retains their components.
+* SIM-2509: User lists get correctly parsed in component files from vertion 6-8
+* SIM-2510: Fixed wrongly displayed delete button in the Excel Tool filter list
+* SIM-2519 - Changing the Color Theme of Simultan crashes
+* SIM-2523: Fixed contained hole cleanup
+* SIM-2522: fixed offset surface recalculation not updating values in geometry and parameters
+* SIM-2520: fixed crash on resizing tables
+* SIM-2517: Disabled copy/paste on of components directly on a user component list
+* SIM-1844: fixed selection edgeloop not selecting edges
+
+***
+
 ### 0.2.162
 
 New Features:
