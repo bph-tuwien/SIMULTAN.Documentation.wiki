@@ -1,6 +1,19 @@
-### 0.2.163
+### 0.2.164
 
-Release Log Message:
+New Features:
+  * ValueMapping in the GeometryViewer
+
+Changes:
+  * Refactored ValueMappings such that they are separate SimObjects now
+  * Performance improvements when deleing large component subtrees
+  * Improved performance of cleanup and batch operations
+
+Bugfixes:
+  * SIM-2534: Fixed a memory leak in the GeometryViewer which prevented Geometry UIs from being unloaded
+
+***
+
+### 0.2.163
 
 New Features:
 * OnImportCoolingNetworkCommand --> StartImport happens with parallelization. (Task)
