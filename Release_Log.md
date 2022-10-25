@@ -1,3 +1,14 @@
+### 0.3.0
+
+New Features:
+  * Added Taxonomies
+
+Changes:
+  * Replaced reserved parameter names with default taxonomy
+  * Overall performance improvements and memory usage optimization
+
+***
+
 ### 0.2.164
 
 New Features:
