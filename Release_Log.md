@@ -1,3 +1,19 @@
+### 0.3.2
+
+Bugfixes:
+  * SIM-2553: Fixed crash when opening geometry models
+
+***
+
+### 0.3.1
+
+Bugfixes:
+  * SIM-2544 CSV Import Crash
+  * SIM-2545 CSV character Set German Umlaut and Power 2 / 3 not correct after import
+  * SIM-2548: Fixed import of obj files where the path contains Umlaute
+
+***
+
 ### 0.3.0
 
 New Features:
