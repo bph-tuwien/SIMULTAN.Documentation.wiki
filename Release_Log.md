@@ -305,4 +305,6 @@ Bugfixes:
 
 Upcoming:
 
-
+Changes:
+  * Improved selection speed when selecting large amounts of geometry
+  * Improved selected speed when selecting large number of items in the ComponentList
