@@ -1,3 +1,19 @@
+### 0.3.3
+
+New Features:
+  * DXF Importer Plugin now displays progress and validation messages
+  * Added setting to the DXF Importer to scale the model on import (helps with DXF files which are drawn in different units than meters)
+
+Changes:
+  * Improved selection speed when selecting large amounts of geometry
+  * Improved selection speed when selecting large number of items in the ComponentList
+  * Acceleration structures during cleanup now use a maximum number of cells to prevent Out-Of-Memory issues
+
+Bugfixes:
+  * SIM-2572: Fixed component library import crashing if it contains component placeholders
+
+***
+
 ### 0.3.2
 
 Bugfixes:
@@ -305,6 +321,4 @@ Bugfixes:
 
 Upcoming:
 
-Changes:
-  * Improved selection speed when selecting large amounts of geometry
-  * Improved selected speed when selecting large number of items in the ComponentList
+
