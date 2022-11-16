@@ -1,3 +1,10 @@
+### 0.3.4
+
+Bugfixes:
+  * SIM-2574: Fixed crash when updating properties from a different thread
+
+***
+
 ### 0.3.3
 
 New Features:
