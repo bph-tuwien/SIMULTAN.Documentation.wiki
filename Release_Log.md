@@ -1,3 +1,10 @@
+### 0.3.5
+
+Bugfixes:
+  * SIM-2578: Fixed missing commands in PropertyEditor
+
+***
+
 ### 0.3.4
 
 Bugfixes:
