@@ -2,6 +2,7 @@
 
 Bugfixes:
   * SIM-2578: Fixed missing commands in PropertyEditor
+  * SIM-2580: GeometryViewer no longer crashes when deleting an opening in a volume with assigned component
 
 ***
 
