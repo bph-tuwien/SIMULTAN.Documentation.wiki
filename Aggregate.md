@@ -1,11 +1,11 @@
 # Aggregate
 
-<img align=top src="./aggregation_images/Slide1.svg" />
+![Slide1](https://raw.githubusercontent.com/wiki/bph-tuwien/SIMULTAN.Documentation/aggregation_images/Slide1.SVG)
 
-![](aggregation_images\Slide2.svg)
+![Slide2](https://raw.githubusercontent.com/wiki/bph-tuwien/SIMULTAN.Documentation/aggregation_images/Slide2.SVG)
 
-![](aggregation_images\Slide3.svg)
+![Slide3](https://raw.githubusercontent.com/wiki/bph-tuwien/SIMULTAN.Documentation/aggregation_images/Slide3.SVG)
 
-![](aggregation_images\Slide4.svg)
+![Slide4](https://raw.githubusercontent.com/wiki/bph-tuwien/SIMULTAN.Documentation/aggregation_images/Slide4.SVG)
 
-![](aggregation_images\Slide5.svg)
+![Slide5](https://raw.githubusercontent.com/wiki/bph-tuwien/SIMULTAN.Documentation/aggregation_images/Slide5.SVG)
