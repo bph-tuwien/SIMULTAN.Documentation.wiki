@@ -1,3 +1,10 @@
+### 0.3.6
+
+Bugfixes:
+  * SIM-2592: Fixed aggregate (aggregate didn't do anything)
+
+***
+
 ### 0.3.5
 
 Bugfixes:
