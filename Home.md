@@ -10,6 +10,7 @@ Find the first steps about it under
 - [[Anlagen . Nutzung . Anforderungen . Mapping]]
 - [[Netzanalyse]]
 - [[GeoReferencing|GeoReferencing]]
+- [[Aggregate|Aggregate]]
 
 Developers:
 - [[Plugins|PluginsDev]]
