@@ -3,6 +3,7 @@
 Bugfixes:
   * SIM-2592: Fixed aggregate (aggregate didn't do anything)
   * SIM-2603: Fixed problem with sorting not changing
+  * SIM-2612: Fixed Siteplanner crashing sometimes on zoom to building
   * SIM-2613: Fixed crash when closing the GeometryViewer after the SitePlanner has been closed
 
 ***
