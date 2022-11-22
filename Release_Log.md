@@ -2,6 +2,7 @@
 
 Bugfixes:
   * SIM-2592: Fixed aggregate (aggregate didn't do anything)
+  * SIM-2603: Fixed problem with sorting not changing
 
 ***
 
