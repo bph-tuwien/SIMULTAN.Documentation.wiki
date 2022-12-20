@@ -1,3 +1,13 @@
+### 0.3.7
+
+Bugfixes:
+  * SIM-2658: Deleting a volume in the GeometryViewer now also deletes contained hole faces (as long as they aren't used in another volume
+  * SIM-2660: NrTotal now only counts instances where the Geometry can be found
+  * SIM-2661: Fixed missing icon for missing geometry
+  * SIM-2662: Fixed "Remove Missing Geometry"
+
+***
+
 ### 0.3.6
 
 Bugfixes:
