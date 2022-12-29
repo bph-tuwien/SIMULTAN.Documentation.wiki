@@ -11,6 +11,7 @@ Find the first steps about it under
 - [[Netzanalyse]]
 - [[GeoReferencing|GeoReferencing]]
 - [[Aggregate|Aggregate]]
+- [[Taxonomies|Taxonomies]]
 
 Developers:
 - [[Plugins|PluginsDev]]
