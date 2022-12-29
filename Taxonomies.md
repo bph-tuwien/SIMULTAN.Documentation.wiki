@@ -1,10 +1,8 @@
-# Taxonomies
-
 Taxonomies are used to create hierarchical categorizations or classifications. In the case of the ComponentBuilder, they are currently used to specify Component Slots and can also be used as the name of a parameter.
 
 Default Taxonomies for Slots and for reserved Parameters are loaded with each project and cannot be edited directly nor deleted.
 
-## Managing Taxonomies
+# Managing Taxonomies
 
 ![](taxonomies/taxonomies.jpg)
 
@@ -16,7 +14,7 @@ Each taxonomy can have multiple taxonomy entries that can themselves have multip
 
 Each entry also has a name, description and an unique key. The key only needs to be unique inside of the taxonomy and one is generated upon creation but can be customized. The key is also used for lookup as the names and descriptions will later be localized.
 
-### Import / Export
+## Import / Export
 
 Taxonomies can be exported and imported via our [DXF](https://github.com/bph-tuwien/SIMULTAN/wiki/FORMAT_txdxf) format. Though the internal Ids do not get exported.
 
@@ -24,7 +22,7 @@ When importing, the ComponentBuilder tries to merge the imported taxonomies with
 
 The same also applies for the component export. If any exported component or parameter references a taxonomy entry, the whole taxonomy will be exported additionally.
 
-## Parameter Names
+# Parameter Names
 
 ![](taxonomies/parameter.jpg)
 
@@ -40,7 +38,7 @@ Once a parameter references an entry and the name is changed manually, the refer
 
 If the referenced taxonomy entry gets changed, the name of the parameter will also change to its new name. If the entry gets deleted, the parameter loses the reference to that entry but will keep the name.
 
-## Component Slots
+# Component Slots
 
 ![](taxonomies/slot.jpg)
 
