@@ -8,6 +8,7 @@ New UI
 - [[Anlagen . Nutzung . Anforderungen . Mapping]]
 - [[Netzanalyse]]
 - [[Main Application and additional Applications]]
+- [[Taxonomies]]
 
 
 Old UI
