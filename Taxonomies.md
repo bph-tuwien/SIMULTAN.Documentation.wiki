@@ -14,6 +14,8 @@ Each taxonomy can have multiple taxonomy entries that can themselves have multip
 
 Each entry also has a name, description and an unique key. The key only needs to be unique inside of the taxonomy and one is generated upon creation but can be customized. The key is also used for lookup as the names and descriptions will later be localized.
 
+Entries can be moved around inside of its taxonomy via drag and drop. Also multiple can be selected and moved around. Entries cannot be moved to a different taxonomy.
+
 ## Import / Export
 
 Taxonomies can be exported and imported via our [DXF](https://github.com/bph-tuwien/SIMULTAN/wiki/FORMAT_txdxf) format. Though the internal Ids do not get exported.
