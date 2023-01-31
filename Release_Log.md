@@ -1,3 +1,13 @@
+### 0.3.8
+
+New Features:
+  * Component slots now use taxonomy entries instead of a fixed set of enumeration values
+  * Geometric representation for SimNetworks
+  * Automatic generation of initial network geometries
+  * Handling of static and dynamic Blocks in geometry (rotation, and translate) (ALT + G and ALT + R) is used to transform static blocks separately. 
+
+***
+
 ### 0.3.7
 
 Bugfixes:
