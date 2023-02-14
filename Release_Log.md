@@ -1,3 +1,23 @@
+### 0.3.10
+
+New Features:
+ * Existing instances can now be added to network blocks, allowing the same object to be used in multiple networks
+
+Bugfixes:
+  * SIM-2714: Fixed a problem with the position of connectors between dynamic blocks
+
+***
+
+### 0.3.9
+
+New Features:
+  * Component slots now use taxonomy entries instead of a fixed set of enumeration values
+  * Geometric representation for SimNetworks
+  * Automatic generation of initial network geometries
+  * Handling of static and dynamic Blocks in geometry (rotation, and translate) (ALT + G and ALT + R) is used to transform static blocks separately. 
+
+***
+
 ### 0.3.8
 
 New Features:
