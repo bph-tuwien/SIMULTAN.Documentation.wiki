@@ -4,7 +4,7 @@
 Bugfixes:
 * SIM-2747: [Adding parameters to port components leads to crash](http://128.130.183.105:8081/browse/SIM-2747)
 
-
+***
 ### 0.3.10
 
 New Features:
