@@ -1,3 +1,9 @@
+### 0.3.12
+
+Bugfixes:
+  * SIM-2753: Fixed taxonomy entry search not giving the correctly selected element cause the previous selection was not cleared properly.
+  * SIM-1039: Fixed missing update of offset surfaces when geometry gets deleted.
+
 ### 0.3.11
 
 * Minor bug fix with Parameters assigned to SimNetwork ports.
