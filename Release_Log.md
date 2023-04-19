@@ -1,3 +1,35 @@
+### 0.4.0
+
+New Features:
+ * Parameters with different types 
+   * Primitive types double, int, string, bool
+   * Enum Parameter, based on taxonomy entries. Pick a taxonomy entry as source, direct children can be used as values
+ * SimMultiValueBigTables support different data types 
+   * Supported types: double, int, string, bool, Null
+ * GeometricSources for Parameter
+   *  Parameter receive their values from geometry, similar to MultiValuePointer
+ * New DataMapping 
+   * Different Rule Types: Component, Parameter, Instance Face, Volume
+   * Context sensitive Rules: Rules behave differently depending on their parent
+     * Example: Parameter Rules in a Component Rule map the Value of the Parameter, Parameter Rules in a Instance Rule map the instance Value of the Parameter.
+   * Allows direct mapping of Geometry without automatically generated components
+   * Allows direct mapping of Instances
+   * Replaces the old ExcelMapping
+   * Mapping is performed into a SimMultiValueBigTable which can then be transferred to Excel
+ * Geometric Relations
+    * Define a directed relation between two BaseGeometries, can be tagged with a taxonomy entry
+    * Can be created by selecting two base geometries and pressing Ctrl+P (previously parent) or by clicking the Ribbon button
+    * Edit relation type in the property editor of one of the geometries
+    * Added export with relations that exports all selected *.simgeo files with their relations and taxonomies
+      * Select in project explorer, right click, Export with relations
+      * Can be imported via the extra menu on the "Add Resource" button (Import Geometry with Relations)
+
+Changes:
+ * Removed all automatically generated Components and Parameters
+ * Removed the old Excel Mapping
+
+***
+
 ### 0.3.12
 
 Bugfixes:
