@@ -12,6 +12,7 @@ Find the first steps about it under
 - [[GeoReferencing|GeoReferencing]]
 - [[Aggregate|Aggregate]]
 - [[Taxonomies|Taxonomies]]
+- [[JSONExporter|JSONExporter]]
 
 Developers:
 - [[Plugins|PluginsDev]]
