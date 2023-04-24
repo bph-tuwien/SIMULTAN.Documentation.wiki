@@ -2,8 +2,8 @@
 
 The Simultan New UI is released! [[Release Log|Release_Log]]
 
-
 Find the first steps about it under
+
 - [[First steps|New-User-Interface----Get-Started!]]
 - [[Neues Projekt|Ein-neues-Projekt-starten---Component-Builder]]
 - [[Short Cuts|Short-Cuts]]
@@ -12,17 +12,16 @@ Find the first steps about it under
 - [[GeoReferencing|GeoReferencing]]
 - [[Aggregate|Aggregate]]
 - [[Taxonomies|Taxonomies]]
-
-Developers:
+- [[JSONExporter|JSONExporter]]
+  Developers:
 - [[Plugins|PluginsDev]]
 
 External Tools
+
 - [[Electrical Grid Simulation|ElectricalGridSimulation]]
 - [[Cooling Network Simulation Files|CoolingNetworkFiles]]
 
-
-
-***
+---
 
 ```
 
@@ -45,31 +44,31 @@ Basic setup of Building
    Nearby Weather Stations
      Wien Hohe Warte
        geographical longitude  (Längengrad)
-       geographical latitude   (Breitengrad) 
+       geographical latitude   (Breitengrad)
        geographic altitude  (Seehöhe)
 
      Measurement Setup
 
        Sourrounding
-       Sensors  
+       Sensors
          Air Temperature
          Humidity
          Air Pressure
          Radiation
-           Solar Direct  
+           Solar Direct
            Global and Diffuse Sky
            Total and Long-Wave Radiation
-           Daylight 
+           Daylight
 
          Surface Wind
 
-         Precipitation 
+         Precipitation
          Skytemperature
 
          Clouds
 
          Upper Wind
-         
+
 
 
 
@@ -79,7 +78,7 @@ Basic setup of Building
      BOKU
 
 
-   
+
  Property
    Identification
      Katastralgemeinde
@@ -98,8 +97,8 @@ Basic setup of Building
    Protected Trees
 
 
-      
-      
+
+
  Object A
     Performance
       Economic sustainabilty
@@ -113,22 +112,22 @@ Basic setup of Building
       Energy Need
       Water Need
       Gridload
-            
-      
+
+
 
     List of RefernceVolumes
        Basement -2
           Zone 0001
-          
+
        Basement -1
           Zone 0002
-          
+
        Ground Floor
           Zone 0003
-          
+
        1st Floor
           Zone 0004
-          
+
        2st Floor
           Zone 0004
           Room 0001
@@ -166,7 +165,7 @@ Basic setup of Building
 
       Transportation
         Elevators
-        Escalators 
+        Escalators
         Rolling Belts
 
       Fire Safety
@@ -177,9 +176,9 @@ Basic setup of Building
       Seminar, Meeting Conference Rooms
       Workshops
       Laboratories
-      
 
-       
+
+
 
     UsageUnits
 
@@ -189,9 +188,9 @@ Basic setup of Building
               REF Zone0001
         Ground Floor (UK)
         1st Floor (UK)
-        
+
       Staircase
-      Shaft 
+      Shaft
 
       Apartments
          Ground Floor (UK)
@@ -210,7 +209,7 @@ Basic setup of Building
       Restaurant
 
 
-              
+
       UsageProfiles
 
         Appartment _ Scaleable Profils
@@ -224,7 +223,7 @@ Basic setup of Building
      Analysis
          Shading
             Calculation Setup
-           
+
          Outdoor Noise
 
          Thermal Comfort and Energy Need
@@ -259,13 +258,10 @@ Basic setup of Building
                    Biomass
                    District Heating
                    District Cooling
-      
+
 ```
 
-
-Guide to Instruments and Methods of Observation - Measurement of Meteorological Variables 
-   https://library.wmo.int/doc_num.php?explnum_id=10616
-
-    
+Guide to Instruments and Methods of Observation - Measurement of Meteorological Variables
+https://library.wmo.int/doc_num.php?explnum_id=10616
 
 [[License|License]]
