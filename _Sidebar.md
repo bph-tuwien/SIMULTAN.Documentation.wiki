@@ -9,7 +9,7 @@ New UI
 - [[Netzanalyse]]
 - [[Main Application and additional Applications]]
 - [[Taxonomies]]
-- [[JSONExport]]
+- [[[JSONExporter]]]
 
 Old UI
 - [[Installation|InstallationOld]]
