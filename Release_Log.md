@@ -1,3 +1,10 @@
+### 0.4.1
+
+Bugfixes:
+* SIM-2834: Fixed problem with duplicate ids in old geometry files
+
+***
+
 ### 0.4.0
 
 New Features:
