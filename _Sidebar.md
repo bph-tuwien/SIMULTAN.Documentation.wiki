@@ -9,7 +9,7 @@ New UI
 - [[Netzanalyse]]
 - [[Main Application and additional Applications]]
 - [[Taxonomies]]
-- [[JSONExporter]]
+- [[JSON]]
 
 Old UI
 - [[Installation|InstallationOld]]
