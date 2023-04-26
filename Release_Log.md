@@ -1,3 +1,10 @@
+### 0.4.2
+
+Bugfixes:
+ * SIM-2836: Fixed bug where data mapping tools weren't saved
+
+***
+
 ### 0.4.1
 
 Bugfixes:
