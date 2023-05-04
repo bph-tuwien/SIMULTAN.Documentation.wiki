@@ -1,7 +1,7 @@
 ### 0.4.4
 
 New Features:
- * Resizeable Network Blocks
+ * Resizable Network Blocks
  * Adjustable line width for connections between Network Blocks
  * Cleanup Tolerance is now a setting of the geometry model instead of a per-user setting (See View/Settings Ribbon)
 
