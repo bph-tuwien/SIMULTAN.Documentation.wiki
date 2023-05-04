@@ -1,5 +1,22 @@
+### 0.4.4
+
+New Features:
+ * Resizeable Network Blocks
+ * Adjustable line width for connections between Network Blocks
+ * Cleanup Tolerance is now a setting of the geometry model instead of a per-user setting (See View/Settings Ribbon)
+
+Bugfixes:
+ * SIM-2839: Fixed crash/error on saving for older projects where geometry relations file was not created properly.
+ * SIM-2840: Fixed problem with opening the Taxonomy editor
+
+***
+
 ### 0.4.3
-*JSON Exporter for SimComponents and SimNetworks
+
+Bugfixes:
+ *JSON Exporter for SimComponents and SimNetworks
+
+***
 
 ### 0.4.2
 
