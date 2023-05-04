@@ -1,3 +1,10 @@
+### 0.4.5
+
+Bugfixes:
+ * SIM-2834: Fixed crash when swapping the direction of geometric relations
+
+***
+
 ### 0.4.4
 
 New Features:
