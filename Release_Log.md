@@ -1,3 +1,6 @@
+### 0.4.3
+*JSON Exporter for SimComponents and SimNetworks
+
 ### 0.4.2
 
 Bugfixes:
