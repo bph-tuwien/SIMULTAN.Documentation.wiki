@@ -1,3 +1,15 @@
+### 0.4.6
+
+Changes:
+  * Reworked offset calculation of data mapping rules
+  * Added additional options for reference point selection
+
+Bugfixes:
+  * SIM-2869: Fixed missing/wrong updating of referencing parameters when the reference changed
+  * SIM-2870: Fixed crash when loading projects with referencing parameters that have a taxonomy entry as name
+
+***
+
 ### 0.4.5
 
 Bugfixes:
