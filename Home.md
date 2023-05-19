@@ -17,6 +17,7 @@ Find the first steps about it under
 Developers:
 
 - [[Plugins|PluginsDev]]
+- [[Auto update DXF write tests version|Auto update DXF write tests version]]
 
 External Tools
 
