@@ -1,13 +1,7 @@
-### 0.4.7 (upcoming)
+### 0.4.7
 
-New Features:
-  * Added localization support to taxonomies
-    * Languages can be managed per taxonomy in the property editor
-    * Changing the language only changes the translation in the taxonomy editor for editing
-      * Empty fields show translation of previously selected language
-    * The currently selected language will be edited if changes are made
-    * Rest of the UI shows the language that is selected in the Options
-    * Use the square context menu on the language selection to copy or move the current translation to a different language
+Bugfixes:
+ * SIM-2874: Fixed a bug where referencing parameters weren't updated when a new reference is created
 
 ***
 
@@ -498,5 +492,15 @@ Bugfixes:
 [Old Versions](Release_Log_OldVersions)
 
 Upcoming:
+
+New Features:
+  * Added localization support to taxonomies
+    * Languages can be managed per taxonomy in the property editor
+    * Changing the language only changes the translation in the taxonomy editor for editing
+      * Empty fields show translation of previously selected language
+    * The currently selected language will be edited if changes are made
+    * Rest of the UI shows the language that is selected in the Options
+    * Use the square context menu on the language selection to copy or move the current translation to a different language
+
 
 
