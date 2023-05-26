@@ -1,3 +1,11 @@
+### 0.4.8
+
+Bugfixes:
+ * SIM-2906: Fixed crash when assigning Face sources to components attached to other geometries
+ * SIM-2907: Fixed most (but not all) wrong error messages with referencing parameters
+
+***
+
 ### 0.4.7
 
 Bugfixes:
