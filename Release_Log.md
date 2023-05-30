@@ -1,3 +1,10 @@
+### 0.4.9
+
+Bugfixes:
+  * SIM-2908: Crash when filtering taxonomies which have their description set to Null
+
+***
+
 ### 0.4.8
 
 Bugfixes:
