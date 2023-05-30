@@ -1,3 +1,10 @@
+### 0.4.10
+
+Bugfixes:
+  * SIM-2910: Fixed a crash when trying to connect two volumes
+
+***
+
 ### 0.4.9
 
 Bugfixes:
