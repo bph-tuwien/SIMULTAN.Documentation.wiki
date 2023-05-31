@@ -2,6 +2,10 @@
 
 Bugfixes:
   * SIM-2910: Fixed a crash when trying to connect two volumes
+  * SIM-2911: Generate components for ports when a component is assigned to a SimNetworkBlock
+  * SIM-2912: Fixed some missing ports after adding components to a SimNetworkBlock
+  * SIM-2915: Fixed problem with CSV importer when the file is opened in Excel
+  * SIM-2917: Fixed problem with deleting instances from the InstanceViewer
 
 ***
 
