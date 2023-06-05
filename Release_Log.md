@@ -1,3 +1,10 @@
+### 0.4.12
+
+Bugfixes:
+ * SIM-2928: Fixed crash with reevaluation of commands while closing a project
+
+***
+
 ### 0.4.11
 
 Bugfixes:
