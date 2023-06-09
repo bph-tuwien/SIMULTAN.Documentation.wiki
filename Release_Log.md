@@ -1,3 +1,24 @@
+### 0.4.13
+
+New Features:
+ * API: Several convenience methods for searching component trees
+ * The coloring logic for SimNetworks has been modified: The ports should get their parent element's (SimNetwork or SimNetworkBlock) color whenever they are created.  When the color of the parent is updated, the port should get the parent's color if the port's color is the same as the color of the block. 
+
+Bugfixes:
+ * SIM-2935: Fixed a problem where the user wasn't able to delete the port of a network when a geometry was assigned
+ * SIM-2936: Network geometry now saves it's positioning and size correctly
+ * SIM-2941: Connections between a static and dynamic ports are now updated according to the repositioning of the static port by it's parameters (instance and parameter parameter)
+ * SIM-2942: Connectors between static and dynamic blocks are now created properly whenever the geometry is opened, and a new connector is added
+ * SIM-2943: Fixed problem with the rotate method when the axis and the view direction were orthogonal
+ * SIM-2944: X,Y,Z parameters in static ports are now also update from the changes to the instance parameters
+ * SIM-2948, SIM-2953: Fixed a problem where the network geometry wasn't updated when adding a subnetwork.
+ * SIM-2949: Fixed crash in the split method when colors weren't set up correctly
+ * SIM-2952: Fixed that deleting a Subnetwork did not update the geometry
+ * SIM-2954: Fixed wrong geometry when a Subnetwork has a connection to another element via ports only from "one side"
+ * SIM-2955: Fixed problem where the geometry wasn't updated instantly when a connection between static ports were added
+
+***
+
 ### 0.4.12
 
 Bugfixes:
