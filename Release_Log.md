@@ -1,3 +1,10 @@
+### 0.4.14
+
+Bugfixes:
+  * SIM-2959: Fixed aggregation (again!)
+
+***
+
 ### 0.4.13
 
 New Features:
