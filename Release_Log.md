@@ -1,3 +1,10 @@
+### 0.4.15
+
+Bugfixes:
+ * SIM-2962: Fixed crash when extruding geometry caused by wrong color assignments
+
+***
+
 ### 0.4.14
 
 Bugfixes:
