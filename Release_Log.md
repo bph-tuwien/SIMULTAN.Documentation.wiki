@@ -1,3 +1,17 @@
+### 0.4.16 (Student Release)
+
+ * SIM-2992: Select Network should only add selection while CTRL is down
+ * SIM-2993: Property Editor for networks now shows <<different>> (2) whenever different types of elements (groups) are selected
+ * SIM-2995: Adding a component to a SimNetwork did not update the blocks
+ * SIM-2996: Updated filter UI for adding a new Component
+ * SIM-2997: Coloring a port does now also update the connectors color
+ * SIM-2998: TextBoxes are now read-only whenever the network element is hidden
+ * SIM-2999: Drawing Temporal connector lines now respects the global line width
+ * SIM-3000: Movement operation is sometimes out of sync with the mouse
+ * SIM-3001: Changed zoom wheel direction
+
+***
+
 ### 0.4.15
 
 Bugfixes:
