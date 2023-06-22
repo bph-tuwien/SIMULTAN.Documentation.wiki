@@ -1,5 +1,20 @@
+### 0.5.0
+
+New Features:
+  * Added localization support to Taxonomies
+    * The user interface displays the localization selected in the Options Menu (usually the machines local)
+    * Languages can be managed per Taxonomy in the Property Editor
+      * Changing the language in the Property Editor only changes the translation in the Taxonomy Editor for editing
+      * Empty fields show translation of previously selected language
+      * The currently selected language will be edited if changes are made
+      * Use the square context menu on the language selection to copy or move the current translation to a different language
+  * Components now support multiple slots
+    * Child components have a primary slot (which is the slot used in the ChildComponentEntry of the Parent)
+  * The Network Editor now supports filtering for blocks according to the assigned Component's slot
+
 ### 0.4.16 (Student Release)
 
+Bugfixes:
  * SIM-2992: Select Network should only add selection while CTRL is down
  * SIM-2993: Property Editor for networks now shows <<different>> (2) whenever different types of elements (groups) are selected
  * SIM-2995: Adding a component to a SimNetwork did not update the blocks
@@ -183,15 +198,6 @@ Changes:
 
 Upcoming:
 
-New Features:
-  * Added localization support to taxonomies
-    * Languages can be managed per taxonomy in the property editor
-    * Changing the language only changes the translation in the taxonomy editor for editing
-      * Empty fields show translation of previously selected language
-    * The currently selected language will be edited if changes are made
-    * Rest of the UI shows the language that is selected in the Options
-    * Use the square context menu on the language selection to copy or move the current translation to a different language
-  * SimComponent now support multiple slots
-    * Child components have a primary slot (which is the slot used in the ChildComponentEntry of the Parent)
+
 
 
