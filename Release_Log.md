@@ -1,3 +1,5 @@
+# 0.5
+
 ### 0.5.0
 
 New Features:
@@ -11,6 +13,8 @@ New Features:
   * Components now support multiple slots
     * Child components have a primary slot (which is the slot used in the ChildComponentEntry of the Parent)
   * The Network Editor now supports filtering for blocks according to the assigned Component's slot
+
+# 0.4
 
 ### 0.4.16 (Student Release)
 
