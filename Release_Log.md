@@ -1,5 +1,12 @@
 # 0.5
 
+### 0.5.1
+
+Bugfixes:
+  * SIM-3009: Fixed wrong selection display in the Network Editor after switching tabs
+
+***
+
 ### 0.5.0
 
 New Features:
