@@ -209,6 +209,6 @@ Changes:
 
 Upcoming:
 
-
+  * SIM-3024: Fixed problem with missing taxonomy entries in the DataMapping when the default taxonomy gets updated
 
 
