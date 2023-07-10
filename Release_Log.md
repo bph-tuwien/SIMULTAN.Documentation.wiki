@@ -1,15 +1,22 @@
 # 0.5
 
 ### 0.5.3
+
 Bugfixes:
   * SIM-3038: Changing the value type taxonomy entry of a enumeration parameter does not update the selection control in the component list and property editor - fixed
   * SIM-3028: Moving items in the SlotCollection of a SimComponent also updates the UI, solving issue SIM-3028
 
+***
+
 ### 0.5.2
+
 Bugfixes:
   * SIM-3017: Fixed crash when saving projects after deleting a component with active DataMappings
   * SIM-3024: Fixed problem with missing taxonomy entries in the DataMapping when the default taxonomy gets updated
   * SIM-3025: Fixed problem with JSON exporter. InstanceParameters for SimEnumParameters are now use the "Key" of the InstanceParameter as a basis of export. 
+
+***
+
 ### 0.5.1
 
 Bugfixes:
