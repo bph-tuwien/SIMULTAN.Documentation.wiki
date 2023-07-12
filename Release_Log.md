@@ -226,6 +226,12 @@ Changes:
 
 Upcoming:
 
+Improvements:
+  * SIM-3033: Improved cleanup to report problems with cycle detection instead of crashing
+
+Bugfixes:
+  * SIM-3034: Cleanup crashes when a GeometryModel contained only vertices
   * SIM-3024: Fixed problem with missing taxonomy entries in the DataMapping when the default taxonomy gets updated
+
 
 
