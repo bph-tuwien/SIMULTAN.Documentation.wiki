@@ -244,6 +244,7 @@ Bugfixes:
  * SIM-3049: Fixed wrong enabled state of the "Add Parameter" button
  * SIM-3051: Fixed crash after deleting a taxonomy entry that is still in use (only happened under certain conditions)
  * SIM-3052: Fixed crash when setting a taxonomy entry key to null or empty
+ * SIM-3053: Fixed missing FromParent flag when copying colors in the GeometryViewer
  * SIM-3054: Fixed memory leak in the component property editor
 
 
