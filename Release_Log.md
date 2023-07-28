@@ -1,5 +1,18 @@
 # 0.5
 
+### 0.5.5
+
+Changes:
+  * Added context menu to select parameters for input and output parameters of calculations (accessible through the square menu)
+  * Recursively linked geometries are shown as Placeholder in the Geometry Manager
+
+Bugfixes:
+  * SIM-3041: Fixed linking geometries as different user crashing
+  * SIM-3050: Fixed making recursive links in geometries (e.g. A->B->C->A) would crash
+  * SIM-3063, SIM-3065: Reworked (again) how the language selection in the Taxonomy Editor behaves.
+
+***
+
 ### 0.5.4
 
 Changes:
