@@ -264,7 +264,12 @@ Changes:
 
 Upcoming:
 
-
+Improvements:
+  * SIM-3070: Improved dragging of TreeView elements (clicks on background now also work)
+  * SIM-3071: Improved error messages when dragging wrong parameters onto a calculation
+  * 
+Bugfixes:
+  * SIM-3066: Fixed bug where dragging parameters to calculations wasn't possible
 
 
 
