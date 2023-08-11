@@ -1,5 +1,12 @@
 # 0.5
 
+### 0.5.7
+
+Bugfixes:
+  * SIM-3084: Fixed problem with UI updates when changing the visibility of empty layers
+
+***
+
 ### 0.5.6
 
 Improvements:
