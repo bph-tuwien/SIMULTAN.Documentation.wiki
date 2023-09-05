@@ -1,5 +1,12 @@
 # 0.5
 
+### 0.5.8
+
+Features:
+  * GeoJSONImporter plugin and realted small changes
+
+***
+
 ### 0.5.7
 
 Bugfixes:
