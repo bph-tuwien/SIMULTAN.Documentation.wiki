@@ -3,7 +3,7 @@
 ### 0.5.8
 
 Features:
-  * GeoJSONImporter plugin and realted small changes
+  * GeoJSONImporter plugin and related small changes
 
 ***
 
