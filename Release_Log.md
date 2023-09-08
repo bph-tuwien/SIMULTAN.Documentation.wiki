@@ -1,4 +1,8 @@
 # 0.5
+### 0.5.9
+
+Bugfixes:
+  * SIM-3116: Fixed problem with GeoReferences interpolation in SitePlanner
 
 ### 0.5.8
 
