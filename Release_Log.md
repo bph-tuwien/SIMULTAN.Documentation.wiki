@@ -1,4 +1,6 @@
 # 0.5
+### 0.5.10
+ * Solved issue with non-appearing property editor rows. 
 ### 0.5.9
 
 Bugfixes:
