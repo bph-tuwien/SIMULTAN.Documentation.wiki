@@ -1,10 +1,26 @@
 # 0.5
+
+### 0.5.11
+
+Bugfixes:
+ * SIM-3119: Fixed crash when undoing color assignments in the GeometryViewer
+ * SIM-3131: Fixed missing offset surfaces when the Siteplanner has been opened first
+
+***
+
 ### 0.5.10
- * Solved issue with non-appearing property editor rows. 
+
+Bugfixes:
+ * SIM-3130: Solved issue with non-appearing property editor rows. 
+
+***
+
 ### 0.5.9
 
 Bugfixes:
   * SIM-3116: Fixed problem with GeoReferences interpolation in SitePlanner
+
+***
 
 ### 0.5.8
 
@@ -295,6 +311,3 @@ Changes:
 [Old Versions](Release_Log_OldVersions)
 
 Upcoming:
-
-Bugfixes:
-  * SIM-3119: Fixed crash when undoing color assignments in the GeometryViewer
