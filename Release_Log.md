@@ -1,5 +1,12 @@
 # 0.5
 
+### 0.5.13
+
+Bugfixes:
+ * Select components button in tools caused crash
+
+***
+
 ### 0.5.12
 
 Changes:
