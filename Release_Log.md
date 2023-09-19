@@ -1,5 +1,12 @@
 # 0.5
 
+### 0.5.12
+
+Changes:
+ * Moved the select mapped components button in the Excel tools ribbon
+
+***
+
 ### 0.5.11
 
 Bugfixes:
