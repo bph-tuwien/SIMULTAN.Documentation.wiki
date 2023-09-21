@@ -1,5 +1,16 @@
 # 0.5
 
+### 0.5.14
+
+Bugfixes:
+  * SIM-3137: Fixed crash when the function parameter (karo) is empty or invalid during aggregations. For invalid functions SUM is used by default
+  * SIM-3139: Fixed crash when moving components in a user-defined component list
+  * SIM-3140: Fixed crash when saving SimMultiValueBigTables with 0 column or row count
+  * SIM-3143: Fixed crash when deleting the last Excel tool
+  * SIM-3144: Fixed crash when deleting the last row or column from a SimMultiValueBigTable
+
+***
+
 ### 0.5.13
 
 Bugfixes:
