@@ -3,6 +3,7 @@
 ### 0.5.14
 
 Bugfixes:
+  * SIM-3136: Fixed bug when copying vector calculations
   * SIM-3137: Fixed crash when the function parameter (karo) is empty or invalid during aggregations. For invalid functions SUM is used by default
   * SIM-3139: Fixed crash when moving components in a user-defined component list
   * SIM-3140: Fixed crash when saving SimMultiValueBigTables with 0 column or row count
