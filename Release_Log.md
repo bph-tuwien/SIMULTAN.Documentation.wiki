@@ -1,5 +1,12 @@
 # 0.5
 
+### 0.5.15
+
+Bugfixes:
+  * SIM-3148: Fixed crash when parameters are contained twice in User defined component lists
+
+***
+
 ### 0.5.14
 
 Bugfixes:
