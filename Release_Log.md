@@ -1,5 +1,12 @@
 # 0.5
 
+### 0.5.16
+
+New Features:
+  * Helper method for generating a face with hole
+
+***
+
 ### 0.5.15
 
 Bugfixes:
