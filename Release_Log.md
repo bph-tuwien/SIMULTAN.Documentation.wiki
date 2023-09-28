@@ -5,6 +5,7 @@
 Bugfixes:
   * SIM-3150: Fixed strange problems when starting operations while another operation is already in progress
   * SIM-3151: Fixed connect operation to merge adjacent volumes
+  * SIM-3153: Fixed missing updates of taxonomy keys in the taxonomy list
 
 ***
 
