@@ -1,5 +1,13 @@
 # 0.5
 
+### 0.5.17
+
+Bugfixes:
+  * SIM-3150: Fixed strange problems when starting operations while another operation is already in progress
+  * SIM-3151: Fixed connect operation to merge adjacent volumes
+
+***
+
 ### 0.5.16
 
 New Features:
