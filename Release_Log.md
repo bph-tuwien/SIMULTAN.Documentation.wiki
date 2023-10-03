@@ -1,5 +1,14 @@
 # 0.5
 
+### 0.5.18
+
+Bugfixes:
+
+ * SIM-3155: Fixed components not assignable to multiple base geometries.
+ * SIM-3154: Fixed copy&paste of geometry crashing if no active layer is selected.
+
+***
+
 ### 0.5.17
 
 Bugfixes:
