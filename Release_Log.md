@@ -369,3 +369,36 @@ Changes:
 [Old Versions](Release_Log_OldVersions)
 
 Upcoming:
+
+# Upcoming 0.6
+
+New Features:
+
+ * The user can now add additional Control Points for connectors in the editor. 
+ * Custom positioning of Ports on Subnetworks, Blocks and in opened Subnetworks. The position of the Ports are stored in the data model. 
+
+Changes:
+
+ * SIM-3001: Changed zoom direction of the mouse wheel
+ * Re-factored the styles of the SimNetworkEditor: Now the style mostly found in the UI library. Each element has it's own stylesheet. The SimNetworkEditorWidget is now used as the basis of the editor, instead of the old SimNetworkEditor control.
+ * Mouse interactions in the Network Editor are refactored (each type of interaction e.g.: PortPositioningDragOperation.cs has it's own class now)
+ * BitMap cache is now used in the SimNetworkEditorWidget to increase scroll performance. (every change in the VisualizedItems should (and is) turning the cache off to handle changes in the Canvas)
+ * ComponentAssignmentUtilities is added to handle the messages, and naming during the creation of ports or adding a component to a block with a component assigned. 
+
+Bugfixes:
+
+ * SIM-2997: Coloring a port does not update the connectors color
+ * SIM-3149: ChildComponentEntry added to BlockComponent causes crash
+ * SIM-3141: Drag and Drop Components on Blocks not working
+ * SIM-3126: Copy Paste - Copy SimComponent reference too (for ports and blocks)
+ * SIM-3112: Add Instance doesn't create (or warn) about wrong port number
+ * SIM-3111: Control points of connectors aren't moved when the canvas resizes
+ * SIM-3110: Block PropertyEditor: Port icon shouldn't be a button (or it should do something when clicked)
+ * SIM-3107: Component name of generated port components is empty
+ * SIM-3106: Assign component without ports to block with a port displays wrong message
+ * SIM-3105: Connector gets deselected after moving a control point when the cursor is not over the line anymore
+ * SIM-3103: Wrong positioning when adding the first block to an empty SimNetwork
+ * SIM-3095: Deselection of Port positioning whenever there is ac lick in the empty background
+ * SIM-3094: Selection Borders should not be rectangular
+ * SIM-3093: Adding the width of the Port to the subnetwork editor
+ * SIM-3092: Moving the cursor outside form the canvas doe snot handle port position correctly in subnetwork
