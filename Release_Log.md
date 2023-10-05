@@ -1,9 +1,17 @@
 # 0.5
 
+### 0.5.19
+
+Bugfixes:
+  * SIM-3162: Fix crash after importing a component library and then copy pasting
+  * SIM-3161: Fix crashes on copy paste while switching users
+  * SIM-3160: Fix random crashes after switching users
+
+***
+
 ### 0.5.18
 
 Bugfixes:
-
  * SIM-3155: Fixed components not assignable to multiple base geometries.
  * SIM-3154: Fixed copy&paste of geometry crashing if no active layer is selected.
 
