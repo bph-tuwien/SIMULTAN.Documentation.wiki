@@ -1,5 +1,13 @@
 # 0.5
 
+### 0.5.20
+
+Bugfixes:
+ * SIM-3163: Copying a SimNetwork Blocks now also copies the component assignment
+ * SIM-3164: Fixed crash when adding a port to a component without having proper access rights
+
+***
+
 ### 0.5.19
 
 Bugfixes:
