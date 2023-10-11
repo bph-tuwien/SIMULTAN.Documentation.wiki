@@ -1,5 +1,12 @@
 # 0.5
 
+### 0.5.21
+
+Bugfixes:
+  * SIM-3166: Fixed problem with moving folders in the ProjectExplorer
+
+***
+
 ### 0.5.20
 
 Bugfixes:
