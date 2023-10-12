@@ -398,7 +398,12 @@ Upcoming:
 New Features:
 
  * The user can now add additional Control Points for connectors in the editor. 
- * Custom positioning of Ports on Subnetworks, Blocks and in opened Subnetworks. The position of the Ports are stored in the data model. 
+ * Custom positioning of Ports on Subnetworks, Blocks and in opened Subnetworks. The position of the Ports are stored in the data model.
+ * Component Instances can be used in multiple places at the same time
+ * GeometryViewer: Added special paste to copy-paste components and instances between geometries
+ * Rework of the InstanceViewer to support MultiGeometry
+ * Edit instance parameters directly from the GeometryViewer
+ * Add parameters with geometry source directly from the GeometryViewer
 
 Changes:
 
@@ -424,4 +429,4 @@ Bugfixes:
  * SIM-3095: Deselection of Port positioning whenever there is ac lick in the empty background
  * SIM-3094: Selection Borders should not be rectangular
  * SIM-3093: Adding the width of the Port to the subnetwork editor
- * SIM-3092: Moving the cursor outside form the canvas doe snot handle port position correctly in subnetwork
+ * SIM-3092: Moving the cursor outside form the canvas does not handle port position correctly in subnetwork
