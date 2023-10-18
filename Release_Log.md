@@ -397,21 +397,24 @@ Upcoming:
 
 New Features:
 
- * The user can now add additional Control Points for connectors in the editor. 
- * Custom positioning of Ports on Subnetworks, Blocks and in opened Subnetworks. The position of the Ports are stored in the data model.
- * Component Instances can be used in multiple places at the same time
- * GeometryViewer: Added special paste to copy-paste components and instances between geometries
- * Rework of the InstanceViewer to support MultiGeometry
- * Edit instance parameters directly from the GeometryViewer
- * Add parameters with geometry source directly from the GeometryViewer
+ * Upgrade of the whole codebase to .NET 7
+ * Geometry
+   * MultiGeometry (1st Part): Component Instances can now be used in several locations at the same time
+   * Added special paste to the GeometryViewer to copy-paste components and instances between geometries
+   * Edit instance parameters directly from the GeometryViewer
+   * Add parameters with geometry source directly from the GeometryViewer
+ * Networks
+   * The user can now add additional Control Points for connectors in the editor. 
+   * Custom positioning of Ports on Subnetworks, Blocks and in opened Subnetworks. The position of the Ports are stored in the data model.
 
 Changes:
 
- * SIM-3001: Changed zoom direction of the mouse wheel
+ * Changed zoom direction of the mouse wheel in the SimNetworkEditor
  * Re-factored the styles of the SimNetworkEditor: Now the style mostly found in the UI library. Each element has it's own stylesheet. The SimNetworkEditorWidget is now used as the basis of the editor, instead of the old SimNetworkEditor control.
  * Mouse interactions in the Network Editor are refactored (each type of interaction e.g.: PortPositioningDragOperation.cs has it's own class now)
  * BitMap cache is now used in the SimNetworkEditorWidget to increase scroll performance. (every change in the VisualizedItems should (and is) turning the cache off to handle changes in the Canvas)
  * ComponentAssignmentUtilities is added to handle the messages, and naming during the creation of ports or adding a component to a block with a component assigned. 
+ * Rework of the InstanceViewer to support MultiGeometry
 
 Bugfixes:
 
