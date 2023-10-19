@@ -1,5 +1,21 @@
 # 0.5
 
+### 0.5.23
+
+Bugfixes:
+  * SIM-3169: Fixed crash when moving resources that are used by another application
+  * SIM-3170: Fixed wrong editing mode for output parameters
+  * SIM-3071: Fixed crash when closing SIMULTAN while a resource is used by another application
+
+***
+
+### 0.5.22
+
+Bugfixes:
+  * Access check is now disabled during copying in SimNetworks
+
+***
+
 ### 0.5.21
 
 Bugfixes:
