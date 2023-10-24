@@ -1,3 +1,187 @@
+# 0.4
+
+### 0.4.16 (Student Release)
+
+Bugfixes:
+ * SIM-2992: Select Network should only add selection while CTRL is down
+ * SIM-2993: Property Editor for networks now shows <<different>> (2) whenever different types of elements (groups) are selected
+ * SIM-2995: Adding a component to a SimNetwork did not update the blocks
+ * SIM-2996: Updated filter UI for adding a new Component
+ * SIM-2997: Coloring a port does now also update the connectors color
+ * SIM-2998: TextBoxes are now read-only whenever the network element is hidden
+ * SIM-2999: Drawing Temporal connector lines now respects the global line width
+ * SIM-3000: Movement operation is sometimes out of sync with the mouse
+ * SIM-3001: Changed zoom wheel direction
+
+***
+
+### 0.4.15
+
+Bugfixes:
+ * SIM-2962: Fixed crash when extruding geometry caused by wrong color assignments
+
+***
+
+### 0.4.14
+
+Bugfixes:
+  * SIM-2959: Fixed aggregation (again!)
+
+***
+
+### 0.4.13
+
+New Features:
+ * API: Several convenience methods for searching component trees
+ * The coloring logic for SimNetworks has been modified: The ports should get their parent element's (SimNetwork or SimNetworkBlock) color whenever they are created.  When the color of the parent is updated, the port should get the parent's color if the port's color is the same as the color of the block. 
+
+Bugfixes:
+ * SIM-2935: Fixed a problem where the user wasn't able to delete the port of a network when a geometry was assigned
+ * SIM-2936: Network geometry now saves it's positioning and size correctly
+ * SIM-2941: Connections between a static and dynamic ports are now updated according to the repositioning of the static port by it's parameters (instance and parameter parameter)
+ * SIM-2942: Connectors between static and dynamic blocks are now created properly whenever the geometry is opened, and a new connector is added
+ * SIM-2943: Fixed problem with the rotate method when the axis and the view direction were orthogonal
+ * SIM-2944: X,Y,Z parameters in static ports are now also update from the changes to the instance parameters
+ * SIM-2948, SIM-2953: Fixed a problem where the network geometry wasn't updated when adding a subnetwork.
+ * SIM-2949: Fixed crash in the split method when colors weren't set up correctly
+ * SIM-2952: Fixed that deleting a Subnetwork did not update the geometry
+ * SIM-2954: Fixed wrong geometry when a Subnetwork has a connection to another element via ports only from "one side"
+ * SIM-2955: Fixed problem where the geometry wasn't updated instantly when a connection between static ports were added
+
+***
+
+### 0.4.12
+
+Bugfixes:
+ * SIM-2928: Fixed crash with reevaluation of commands while closing a project
+
+***
+
+### 0.4.11
+
+Bugfixes:
+  * SIM-2911: Generate components for ports when a component is assigned to a SimNetworkBlock
+  * SIM-2912: Fixed some missing ports after adding components to a SimNetworkBlock
+  * SIM-2913: Fixed wrong parameter search for ValueMapping in the GeometryViewer
+  * SIM-2915: Fixed problem with CSV importer when the file is opened in Excel
+  * SIM-2917: Fixed problem with deleting instances from the InstanceViewer
+
+***
+
+### 0.4.10
+
+Bugfixes:
+  * SIM-2910: Fixed a crash when trying to connect two volumes
+
+***
+
+### 0.4.9
+
+Bugfixes:
+  * SIM-2908: Crash when filtering taxonomies which have their description set to Null
+
+***
+
+### 0.4.8
+
+Bugfixes:
+ * SIM-2906: Fixed crash when assigning Face sources to components attached to other geometries
+ * SIM-2907: Fixed most (but not all) wrong error messages with referencing parameters
+
+***
+
+### 0.4.7
+
+Bugfixes:
+ * SIM-2874: Fixed a bug where referencing parameters weren't updated when a new reference is created
+
+***
+
+### 0.4.6
+
+Changes:
+  * Reworked offset calculation of data mapping rules
+  * Added additional options for reference point selection
+
+Bugfixes:
+  * SIM-2869: Fixed missing/wrong updating of referencing parameters when the reference changed
+  * SIM-2870: Fixed crash when loading projects with referencing parameters that have a taxonomy entry as name
+
+***
+
+### 0.4.5
+
+Bugfixes:
+ * SIM-2834: Fixed crash when swapping the direction of geometric relations
+
+***
+
+### 0.4.4
+
+New Features:
+ * Resizable Network Blocks
+ * Adjustable line width for connections between Network Blocks
+ * Cleanup Tolerance is now a setting of the geometry model instead of a per-user setting (See View/Settings Ribbon)
+
+Bugfixes:
+ * SIM-2839: Fixed crash/error on saving for older projects where geometry relations file was not created properly.
+ * SIM-2840: Fixed problem with opening the Taxonomy editor
+
+***
+
+### 0.4.3
+
+Bugfixes:
+ *JSON Exporter for SimComponents and SimNetworks
+
+***
+
+### 0.4.2
+
+Bugfixes:
+ * SIM-2836: Fixed bug where data mapping tools weren't saved
+
+***
+
+### 0.4.1
+
+Bugfixes:
+* SIM-2834: Fixed problem with duplicate ids in old geometry files
+
+***
+
+### 0.4.0
+
+New Features:
+ * Parameters with different types 
+   * Primitive types double, int, string, bool
+   * Enum Parameter, based on taxonomy entries. Pick a taxonomy entry as source, direct children can be used as values
+ * SimMultiValueBigTables support different data types 
+   * Supported types: double, int, string, bool, Null
+ * GeometricSources for Parameter
+   *  Parameter receive their values from geometry, similar to MultiValuePointer
+ * New DataMapping 
+   * Different Rule Types: Component, Parameter, Instance Face, Volume
+   * Context sensitive Rules: Rules behave differently depending on their parent
+     * Example: Parameter Rules in a Component Rule map the Value of the Parameter, Parameter Rules in a Instance Rule map the instance Value of the Parameter.
+   * Allows direct mapping of Geometry without automatically generated components
+   * Allows direct mapping of Instances
+   * Replaces the old ExcelMapping
+   * Mapping is performed into a SimMultiValueBigTable which can then be transferred to Excel
+ * Geometric Relations
+    * Define a directed relation between two BaseGeometries, can be tagged with a taxonomy entry
+    * Can be created by selecting two base geometries and pressing Ctrl+P (previously parent) or by clicking the Ribbon button
+    * Edit relation type in the property editor of one of the geometries
+    * Added export with relations that exports all selected *.simgeo files with their relations and taxonomies
+      * Select in project explorer, right click, Export with relations
+      * Can be imported via the extra menu on the "Add Resource" button (Import Geometry with Relations)
+
+Changes:
+ * Removed all automatically generated Components and Parameters
+ * Removed the old Excel Mapping
+
+***
+
 # 0.3
 
 ### 0.3.12
