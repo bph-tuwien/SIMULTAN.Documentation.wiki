@@ -2,6 +2,8 @@
 
 ### 0.6.0
 
+In case SIMULTAN doesn't show a window after the splash screen, please delete the %appdata%\Simultan folder!
+
 New Features:
 
  * Upgrade of the whole codebase to .NET 7
