@@ -1,6 +1,6 @@
 # 0.6
 
-### 0.6.0
+### 0.6.1
 
 In case SIMULTAN doesn't show a window after the splash screen, please delete the %appdata%\Simultan folder!
 
@@ -42,6 +42,12 @@ Bugfixes:
  * SIM-3094: Selection Borders should not be rectangular
  * SIM-3093: Adding the width of the Port to the subnetwork editor
  * SIM-3092: Moving the cursor outside form the canvas does not handle port position correctly in subnetwork
+
+***
+
+### 0.6.0
+
+Retracted due to packaging problems. If you are on the 0.6.0 release, please reinstall the 0.6.1 version.
 
 ***
 
