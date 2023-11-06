@@ -1,8 +1,17 @@
 # 0.6
 
+### 0.6.2
+
+Bugfixes:
+  * SIM-3177: Fixed crash when executing an Excel Macro
+  * SIM-3178: Fixed 
+  * Added missing `<version>` tag to plugin projects and to the plugin template + template installer
+
+***
+
 ### 0.6.1
 
-In case SIMULTAN doesn't show a window after the splash screen, please delete the %appdata%\Simultan folder!
+In case SIMULTAN doesn't show a window after the splash screen, please delete the `%appdata%\Simultan` folder!
 
 New Features:
 
