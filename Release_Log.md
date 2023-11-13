@@ -1,5 +1,15 @@
 # 0.6
 
+### 0.6.3
+
+Bugfixes:
+ * Fixed failing unittests on Linux systems
+ * SIM-3188: Fixed wrong error message when trying to delete a plugin release from the website
+ * SIM-3190: Fixed problem with loading linked resource directories
+ * SIM-3195: Fixed problem with removing invalid placements/instances
+
+***
+
 ### 0.6.2
 
 Bugfixes:
