@@ -1,5 +1,12 @@
 # 0.6
 
+### 0.6.4
+
+Bugfixes:
+  * Fixed wrong string key for ComponentList editor in Block and Port PropertyEditor
+
+***
+
 ### 0.6.3
 
 Bugfixes:
