@@ -310,3 +310,7 @@ New Features:
 [Old Versions](Release_Log_OldVersions)
 
 Upcoming:
+
+New Features:
+  * Drawing Circle in GeometryViewer
+  * Drawing Rectangle in GeometryViewer
