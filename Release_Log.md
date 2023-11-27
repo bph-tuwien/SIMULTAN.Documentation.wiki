@@ -1,5 +1,17 @@
 # 0.6
 
+### 0.6.5
+
+New Features:
+  * New drawing methods for Rectangle and Circle in the GeometryViewer
+  * Display of Taxonomy Name in the Component PropertyEditor (Tooltip of slots)
+  * The component list now also filters for the Text and Key of Slots
+
+Bugfixes:
+  * SIM-3206: Fixed problem with deleting taxonomy entries that are still in use
+
+***
+
 ### 0.6.4
 
 Bugfixes:
