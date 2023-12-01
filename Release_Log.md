@@ -1,4 +1,13 @@
 # 0.6
+### 0.6.6
+
+New Features:
+
+ * PythonIntegraionPlugin
+ * AppSettings now have a PluginSettings Dictionary<Dictionary<string,string>> to store plugin related settings
+ * InstanceParameter in Property Editor of SitePlanner
+
+***
 
 ### 0.6.5
 
