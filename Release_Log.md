@@ -3,7 +3,7 @@
 
 New Features:
 
- * PythonIntegraionPlugin - Enables the user to attach a .py script to the Resource Explorer of the ComponentBuilder and to run it with a locally installed python version. 
+ * PythonIntegrationPlugin - Enables the user to attach a .py script to the Resource Explorer of the ComponentBuilder and to run it with a locally installed python version. 
  * AppSettings now have a PluginSettings Dictionary<Dictionary<string,string>> to store plugin related settings
  * InstanceParameter in Property Editor of SitePlanner
 
@@ -333,5 +333,5 @@ New Features:
 Upcoming:
 
 New Features:
-  * Drawing Circle in GeometryViewer
-  * Drawing Rectangle in GeometryViewer
+  * SIM-3210: Fixed missing updates of area in the GeometryViewer PropertyEditor
+  * SIM-3218: Fixed application not restarting after update
