@@ -333,5 +333,6 @@ New Features:
 Upcoming:
 
 New Features:
+  * SIM-3209: Fixed strange behavior while performing rotation while drawing a rectangle
   * SIM-3210: Fixed missing updates of area in the GeometryViewer PropertyEditor
   * SIM-3218: Fixed application not restarting after update
