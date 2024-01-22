@@ -1,4 +1,12 @@
 # 0.6
+
+### 0.6.7
+
+Bugfixes:
+  * SIM-3255: Downgraded ClosedXML to Version 101 due to a bug with buttons in worksheets in more recent versions
+
+***
+
 ### 0.6.6
 
 New Features:
