@@ -1,5 +1,31 @@
 # 0.6
 
+### 0.6.9
+
+Bugfixes:
+  * SIM-3275: Fixed a crash in the SitePlanner DXF saving code
+
+***
+
+### 0.6.8 [retracted]
+
+New Features:
+  * The DataMapping now generates warnings when rules overwrites a cell that has previously been written.
+  * Added methods for per-user encrypted secrets to the SimUsersManager
+  * Added a loading spinner during project loading
+  * Referencing an .obj, .stl, .fbx in a SimNetworks BlockComponent, displays those in the geometry of the SimNetwork
+  * Users can add .obj, .stl and .fbx as proxy geometry to Vertices
+  * Plugin for Importing .obj, .fbx and .stl as reference geometry
+
+Bugfixes:
+  * SIM-3209: Fixed strange behavior while performing rotation while drawing a rectangle
+  * SIM-3210: Fixed missing updates of area in the GeometryViewer PropertyEditor
+  * SIM-3218: Fixed application not restarting after update
+  * SIM-3254: Fixed bug where references where missing when importing a component library, then saving and reloading the project
+  * SIM-3268: Fixed window not maximizing correctly if hide taskbar is enabled
+
+***
+
 ### 0.6.7
 
 Bugfixes:
