@@ -366,7 +366,9 @@ New Features:
 
 Upcoming:
 
-New Features:
+Bugfixes:
+ * SIM-3257: Fixed SitePlanner camera getting tilted when DPI scaling is used
+ * SIM-3258: Fixed SitePlanner camera jumping when mouse is exiting window and DPI scaling is turned on
  * SIM-3259: Improved display of GeometricRelations in the GeometryViewer PropertyEditor when multiple geometries are selected
  * SIM-3265: Fixed wrong number of vertices when drawing a circle
  * SIM-3269: Loading indicator is now displayed on the correct screen/window
