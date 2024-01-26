@@ -368,4 +368,5 @@ Upcoming:
 
 New Features:
  * SIM-3259: Improved display of GeometricRelations in the GeometryViewer PropertyEditor when multiple geometries are selected
+ * SIM-3265: Fixed wrong number of vertices when drawing a circle
  * SIM-3269: Loading indicator is now displayed on the correct screen/window
