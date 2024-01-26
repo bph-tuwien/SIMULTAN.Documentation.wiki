@@ -1,5 +1,24 @@
 # 0.6
 
+### 0.6.10
+
+New Features:
+ * Added context menu to the geometry viewer property editor to show instance placements of selected geometry
+ * Added methods to store per-user encrypted secrets in parameters
+   * Dialog for use by plugins to store/edit per-user encrypted data
+   * Added ContextMenu to String parameters in the ComponentList to show per-user encrypted data
+
+Bugfixes:
+ * SIM-3257: Fixed SitePlanner camera getting tilted when DPI scaling is used
+ * SIM-3258: Fixed SitePlanner camera jumping when mouse is exiting window and DPI scaling is turned on
+ * SIM-3259: Improved display of GeometricRelations in the GeometryViewer PropertyEditor when multiple geometries are selected
+ * SIM-3265: Fixed wrong number of vertices when drawing a circle
+ * SIM-3269: Loading indicator is now displayed on the correct screen/window
+ * SIM-3279: Fixed problem with SitePlanner buildings not being shown below the mouse cursor when moving them
+ * SIM-3280: Fixed an issue with mode selection when drawing a rectangle
+
+***
+
 ### 0.6.9
 
 Bugfixes:
@@ -366,10 +385,3 @@ New Features:
 
 Upcoming:
 
-Bugfixes:
- * SIM-3257: Fixed SitePlanner camera getting tilted when DPI scaling is used
- * SIM-3258: Fixed SitePlanner camera jumping when mouse is exiting window and DPI scaling is turned on
- * SIM-3259: Improved display of GeometricRelations in the GeometryViewer PropertyEditor when multiple geometries are selected
- * SIM-3265: Fixed wrong number of vertices when drawing a circle
- * SIM-3269: Loading indicator is now displayed on the correct screen/window
- * SIM-3280: Fixed an issue with mode selection when drawing a rectangle
