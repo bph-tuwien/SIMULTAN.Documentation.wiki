@@ -367,11 +367,4 @@ New Features:
 Upcoming:
 
 New Features:
-  * Added a spinner animation while projects are loaded
-  * SIM-3266: Added Methods to encrypt per-user secret information
-
-Bugfixes:
-  * SIM-3209: Fixed strange behavior while performing rotation while drawing a rectangle
-  * SIM-3210: Fixed missing updates of area in the GeometryViewer PropertyEditor
-  * SIM-3218: Fixed application not restarting after update
-  * SIM-3254: Fixed bug where references where missing when importing a component library, then saving and reloading the project
+ * SIM-3259: Improved display of GeometricRelations in the GeometryViewer PropertyEditor when multiple geometries are selected
