@@ -16,6 +16,7 @@ Bugfixes:
  * SIM-3269: Loading indicator is now displayed on the correct screen/window
  * SIM-3279: Fixed problem with SitePlanner buildings not being shown below the mouse cursor when moving them
  * SIM-3280: Fixed an issue with mode selection when drawing a rectangle
+ * SIM-3282: Fixed problem with temporary folder usage when several applications create new projects at the same time
 
 ***
 
