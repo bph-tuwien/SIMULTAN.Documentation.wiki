@@ -1,5 +1,13 @@
 # 0.6
 
+### 0.6.11
+
+Bugfixes:
+  * SIM-3278: Fixed crash when removing building from the SitePlanner
+  * SIM-3281: Fixed bug that caused the ProxyList to freeze
+
+***
+
 ### 0.6.10
 
 New Features:
