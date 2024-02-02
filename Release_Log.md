@@ -5,6 +5,7 @@
 Bugfixes:
   * SIM-3278: Fixed crash when removing building from the SitePlanner
   * SIM-3281: Fixed bug that caused the ProxyList to freeze
+  * SIM-3289: Fixed a bug where the draw buttons stayed disabled after drawing
 
 ***
 
