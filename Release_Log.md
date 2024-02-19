@@ -167,5 +167,10 @@ Retracted due to packaging problems. If you are on the 0.6.0 release, please rei
 
 Upcoming:
 
+New Features:
+  * Added algorithm to flatten a GeoReferenced area, giving a common, orthogonal coordinate system for multiple buildings
+  * Allow the user to jump to a related SimNetworkElement from the GeometryViewer
+  * Allow the user to jump to related Geometry from the SimNetworkEditor
+
 Bugfixes:
   * SIM-3295: Fixed linked resource files reverting to absolute path when their lookup dir gets removed or is not found
