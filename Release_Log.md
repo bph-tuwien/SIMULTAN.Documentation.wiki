@@ -174,7 +174,9 @@ Retracted due to packaging problems. If you are on the 0.6.0 release, please rei
 ***
 
 
-
 [Old Versions](Release_Log_OldVersions)
 
 Upcoming:
+
+New Features:
+  * CheckBox to Enable Instance Propagation from the GeometryViewer PropertyEditor
