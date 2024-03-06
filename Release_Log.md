@@ -1,5 +1,13 @@
 # 0.6
 
+### 0.6.13
+
+Bugfixes:
+  * SIM-3338: Fixed problem with EnumParameters when using SaveAs
+  * SIM-3339: Fixed problem with zero sized network blocks. Blocks are now limited to a minimum size of 40
+
+***
+
 ### 0.6.12
 
 New Features:
