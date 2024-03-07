@@ -1,5 +1,13 @@
 # 0.6
 
+### 0.6.14
+
+Bugfixes:
+  * SIM-3336: Fixed problem with hole faces disappearing when keeping unreferenced geometry
+  * SIM-3337: Fixed crash when deleting parameters that were previously used in a calculation
+
+***
+
 ### 0.6.13
 
 Bugfixes:
