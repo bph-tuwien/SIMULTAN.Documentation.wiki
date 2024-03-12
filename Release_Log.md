@@ -1,5 +1,12 @@
 # 0.6
 
+###
+
+Changes:
+  * Plugins now use the FileVersion instead of the ProductVersion
+
+***
+
 ### 0.6.14
 
 Bugfixes:
