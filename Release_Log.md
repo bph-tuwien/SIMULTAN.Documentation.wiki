@@ -1,6 +1,6 @@
 # 0.6
 
-###
+### 0.6.15
 
 Changes:
   * Plugins now use the FileVersion instead of the ProductVersion
