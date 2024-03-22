@@ -1,5 +1,20 @@
 # 0.6
 
+### 0.6.16
+
+New Features:
+  * Added a infinite zoom toggle in the View/Settings tab of the GeometryViewer to enable/disable the feature
+    * Deactivating useful when closely inspecting geometry
+
+Changes:
+  * Zoom in Siteplanner now does not zoom infinitely anymore to prevent the target from moving when close up to buildings
+    * The infinite zoom can be temporarily activated again by holding `Left Shift` on the keyboard
+
+Bugfixes:
+  * SIM-3335: Fixed camera target moving about when closely inspecting buildings in Siteplanner
+
+***
+
 ### 0.6.15
 
 Changes:
