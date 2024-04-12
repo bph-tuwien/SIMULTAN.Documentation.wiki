@@ -1,5 +1,18 @@
 # 0.6
 
+### 0.6.17
+
+New Features:
+  * The ComponentBuilder now asks if the user wants to save before closing
+
+Bugfixes:
+  * SIM-3348: Component Name changes are not reflected in the SimNetwork Editor
+  * SIM-3350: Positioning of Subnetwork ports is now correct when opening the subnetwork from a parent Network
+  * SIM-3351: Adding/Removing Parameters is now reflected in the SimNetwork PropertyEditor
+  * SIM-3353: Subnetwork Blocks no longer "jump" when being selected
+
+***
+
 ### 0.6.16
 
 New Features:
