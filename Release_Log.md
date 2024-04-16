@@ -1,5 +1,12 @@
 # 0.6
 
+### 0.6.18
+
+New Features:
+  * Added option to enable/disable instance propagation from the PropertyEditor of the GeometryViewer and SimNetworkEditor
+
+***
+
 ### 0.6.17
 
 New Features:
