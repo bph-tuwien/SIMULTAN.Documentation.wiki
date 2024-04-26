@@ -1,5 +1,24 @@
 # 0.6
 
+### 0.6.19
+
+New Features:
+  * All faces now have a Base Edge used to define a consistent base orientation
+
+Changes:
+  * Volumes now support holes through the volume
+  * Volumes now include hole faces
+    * Volumes with empty holes are no longer considered closed
+
+Bugfixes:
+  * Fixed problems with linked resource files not working correctly
+  * SIM-3356: Fixed problem with exporting Placements in the JSON Export
+  * SIM-3357: Generated a new Schema that matches the current JSON Export
+  * SIM-3358: Fixed problem with exporting Parameter type specific properties (like Min-Value and Max-Value) in the JSON Exporter
+  * SIM-3359: Fixed wrong tolerance in FaceAlgorithms.FaceToXZMapping
+
+***
+
 ### 0.6.18
 
 New Features:
