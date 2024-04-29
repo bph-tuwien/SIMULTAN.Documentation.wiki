@@ -1,5 +1,12 @@
 # 0.6
 
+### 0.6.20
+
+Bugfixes:
+  * SIM-3360: Fixed crash when copying volumes with holes (missing hole loops in Offset Geometry)
+
+***
+
 ### 0.6.19
 
 New Features:
