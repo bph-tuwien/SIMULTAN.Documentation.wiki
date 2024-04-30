@@ -262,5 +262,5 @@ Retracted due to packaging problems. If you are on the 0.6.0 release, please rei
 
 Upcoming:
 
-New Features:
-  * CheckBox to Enable Instance Propagation from the GeometryViewer PropertyEditor
+Bugfixes:
+  * SIM-3362: Fixed wrong text in the "Do you want to Save?" messagebox
