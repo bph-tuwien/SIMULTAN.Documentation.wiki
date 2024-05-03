@@ -5,6 +5,9 @@
 Improvements:
  * Performance optimization for the SitePlanner to handle large numbers of buildings better while opening it
 
+Bugfixes:
+  * SIM-3362: Fixed wrong text in the "Do you want to Save?" messagebox
+
 ***
 
 ### 0.6.20
@@ -268,6 +271,3 @@ Retracted due to packaging problems. If you are on the 0.6.0 release, please rei
 [Old Versions](Release_Log_OldVersions)
 
 Upcoming:
-
-Bugfixes:
-  * SIM-3362: Fixed wrong text in the "Do you want to Save?" messagebox
