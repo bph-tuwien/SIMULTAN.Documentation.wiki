@@ -1,5 +1,12 @@
 # 0.6
 
+### 0.6.21
+
+Improvements:
+ * Performance optimization for the SitePlanner to handle large numbers of buildings better while opening it
+
+***
+
 ### 0.6.20
 
 Bugfixes:
