@@ -13,7 +13,7 @@ Find the first steps about it under
 - [[Aggregate|Aggregate]]
 - [[Taxonomies|Taxonomies]]
 - [[JSON|JSON]]
-- [[Common Building Structure|CommonBuildingStructure]]
+- [[Basic setup of Building|CommonBuildingStructure]]
 
 Developers:
 
