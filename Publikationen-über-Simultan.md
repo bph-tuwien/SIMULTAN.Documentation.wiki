@@ -1,3 +1,10 @@
+# 2023
+Steiner, B. and Sarkany, A. and Járosi, Z. and Paskaleva, G. and Bednar, T. and Bauer, C.\
+**Development of Plugins for seamless Integration of the SIMULTAN Meta Data Model with IDA-ICE and RFEM 6**\
+2023\
+Journal of Physics: Conference Series. Vol. 2654. No. 1. IOP Publishing\
+https://iopscience.iop.org/article/10.1088/1742-6596/2654/1/012049/meta
+
 # 2022
 
 Bühler, M., Steiner, B., Bednar, T.\
