@@ -26,3 +26,60 @@ Based on the decision of the wall materials, the same workflow of assigning comp
 
 After everything is referenced, the detail geometry can be generated. When generating, Simultan processes vertices, edge and faces (base geometries) separately first and then merges the resulting geometry together. For each base geometry, Simultan opens the associated rhino and grasshopper file in the background. Then the transformation between the Rhino file and the Simultan geometry is calculated
 based on the reference geometry stored in the database. The material parameters are then writes to the Grasshopper document if they can be found there. Afterwards, the output geometry of Grasshopper is baked into Rhino and read back into Simultan. Simultan then determines the correct translation, rotation, and mirroring of the generated geometry to be positioned according to the base geometry that was processed (for example, a corner vertex detail geometry needs to be positioned and rotated and sometimes mirrored to fit the Simultan reference geometry).
+
+# Rhino/Grasshopper Models
+
+A parametrized model consists of two files: A Rhino File (*.3dm) and a Grasshopper File (*.gh). *In the current version both files have to have the same name, although this is probably going
+to change in the future.*
+
+In order to identify which type of geometry is described by a Rhino/Grasshopper model, the Rhino file needs set the Key `GeometryType` in the Document User Text settings. (File > Properties > Document Properties > Document User Text). Supported values are `Vertex`, `Edge` and `Face`.
+
+## Reference Geometry
+
+The Rhino file has to contain geometry that is used to identify how the model should be mapped to the Simultan reference geometry. The reference geometry has to be placed on a layer called `Reference`.
+The number of Breps expected on this layer depends on the type of geometric details and the number of adjacent faces.
+
+The Rhino Files usually need to contain one Brep (must be planar with a single face) for each adjacent face. Please note that the orientation (direction of the normal vector) is important!
+Each of the reference faces needs to specify a materal tag to identify the same face over multiple models. The tag is specificed as a Attribute User Text of the Brep (Properties: Attribute User Text) with key `AufbauTyp` and a user defined value.
+
+### Wall Construction (Face)
+
+For wall constructions, exactly one Brep is expected on the reference layer. The Brep must consist of a single, planar face, but it can be positioned in any orientation. When evaluating wall constructions from
+Simultan, a new boundary curve will be created on the reference layer which is in the same plane as the reference Brep and with the same orientation.
+
+### Edge Details
+
+For edge details, the number of Breps depends on the number of faces that intersect in this Edge. All Breps have to intersect on a single common line which is used as orientation of the Edge.
+For symmetric configurations where the orientation of several faces matters, the designer can mark Breps with the Attribute User Text `CheckNormal` and values either (`true` or `false).
+
+### Corner Details (Vertices)
+
+For corner details, the number of Breps depends on the number of faces that intersect in this corner. All Breps have to intersect at (0,0,0) which is used as position of the vertex. The breps also need to intersect in common lines depending on the configuration of edge details between them.
+
+
+
+## Grasshopper Inputs/Outputs
+
+There are three different types of Grasshopper parameters that can be used by the designer:
+
+* Input Parameters (starting with `IN_`) are parameters that can be set by the user in Simultan through the material component. They are not used by the system, but allow the user to specify properties of the
+construction. Examples are thicknesses of material, number of layers, distances between beams or variants of the construction.
+* Reference Parameters (starting with `REF_`) are parameters that are set by Simultan and contain system informations. Examples are the 2d orientations for repeating structures or the boundary Brep for wall constructions.
+* Output Parameters (starting with `OUT_`) are parameters that are calculated by Grasshopper and should be transferred back to Simultan. Examples are the output geometry or construction properties like a U-value. * Please note that this feature has not been implemented yet except for output geometries*.
+
+In case a parameter belongs to a specific reference geometry (which is the case for most material parameters in Edge and Corner details), the parameter needs to be named `IN_[NameOfBrep]_[NameOfParameter]`. Global parameters are just named `IN_[NameOfParameter]`.
+
+### Geometry Outputs
+
+Geometry outputs need to be Custom Preview Blocks (since these are the only blocks that support materials) and need to be name `OUT_[NameOfGeometry]`. This geometry is baked by simultan into an output layer and then read back.
+
+A special type of output geometry are occluder geometries, which are used to mark regions in the model which are empty but need to be taken into account when calculating intersections between parts of constructions. Custom Preview Blocks which start with `OCC_` are backed and read back to Simultan for intersection calculations, but they are not converted to display geometry.
+
+### Reference/System Parameter
+
+* `REF_UserMode`: Always set to False by Simultan. This property may be used to enable/disable display items in Grasshopper which are useful for the designer but should not be read back.
+* `REF_Wall`: Only available for Wall Constructions. Gets set to the boundary loop created by Simultan
+* `REF_Length`: Only available for Edge Details. Gets set to the length of the Edge by Simultan
+
+
+## Supported Grasshopper primitives
