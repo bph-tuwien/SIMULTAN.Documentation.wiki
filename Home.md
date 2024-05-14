@@ -2,6 +2,8 @@
 
 The Simultan New UI is released! [[Release Log|Release_Log]]
 
+[[Publications about SIMULTAN|https://github.com/bph-tuwien/SIMULTAN.Documentation/wiki/Publikationen-%C3%BCber-Simultan]]
+
 Find the first steps about it under
 
 - [[First steps|New-User-Interface----Get-Started!]]
