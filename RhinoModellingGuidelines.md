@@ -40,7 +40,9 @@ The Rhino file has to contain geometry that is used to identify how the model sh
 The number of Breps expected on this layer depends on the type of geometric details and the number of adjacent faces.
 
 The Rhino Files usually need to contain one Brep (must be planar with a single face) for each adjacent face. Please note that the orientation (direction of the normal vector) is important!
-Each of the reference faces needs to specify a materal tag to identify the same face over multiple models. The tag is specificed as a Attribute User Text of the Brep (Properties: Attribute User Text) with key `AufbauTyp` and a user defined value.
+Each of the reference faces needs to specify a material tag to identify the same face over multiple models. The tag is specified as a Attribute User Text of the Brep (Properties: Attribute User Text) with key `AufbauTyp` and a user defined value. You can pick any value you like, but the values have to match at the border to the next model, e.g., when the reference surface in a edge detail is marked with AufbauTyp "A", then the adjacent wall construction also has to be marked with "A".
+
+
 
 ### Wall Construction (Face)
 
