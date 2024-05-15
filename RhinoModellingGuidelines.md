@@ -40,8 +40,9 @@ The Rhino file has to contain geometry that is used to identify how the model sh
 The number of Breps expected on this layer depends on the type of geometric details and the number of adjacent faces.
 
 The Rhino Files usually need to contain one Brep (must be planar with a single face) for each adjacent face. Please note that the orientation (direction of the normal vector) is important!
-Each of the reference faces needs to specify a material tag to identify the same face over multiple models. The tag is specified as a Attribute User Text of the Brep (Properties: Attribute User Text) with key `AufbauTyp` and a user defined value. You can pick any value you like, but the values have to match at the border to the next model, e.g., when the reference surface in a edge detail is marked with AufbauTyp "A", then the adjacent wall construction also has to be marked with "A".
+Each of the reference faces needs to specify a material tag to identify the same face over multiple models. The tag is specified as a Attribute User Text of the Brep (Properties: Attribute User Text) with key `AufbauTyp` and a user defined value. You can pick any value you like, but the values have to match at the border to the next model, e.g., when the reference surface in a edge detail is marked with AufbauTyp "AW", then the adjacent wall construction also has to be marked with "AW".
 
+![AufbauTyp has to match between adjacent models](img/AufbauTyp.svg)
 
 
 ### Wall Construction (Face)
@@ -77,11 +78,61 @@ Geometry outputs need to be Custom Preview Blocks (since these are the only bloc
 
 A special type of output geometry are occluder geometries, which are used to mark regions in the model which are empty but need to be taken into account when calculating intersections between parts of constructions. Custom Preview Blocks which start with `OCC_` are backed and read back to Simultan for intersection calculations, but they are not converted to display geometry.
 
+TODO: Find out how to handle lists of Breps ~~BS
+
 ### Reference/System Parameter
 
-* `REF_UserMode`: Always set to False by Simultan. This property may be used to enable/disable display items in Grasshopper which are useful for the designer but should not be read back.
-* `REF_Wall`: Only available for Wall Constructions. Gets set to the boundary loop created by Simultan
-* `REF_Length`: Only available for Edge Details. Gets set to the length of the Edge by Simultan
+* `REF_UserMode` (Boolean): Always set to False by Simultan. This property may be used to enable/disable display items in Grasshopper which are useful for the designer but should not be read back.
+* `REF_Wall` (Curve): Only available for Wall Constructions. Gets set to the boundary loop created by Simultan.
+* `REF_Length` (Double): Only available for Edge Details. Gets set to the length of the Edge by Simultan.
+* `REF_[NameOfReferenceSurface]_U` (Vector3): Direction of the U vector. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
+* `REF_[NameOfReferenceSurface]_V` (Vector3): Direction of the V vector. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
+* `REF_[NameOfReferenceSurface]_U0` (Double): U Value of the reference point. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
+* `REF_[NameOfReferenceSurface]_V0` (Double): V Value of the reference point. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
+* `REF_[NameOfReferenceSurface]_Umin` (Double): Minimum U value of the reference surface. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
+* `REF_[NameOfReferenceSurface]_Umax` (Double): Maximum U value of the reference surface. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
+* `REF_[NameOfReferenceSurface]_Vmin` (Double): Minimum V value of the reference surface. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
+* `REF_[NameOfReferenceSurface]_Vmax` (Double): Maximum V value of the reference surface. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
 
 
 ## Supported Grasshopper primitives
+
+### Double Parameter
+
+* Primitive > Number (`GH_PersistentParam<GH_Number>`)
+* Input > Number Slider (`GH_NumberSlider`)
+
+### Integer Parameter
+
+* Primitive > Integer (`GH_PersistentParam<GH_Integer>`)
+
+### Boolean Parameter
+
+* Primitive > Boolean (`GH_PersistentParam<GH_Boolean>`)
+* Input > Boolean Toggle (`GH_BooleanToggle`)
+
+### String Parameter
+
+* Primitive > Text (`GH_PersistentParam<GH_String>`)
+
+### Enum Parameter
+
+* Input > Value List (`GH_ValueList`)
+
+### Curve Parameter
+
+*Used internally, no equivalent Simultan Parameter Type*
+
+* Geometry > Curve (`Param_Curve`)
+
+### Vector3 Parameter
+
+*Used internally, no equivalent Simultan Parameter Type*
+
+* Geometry > Vector (`Param_Vector`)
+
+## UV Space for Repeating Structures
+
+*TODO*
+
+For the UV reference point of models, the U and V value are provided in `REF_[NameOfReferenceSurface]_U0` and `REF_[NameOfReferenceSurface]_V0` for each of the adjacent constructions. For corners, the reference position is the position of the vertex in Simultan and the intersection point of the reference surfaces in Rhino. For edges, the reference point is the first vertex of the edge in Simultan and the corresponding start of the intersection line of the reference planes in Rhino.
