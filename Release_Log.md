@@ -1,5 +1,18 @@
 # 0.6
 
+### 0.6.22
+
+Improvements:
+ * The UI no longer forces users to have unique slot extensions
+ * The TaxonomyList now supports "DEL" as a shortcut and has a delete button in the ribbon
+
+Bugfixes:
+ * SIM-3372: Fixed crash when trying to resize FunctionField axis
+ * SIM-3380: Fixed a problem with migrating faces with holes when the EdgeLoops were duplicated
+ * SIM-3382: Holes are now added automatically to the volume when the parent face was part of a volume
+
+***
+
 ### 0.6.21
 
 Improvements:
