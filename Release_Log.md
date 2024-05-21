@@ -1,5 +1,13 @@
 # 0.6
 
+### 0.6.23
+
+Bugfixes:
+  * SIM-3381: Fixed problem with drawing operation UI staying blocked when aborting a draw operation
+  * SIM-3387: Fixed crash when trying to export geometry with an Exporter Plugin
+
+***
+
 ### 0.6.22
 
 Improvements:
