@@ -1,5 +1,12 @@
 # 0.6
 
+### 0.6.24
+
+Bugfixes:
+  * SIM-3395: Fixed initial georeferencing of builings caused errors sometimes
+
+***
+
 ### 0.6.23
 
 Bugfixes:
