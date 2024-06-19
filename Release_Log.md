@@ -1,5 +1,16 @@
 # 0.6
 
+### 0.6.25
+
+Bugfixes:
+  * SIM-2463: Fixed having adjacent Holes in a Volume would crash.
+  * SIM-4587: Fixed Layer deleting taking long when geometry was selected.
+  * SIM-4588: Fixed Layers having same Ids as Geometry sometimes on old models. Those Layers get a new Id on file open.
+  * SIM-4589: Fixed Problem with Holes/Volumes during Cleanup and Connect
+  * SIM-4590: Fixed ArgumentNullException on GeometryModel open.
+
+***
+
 ### 0.6.24
 
 Bugfixes:
