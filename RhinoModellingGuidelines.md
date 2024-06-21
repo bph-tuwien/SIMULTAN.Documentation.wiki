@@ -135,4 +135,14 @@ TODO: Find out how to handle lists of Breps ~~BS
 
 *TODO*
 
+In order to get a consistent orientation for repeatable structures, each face in the Simultan model defines a 2D space with two orthogonal axis U and V. It is up to the designer how the directions are used in the Rhino files, for consistency reasons we suggest to use U as the direction in which repeating elements are repeated and V as the direction in which repeating elements are extruded. In Simultan, the U direction is defined as the direction of the base edge of the face, while V is the cross product of the face normal (N) and the U direction.
+
+In addition, each face defines an origin in UV space by defining that the first vertex of the base edge is [0, 0].
+
+### Walls
+
+Wall constructions in Rhino use the UV space implicitly. The input curve is always oriented such that the U direction is the intersection of the reference face with the YZ plane, and N is mapped to the normal of the reference plane and V is mapped to the cross product of the two other mappings. The input curve is always positioned such that the UV space origin is placed at the origin of the Rhino Space.
+
+### Edges/Corners
+
 For the UV reference point of models, the U and V value are provided in `REF_[NameOfReferenceSurface]_U0` and `REF_[NameOfReferenceSurface]_V0` for each of the adjacent constructions. For corners, the reference position is the position of the vertex in Simultan and the intersection point of the reference surfaces in Rhino. For edges, the reference point is the first vertex of the edge in Simultan and the corresponding start of the intersection line of the reference planes in Rhino.
