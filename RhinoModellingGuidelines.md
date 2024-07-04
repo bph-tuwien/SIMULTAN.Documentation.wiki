@@ -52,7 +52,7 @@ Simultan, a new boundary curve will be created on the reference layer which is i
 
 ### Edge Details
 
-For edge details, the number of Breps depends on the number of faces that intersect in this Edge. All Breps have to intersect on a single common line which is used as orientation of the Edge.
+For edge details, the number of Breps depends on the number of faces that intersect in this Edge. All Breps have to intersect on a single common line that has one vertex placed in the origin (0,0,0). This common line is used as orientation of the Edge.
 For symmetric configurations where the orientation of several faces matters, the designer can mark Breps with the Attribute User Text `CheckNormal` and values either (`true` or `false).
 
 ### Corner Details (Vertices)
