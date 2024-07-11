@@ -3,6 +3,7 @@
 ### 0.6.26
 
 Changes:
+ * The update branch is now saved per installation instead of globally
  * Triangulation for rendering now works better with adjacent holes, but may still wrong in edge cases.
 
 Bugfixes:
