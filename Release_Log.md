@@ -1,5 +1,15 @@
 # 0.6
 
+### 0.6.26
+
+Changes:
+ * Triangulation for rendering now works better with adjacent holes, but may still wrong in edge cases.
+
+Bugfixes:
+  * SIM-4595: Removed hole merging again as it was causing issues. (Adjacent holes will not be merged on cleanup)
+
+***
+
 ### 0.6.25
 
 Bugfixes:
