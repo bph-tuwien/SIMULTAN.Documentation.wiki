@@ -146,3 +146,15 @@ Wall constructions in Rhino use the UV space implicitly. The input curve is alwa
 ### Edges/Corners
 
 For the UV reference point of models, the U and V value are provided in `REF_[NameOfReferenceSurface]_U0` and `REF_[NameOfReferenceSurface]_V0` for each of the adjacent constructions. For corners, the reference position is the position of the vertex in Simultan and the intersection point of the reference surfaces in Rhino. For edges, the reference point is the first vertex of the edge in Simultan and the corresponding start of the intersection line of the reference planes in Rhino.
+
+# Search Parametrization
+
+## Faces
+
+All Faces have to have `GeometryType = Face`
+
+### Außenwand
+
+ - `AufbauTyp`: `Außenwand`
+ - `Variante_InnenX`: one of `ohne Bekleidung`, `mit Bekleidung`, `mit Vorsatzschale`
+ - `Variante_AußenX`: one of `WDVS`
