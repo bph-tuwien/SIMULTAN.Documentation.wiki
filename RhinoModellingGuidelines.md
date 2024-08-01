@@ -153,6 +153,11 @@ For the UV reference point of models, the U and V value are provided in `REF_[Na
 
 All Faces have to have `GeometryType = Face`
 
+General Face Properties
+
+ - `Gebäudeklasse_Min`: `<<int>>`
+ - `Gebäudeklasse_Max`: `<<int>>`
+
 ### Außenwand
 
  - `AufbauTyp`: `Außenwand`
