@@ -155,15 +155,14 @@ All Faces have to have `GeometryType = Face`
 
 General Face Properties
 
- - `Gebäudeklasse_Min`: `<<int>>`
- - `Gebäudeklasse_Max`: `<<int>>`
+ - `Gebäudeklasse_Min`: `<<int>>`, Range [1,5]
+ - `Gebäudeklasse_Max`: `<<int>>`, Range [1,5]
+
+Variants are collected from Grasshopper input parameters. All Value List Input parameters named `IN_[SOMENAME]#VAR` are treated as variants. For example, Wall "AW_hl" and "AW_wdvs" both have the variant IN_Außen#VAR. AW_hl supports "Holz" und "nicht Brennbar", while AW_wdvs supports "WDVS". The user can than pick in the SIMULTAN UI between all three version and all Walls that match the selected type will be shown. If two walls should support the same variant, it is important to name the variants with the exact same name.
 
 ### Außenwand
 
  - `AufbauTyp`: `Außenwand`
- - `Gebäudeklasse_Min`: Number from [1,5]
- - `Gebäudeklasse_Max`: Number from [1,5]
-
-### Varianten
-
-Variants are collected from Grasshopper input parameters. All Value List Input parameters named `IN_VAR_[SOMENAME]` are treated as variants. For example, Wall "AW_hl" and "AW_wdvs" both have the variant IN_VAR_Außen. AW_hl supports "Holz" und "nicht Brennbar", while AW_wdvs supports "WDVS". The user can than pick in the SIMULTAN UI between all three version and all Walls that match the selected type will be shown. If two walls should support the same variant, it is important to name the variants with the exact same name.
+ - `ParameterDickeInnendämmung`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the inner insulation layer
+ - `ParameterDickeAußendämmung`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the outer insulation layer
+ - `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
