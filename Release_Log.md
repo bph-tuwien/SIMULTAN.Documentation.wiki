@@ -1,5 +1,15 @@
 # 0.6
 
+### 0.6.27
+
+New Features:
+  * Added face normals display to GeometryViewer when selecting faces
+
+Bugfixes:
+  * SIM-4593: Fixed override checkbox on instance parameters in GeometryViewer not working on multi select
+
+***
+
 ### 0.6.26
 
 Changes:
@@ -321,5 +331,3 @@ Retracted due to packaging problems. If you are on the 0.6.0 release, please rei
 [Old Versions](Release_Log_OldVersions)
 
 Upcoming:
-
-  * SIM-4593: Fixed override checkbox on instance parameters in geometry viewer not working on multi select
