@@ -1,12 +1,19 @@
 # 0.6
 
-### 0.6.27
+### 0.6.28
 
 New Features:
   * Added face normals display to GeometryViewer when selecting faces
 
 Bugfixes:
   * SIM-4593: Fixed override checkbox on instance parameters in GeometryViewer not working on multi select
+
+***
+
+### 0.6.27
+
+New Features:
+  * SIM-4604: Added XMI Exporter for Networks (similar to JSON export)
 
 ***
 
