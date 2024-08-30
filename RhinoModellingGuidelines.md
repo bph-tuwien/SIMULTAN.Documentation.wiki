@@ -78,7 +78,37 @@ Geometry outputs need to be Custom Preview Blocks (since these are the only bloc
 
 A special type of output geometry are occluder geometries, which are used to mark regions in the model which are empty but need to be taken into account when calculating intersections between parts of constructions. Custom Preview Blocks which start with `OCC_` are backed and read back to Simultan for intersection calculations, but they are not converted to display geometry.
 
-TODO: Find out how to handle lists of Breps ~~BS
+#### Geometry Lists
+
+The other option is to provide a list of breps, names and colors (and optional per-geometry parameters) into an output cluster. The cluster has to have three inputs named 
+
+ * `G` (Geometry): A list of Closed Breps,
+ * `C` (Colors): A list of Colors,
+ * `N` (Names): A list of strings
+
+The three parameters need to contain the same number of items. Items with the same index belong together, e.g., C[0] is the color of G[0].
+
+![](img/output_cluster.png)
+
+Optionally, a forth input `P` (Parameters) can be provided with parameters for each geometry. The P parameter expects a Tree with a depth of two. The first path index is used to identify the Geometry (index in G), the second index can be picked arbitrarily as long as the combination of the two indices is uniqe. Each leaf in the tree has to contain three elements in the following order:
+
+ * [0]: The name of the parameter (GH_String)
+ * [1]: The value of the parameter (one of GH_Number, GH_Integer, GH_String)
+ * [2]: The unit of the parameter (GH_String)
+
+An example for a valid parameter datastructure could be
+```
+int geometryIdx = ...
+
+GH_Structure<IGH_Goo> parameters = new GH_Structure<IGH_Goo>();
+parameters.Append(new GH_String("X"), new GH_Path(geometryIdx, 0));
+parameters.Append(new GH_Number(5.4), new GH_Path(geometryIdx, 0));
+parameters.Append(new GH_String("m"), new GH_Path(geometryIdx, 0));
+
+parameters.Append(new GH_String("Y"), new GH_Path(geometryIdx, 1));
+parameters.Append(new GH_Integer(4), new GH_Path(geometryIdx, 1));
+parameters.Append(new GH_String("kg"), new GH_Path(geometryIdx, 1));
+```
 
 ### Reference/System Parameter
 
@@ -166,3 +196,10 @@ Variants are collected from Grasshopper input parameters. All Value List Input p
  - `ParameterDickeInnendämmung`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the inner insulation layer
  - `ParameterDickeAußendämmung`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the outer insulation layer
  - `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
+
+### Innenwand
+
+- `AufbauTyp`: `Innenwand`
+- `ParameterDickeDämmungVorne`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the insulation layer on the side in which the normal is pointing
+- `ParameterDickeDämmungHinten`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the insulation layer on the opposite side in which the normal is pointing
+- `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
