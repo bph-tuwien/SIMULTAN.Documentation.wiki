@@ -1,5 +1,13 @@
 # 0.6
 
+### 0.6.29
+
+Bugfixes:
+ * SIM-4624: Fixed Instance Property editor broken for enum Parameters
+ * Fixed some crashes when working with SimNetwork component assignments
+
+***
+
 ### 0.6.28
 
 New Features:
