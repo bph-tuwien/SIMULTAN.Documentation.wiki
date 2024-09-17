@@ -197,9 +197,23 @@ Variants are collected from Grasshopper input parameters. All Value List Input p
  - `ParameterDickeAußendämmung`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the outer insulation layer
  - `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
 
-### Innenwand
+### Trennwand (Innen)
 
-- `AufbauTyp`: `Innenwand`
+- `AufbauTyp`: `Trennwand`
 - `ParameterDickeDämmungVorne`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the insulation layer on the side in which the normal is pointing
 - `ParameterDickeDämmungHinten`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the insulation layer on the opposite side in which the normal is pointing
 - `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
+
+### Geschossdecke
+
+- `AufbauTyp`: `Geschossdecke`
+- `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
+
+### Dach
+
+- `AufbauTyp`: `Dach`
+- `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
+
+### Dach
+
+- `AufbauTyp`: `Existierendes Gebäude`
