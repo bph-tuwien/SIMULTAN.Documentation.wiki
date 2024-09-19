@@ -187,6 +187,8 @@ General Face Properties
 
  - `Gebäudeklasse_Min`: `<<int>>`, Range [1,5]
  - `Gebäudeklasse_Max`: `<<int>>`, Range [1,5]
+ - `DisplayName`: `<<string>>` Name that is used instead of the filename
+ - `Brandschutzbezeichnung`: `<<string>>` The sign used for the Brandschutzklasse. Either R or REI.
 
 Variants are collected from Grasshopper input parameters. All Value List Input parameters named `IN_[SOMENAME]#VAR` are treated as variants. For example, Wall "AW_hl" and "AW_wdvs" both have the variant IN_Außen#VAR. AW_hl supports "Holz" und "nicht Brennbar", while AW_wdvs supports "WDVS". The user can than pick in the SIMULTAN UI between all three version and all Walls that match the selected type will be shown. If two walls should support the same variant, it is important to name the variants with the exact same name.
 
