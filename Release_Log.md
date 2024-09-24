@@ -1,5 +1,13 @@
 # 0.6
 
+### 0.6.30
+
+Bugfixes:
+ * SIM-4602: Fixed linked files not updating once a linked file search path was added
+ * SIM-4625: Fixed network block property editor not updating on component assign/remove
+
+***
+
 ### 0.6.29
 
 Bugfixes:
