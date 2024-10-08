@@ -1,5 +1,13 @@
 # 0.6
 
+### 0.6.31
+
+Changes:
+ * Added dark theme for DatePicker and added DateTimePicker control
+
+***
+
+
 ### 0.6.30
 
 Bugfixes:
