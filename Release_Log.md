@@ -1,5 +1,12 @@
 # 0.6
 
+### 0.6.32
+
+Bugfixes:
+  * SIM-4635: Fixed volumes with geometry attached to holes may had wrong orientation (and therefore volume) in edge cases.
+
+***
+
 ### 0.6.31
 
 Changes:
