@@ -1,5 +1,13 @@
 # 0.6
 
+### 0.6.33
+
+Bugfixes:
+  * SIM-4638: Fixed missing name updates for DataMapping Rules and Tool in the Component Context Menu
+  * SIM-4653: Fixed issue with exporting single child components from the ComponentList
+
+***
+
 ### 0.6.32
 
 Bugfixes:
