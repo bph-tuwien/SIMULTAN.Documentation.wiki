@@ -85,8 +85,9 @@ The other option is to provide a list of breps, names and colors (and optional p
  * `G` (Geometry): A list of Closed Breps,
  * `C` (Colors): A list of Colors,
  * `N` (Names): A list of strings
+ * `O` (Occluder): A list of Closed Breps that is only used for intersections, but not copied to the output geometry. Usefull to model air layers
 
-The three parameters need to contain the same number of items. Items with the same index belong together, e.g., C[0] is the color of G[0].
+The first three parameters need to contain the same number of items. Items with the same index belong together, e.g., C[0] is the color of G[0].
 
 ![](img/output_cluster.png)
 
@@ -177,7 +178,7 @@ Wall constructions in Rhino use the UV space implicitly. The input curve is alwa
 
 For the UV reference point of models, the U and V value are provided in `REF_[NameOfReferenceSurface]_U0` and `REF_[NameOfReferenceSurface]_V0` for each of the adjacent constructions. For corners, the reference position is the position of the vertex in Simultan and the intersection point of the reference surfaces in Rhino. For edges, the reference point is the first vertex of the edge in Simultan and the corresponding start of the intersection line of the reference planes in Rhino.
 
-# Search Parametrization
+# LoftConcept specific Settings
 
 ## Faces
 
@@ -195,15 +196,14 @@ Variants are collected from Grasshopper input parameters. All Value List Input p
 ### Außenwand
 
  - `AufbauTyp`: `Außenwand`
- - `ParameterDickeInnendämmung`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the inner insulation layer
  - `ParameterDickeAußendämmung`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the outer insulation layer
  - `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
 
-### Trennwand (Innen)
+### Innenwände (Innenwände, tragende Innenwände, Trennwände)
 
-- `AufbauTyp`: `Trennwand`
-- `ParameterDickeDämmungVorne`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the insulation layer on the side in which the normal is pointing
-- `ParameterDickeDämmungHinten`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the insulation layer on the opposite side in which the normal is pointing
+- `AufbauTyp`: `Innenwand`
+- ?`ParameterDickeDämmungVorne`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the insulation layer on the side in which the normal is pointing
+- ?`ParameterDickeDämmungHinten`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the insulation layer on the opposite side in which the normal is pointing
 - `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
 
 ### Geschossdecke
@@ -216,6 +216,8 @@ Variants are collected from Grasshopper input parameters. All Value List Input p
 - `AufbauTyp`: `Dach`
 - `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
 
-### Dach
+### Böden/Fundament/Decke über Durchfahrt (everything where there is no Volume below)
 
-- `AufbauTyp`: `Existierendes Gebäude`
+- `AufbauTyp`: `Fundament`
+- `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
+- `ParameterDickeAußendämmung`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the outer insulation layer
