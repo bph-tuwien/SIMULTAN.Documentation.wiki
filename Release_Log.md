@@ -1,5 +1,36 @@
 # 0.6
 
+### 0.6.33
+
+Bugfixes:
+  * SIM-4638: Fixed missing name updates for DataMapping Rules and Tool in the Component Context Menu
+  * SIM-4653: Fixed issue with exporting single child components from the ComponentList
+
+***
+
+### 0.6.32
+
+Bugfixes:
+  * SIM-4635: Fixed volumes with geometry attached to holes may had wrong orientation (and therefore volume) in edge cases.
+
+***
+
+### 0.6.31
+
+Changes:
+ * Added dark theme for DatePicker and added DateTimePicker control
+
+***
+
+
+### 0.6.30
+
+Bugfixes:
+ * SIM-4602: Fixed linked files not updating once a linked file search path was added
+ * SIM-4625: Fixed network block property editor not updating on component assign/remove
+
+***
+
 ### 0.6.29
 
 Bugfixes:
