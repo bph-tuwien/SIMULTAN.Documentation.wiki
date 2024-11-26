@@ -1,5 +1,12 @@
 # 0.6
 
+### 0.6.34
+
+Bugfixes:
+  * SIM-4660: Fixed Siteplanner memory leaks and race condition on tile update
+
+***
+
 ### 0.6.33
 
 Bugfixes:
