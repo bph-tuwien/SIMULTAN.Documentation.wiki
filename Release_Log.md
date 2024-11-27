@@ -1,5 +1,12 @@
 # 0.6
 
+### 0.6.35
+
+Bugfixes:
+  * SIM-4660: Fixed SitePlanner showing wrong tiles on some machines (corrupted tile cache)
+
+***
+
 ### 0.6.34
 
 Bugfixes:
