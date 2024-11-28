@@ -1,3 +1,12 @@
+# 0.7
+
+### 0.7.1
+
+New Features:
+  * New (and improved) Plugin system. Plugins now support dependencies between plugins.
+
+***
+
 # 0.6
 
 ### 0.6.35
