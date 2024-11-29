@@ -27,6 +27,55 @@
 3. Implement your plugin :)
    - Hook yourself into the `Initialize` method of the Plugin to add your own code
 
+## Plugin dependencies
+
+Adding plugin dependencies requires two separate actions: Adding the reference to the build process and configuring the plugin for packing.
+
+Dependency references can either be added as a project reference (when acccess to the dependencies *.csproj is available), as a nuget package or as a reference to the plugins dll directly.
+
+### Project References
+
+The method only works when access to the plugins source code is available. Add the projects with "Add Project references". In the properties of the reference set "Copy Local" to False, set "Copy Local Satellite Assemblies" to False, add "runtime" to "Exclude Assets". The result in the project file should be similar to
+
+```
+<ProjectReference Include="[Path to dependency plugin]">
+  <Private>False</Private>
+  <CopyLocalSatelliteAssemblies>False</CopyLocalSatelliteAssemblies>
+  <ExcludeAssets>runtime</ExcludeAssets>
+</ProjectReference>
+```
+
+### Nuget Package
+
+If the dependency plugin provides a nuget package, it can be added as usual. Add the folder in which the nuget package is stored to the package stores, then install the nuget package. Then add "runtime" to "Exclude Assets" in the properties. The result in the project file should be similar to
+
+```
+<PackageReference Include="[Plugin Id]" Version="[Plugin Version]">
+  <ExcludeAssets>runtime</ExcludeAssets>
+</PackageReference>
+```
+
+### Assembly reference
+
+This is the way to go when nothing else than the DLLs of the dependency plugin are available. Add the plugins DLL to the project, then set "Copy Local" to False. The result in the project file should be similar to
+
+```
+<Reference Include="[Plugin Id]">
+  <HintPath>[Path to plugin DLL]</HintPath>
+  <Private>False</Private>
+</Reference>
+```
+
+### Configuring the Packer
+
+The plugin dependency needs to be added to the "pluginConfig.xml" in the "Properties" folder. Add the following block to the `<PluginReferences>` section:
+
+```
+<PluginReference Id="[DependencyPluginId]" />
+```
+
+where `[DependencyPluginId]` is the name of the dependency plugin on the Update Server.
+
 ## Releasing Plugins
 
-Releasing Plugins via Update Server is work in progress.
+Each plugin generates a `*.simplugin` file in the output folder. You can upload this file without any modifications needed to the update system through the webpage at https://proserv1.bph.tuwien.ac.at/SimultanManagementV2

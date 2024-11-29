@@ -180,6 +180,12 @@ For the UV reference point of models, the U and V value are provided in `REF_[Na
 
 # LoftConcept specific Settings
 
+## U-Value & U-Value Guessing
+
+The U-Value has to be written into a double parameter named `OUT_U`. (There is no special handling, just a regular output parameter).
+For the U-value guessing, the expected U-Value is available as double parameter with name `REF_ExpectedU`.
+The guessed thickness for the insulation has to be in a parameter named `REF_UEstimatedD`.
+
 ## Faces
 
 All Faces have to have `GeometryType = Face`
