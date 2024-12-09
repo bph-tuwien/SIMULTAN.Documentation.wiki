@@ -1,5 +1,17 @@
 # 0.7
 
+### 0.7.4
+
+Changes:
+  * Reduced lags in the SitePlanner
+  * Reduced memory consumption of tiles in SitePlanner
+  * Optimized tile loading
+
+Bugfixes:
+  * SIM-4664: Fixed tiles not loading properly in camera region
+
+***
+
 ### 0.7.1
 
 New Features:
