@@ -1,5 +1,13 @@
 # 0.7
 
+### 0.7.5
+
+Bugfixes:
+  * SIM-4681: Fixed crash in the CSV Importer when the File is opened by another Application
+  * SIM-4683: Fixed wrong selection mode in the TaxonomyEditor
+
+***
+
 ### 0.7.4
 
 Changes:
