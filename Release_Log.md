@@ -1,5 +1,12 @@
 # 0.7
 
+### 0.7.6
+
+Bugfixes:
+  * SIM-4686: Fixed crash when Saving after importing an ExcelMappingTool with mapped components
+
+***
+
 ### 0.7.5
 
 Bugfixes:
