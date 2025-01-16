@@ -1,5 +1,14 @@
 # 0.7
 
+### 0.7.7
+
+Bugfixes:
+  * SIM-4688: Fixed problem with mapping large numbers into Excel
+  * SIM-4690: Setting the main slot now works on all selected Components
+  * SIM-4692: Fixed a crash when deleting DataMappingRules
+
+***
+
 ### 0.7.6
 
 Bugfixes:
