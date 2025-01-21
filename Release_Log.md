@@ -1,5 +1,45 @@
 # 0.7
 
+### 0.7.9
+
+New Features:
+  * GeometryViewer:
+    * Configurable grid
+    * Snapping to grid plane and snapping to grid points
+      * Grid orients to front/top/side view
+      * Offset to plane will be kept on operations when in front/top/side view
+        * Can be temporarily disabled with holding the shift key
+      * Toggle buttonfor grid point snapping is in bottom bar
+    * Custom grid location/orientation on any face
+      * Select face then press middle mouse button (click mouse wheel)
+        * There is also a button in the bottom bar for that
+      * Grid origin is set to first vertex of the face's base edge and first axis is also set to the base edge's direction
+      * Click middle mouse again to swap origin to second vertex
+      * Deselect face and click middle mouse again to reset the grid
+    * Orhtogonal snapping to coordinate axis directions
+    * Orthographic camera mode (Shortcut: 'O', Button in bottom bar next to snapping toggles)
+    * Added MSAA (Antialiasing) setting for better visuals (smoother edges)
+    * Rectangle and circle drawing snap to grid plane if drawing is started on the grid
+    * Added "edge skipping" in draw polyline operation
+      * When holding shift while drawing a vertex no edge will be created and you can continue drawing
+
+Changes:
+  * SimMultiValueBigTable now supports uint, long, ulong in addition to the existing int, double, string, null values
+
+Bugfixes:
+  * SIM-4657: Fixed rectangle and circle drawing snapping not working properly and sometimes causing errors
+  * SIM-4694: Fixed Ids being displayed as negative values in the UI
+  * SIM-4695: Fixed DataMapping preview
+
+***
+
+### 0.7.8
+
+Bugfixes:
+  * SIM-4693: Fixed missing Geometry Ids in the DataMapping results
+
+***
+
 ### 0.7.7
 
 Bugfixes:
