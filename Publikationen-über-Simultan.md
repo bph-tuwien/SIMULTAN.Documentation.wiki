@@ -22,7 +22,7 @@ Poster: CIB WBC 2019 - CIB World Building Congress 2019 'Constructing Smart Citi
 Hongkong; 17.06.2019 - 21.06.2019\
 "CIB World Building Congress 2019 Constructing Smart Cities"\
 ISBN: 978-962-367-821-6; 10 S.\
-https://site.cibworld.nl/dl/publications/WBC19/WBC_Proceedings_June2019_Complete.pdf
+https://www.irbnet.de/daten/iconda/CIB_DC33671.pdf
 
 
 Paskaleva, G., Lewis, T., Wolny, S., Steiner, B., Bednar, T.\
@@ -32,7 +32,7 @@ Vortrag: CIB WBC 2019 - CIB World Building Congress 2019 'Constructing Smart Cit
 Hongkong; 17.06.2019 - 21.06.2019\
 "CIB World Building Congress 2019 Constructing Smart Cities"\
 ISBN: 978-962-367-821-6; 10 S.\
-https://site.cibworld.nl/dl/publications/WBC19/WBC_Proceedings_June2019_Complete.pdf
+https://www.irbnet.de/daten/iconda/CIB_DC33670.pdf
 
 # 2018
 
