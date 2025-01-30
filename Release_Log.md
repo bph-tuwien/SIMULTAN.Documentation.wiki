@@ -476,3 +476,5 @@ Retracted due to packaging problems. If you are on the 0.6.0 release, please rei
 [Old Versions](Release_Log_OldVersions)
 
 Upcoming:
+
+ * SIM-4697: Fixed crash when getting single elevation for coordinates in GeometryViewer with S3ElevationProvider.
