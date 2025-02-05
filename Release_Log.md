@@ -1,4 +1,12 @@
 # 0.7
+### 0.7.10
+
+Bugfixes:
+ * SIM-4697: Fixed crash when getting single elevation for coordinates in GeometryViewer with S3ElevationProvider.
+ * SIM-4706: Fixed old network editor property editor not showing parameter names
+
+***
+
 
 ### 0.7.9
 
