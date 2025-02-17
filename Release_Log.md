@@ -1,4 +1,14 @@
 # 0.7
+
+### 0.7.11
+
+Bugfixes:
+  * SIM-4711: Fixed missing line display in Function Field Editor
+  * SIM-4712: Fixed problem with drawing lines in the Function Field Editor
+  * SIM-4713: Fixed crash when clicking on the help button
+
+***
+
 ### 0.7.10
 
 Bugfixes:
