@@ -1,5 +1,21 @@
 # 0.7
 
+### 0.7.12
+
+New Features:
+  * Added perpendicular snapping
+  * Added fixed distance drawing mode
+  * Update building elevation to highest accuracy elevation from elevation provider after moving it in the Siteplanner
+
+Changes:
+  * Moved some Siteplanner project handling from data model to UI code
+
+Bugfixes:
+  * Siteplanner move operation not working properly if moved around the globe
+  * Siteplanner move and rotate operation not preserving elevation differences between geo references
+
+***
+
 ### 0.7.11
 
 Bugfixes:
