@@ -1,5 +1,12 @@
 # 0.7
 
+### 0.7.13
+
+New Features:
+  * EdgeLoops now have a oriented BaseEdge that can be used to describe a consistent orientation
+
+***
+
 ### 0.7.12
 
 New Features:
