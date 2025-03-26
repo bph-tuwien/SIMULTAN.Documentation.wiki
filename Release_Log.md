@@ -17,6 +17,8 @@ New Features:
 
 Bugfixes:
   * SIM-4719: Fixed Siteplanner loading to small region of tiles and or wrong zoom level
+  * SIM-4729: Fixed deletion of proxy geometries when the vertex gets deleted
+  * SIM-4736: Fixed search in the ComponentInstanceSelectionDialog
 
 ***
 
