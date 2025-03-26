@@ -1,5 +1,25 @@
 # 0.7
 
+### 0.7.14
+
+New Features:
+  * Added Taxonomy JSON export and import
+    * Added export JSON to clipboard
+  * Added update taxonomy update from file (*.txdxf, *.json) and clipboard (JSON)
+  * Added taxonomy merging from file (*.txdxf, *.json) and clipboard (JSON)
+    * Merges taxonomies with identical keys
+    * Adds new imported entries
+    * Adapts structure to imported structure
+    * Updates localization
+  * Added `-lastfile` launch parameter to ComponentBuilder to automatically open the last opened file on startup
+  * Added "Reset Camera" button to Siteplanner to reset the camera back to the surface if something goes wrong
+  * Added "Clear Tile Caches" button to Siteplanner to clear all the tile caches (including elevation providers
+
+Bugfixes:
+  * SIM-4719: Fixed Siteplanner loading to small region of tiles and or wrong zoom level
+
+***
+
 ### 0.7.13
 
 New Features:
