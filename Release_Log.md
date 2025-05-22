@@ -1,5 +1,26 @@
 # 0.7
 
+### 0.7.16
+
+Changes:
+ * Calculations now also calculate instance parameter values if the output parameter is set to PropagateNever or PropagateIfInstance with Instance Override set to True
+ * The exception log now contains the SIMULTAN and SIMULTAN.ComponentBuilder version
+
+Bugfixes:
+ * SIM-4759: Fixed crash when clicking into the ValueMappingControl when no data is available
+
+***
+
+### 0.7.15
+
+Changes:
+ * Renamed SimInfoFlow.FromExternal to SimInfoFlow.SyncedWithExternal
+
+Bugfix:
+ * SIM-4697: Fixed crash when getting single elevation for coordinates in GeometryViewer with S3ElevationProvider.
+
+***
+
 ### 0.7.14
 
 New Features:
@@ -537,7 +558,3 @@ Retracted due to packaging problems. If you are on the 0.6.0 release, please rei
 
 
 [Old Versions](Release_Log_OldVersions)
-
-Upcoming:
-
- * SIM-4697: Fixed crash when getting single elevation for coordinates in GeometryViewer with S3ElevationProvider.
