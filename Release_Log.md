@@ -5,6 +5,9 @@
 Changes:
   * Improved performance of Expanding/Collapsing elements in the ComponentList
   * Copy-Paste now supports copying objects of different type (Parameter, Calculation, Component) at the same time
+ 
+Bugfixes:
+ * SIM-4780: After pasting, the target component is now deselected
 
 ***
 
