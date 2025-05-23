@@ -1,5 +1,12 @@
 # 0.7
 
+### 0.7.17
+
+Changes:
+  * Improved performance of Expanding/Collapsing elements in the ComponentList
+
+***
+
 ### 0.7.16
 
 Changes:
