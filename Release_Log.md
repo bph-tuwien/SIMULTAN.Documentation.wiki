@@ -1,5 +1,12 @@
 # 0.7
 
+### 0.7.18
+
+Changes:
+  * Internal changes to the merge/cleanup process
+
+***
+
 ### 0.7.17
 
 Changes:
