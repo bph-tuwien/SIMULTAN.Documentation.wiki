@@ -1,5 +1,18 @@
 # 0.7
 
+### 0.7.19
+
+Changes:
+  * Siteplanner now shows a warning when a linked model of a model is already contained in the siteplanner.
+  * Moving buildings in Siteplanner now updates linked model georeferences relative to the root model.
+
+Bugfixes:
+  * [SIM-4783](https://jira.it.tuwien.ac.at/browse/SIM-4783): Fixed hiding layers not hiding proxy geometries
+  * [SIM-4784](https://jira.it.tuwien.ac.at/browse/SIM-4784): Fixed Undo/Redo of move operation in GeometryViewer using mouse position on redo.
+  * [SIM-4781](https://jira.it.tuwien.ac.at/browse/SIM-4781): Fixed moving buildings with linked models crashing in Siteplanner.
+
+***
+
 ### 0.7.18
 
 Changes:
