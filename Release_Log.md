@@ -589,3 +589,9 @@ Retracted due to packaging problems. If you are on the 0.6.0 release, please rei
 
 
 [Old Versions](Release_Log_OldVersions)
+
+Upcoming:
+
+ * SIM-4777: Fixed Terms dialog not showing up after cancelling it
+ * SIM-4804: Fixed wrong translation when performing a relative 2D movement in the GeometryViewer
+ * SIM-4747, SIM-4748: The application is now asking the user if they want to save before closing a project in any way
