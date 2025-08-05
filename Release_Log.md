@@ -1,5 +1,12 @@
 # 0.7
 
+### 0.7.21
+
+Changes:
+ * Performance improvements for Cleanup
+
+***
+
 ### 0.7.20
 
 New Features:
