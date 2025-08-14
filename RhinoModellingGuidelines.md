@@ -1,6 +1,6 @@
-# Rhino Modeling Guidelines (Modelierlleitfaden)
+# Rhino Modeling Guidelines (Modellierleitfaden)
 
-This article contains information about creating Rhino/Grasshopper documents that work with the SIMULTAN LoftConcept RhinoConnector Plugin and the management of Parametric Modeldatabases in a SIMULTAN project.
+This article contains information about creating Rhino/Grasshopper documents that work with the SIMULTAN LoftConcept RhinoConnector Plugin and the management of Parametric Model Databases in a SIMULTAN project.
 
 # Rhino/Grasshopper Models
 
@@ -43,7 +43,7 @@ There are three different types of Grasshopper parameters that can be used by th
 
 * Input Parameters (starting with `IN_`) are parameters that can be set by the user in Simultan through the material component. They are not used by the system, but allow the user to specify properties of the
 construction. Examples are thicknesses of material, number of layers, distances between beams or variants of the construction.
-* Reference Parameters (starting with `REF_`) are parameters that are set by Simultan and contain system informations. Examples are the 2d orientations for repeating structures or the boundary Brep for wall constructions.
+* Reference Parameters (starting with `REF_`) are parameters that are set by Simultan and contain system information. Examples are the 2d orientations for repeating structures or the boundary Brep for wall constructions.
 * Output Parameters (starting with `OUT_`) are parameters that are calculated by Grasshopper and should be transferred back to Simultan. Examples are the output geometry or construction properties like a U-value. * Please note that this feature has not been implemented yet except for output geometries*.
 
 In case a parameter belongs to a specific reference geometry (which is the case for most material parameters in Edge and Corner details), the parameter needs to be named `IN_[NameOfBrep]_[NameOfParameter]`. Global parameters are just named `IN_[NameOfParameter]`.
@@ -61,19 +61,19 @@ The other option is to provide a list of breps, names and colors (and optional p
  * `G` (Geometry): A list of Closed Breps,
  * `C` (Colors): A list of Colors,
  * `N` (Names): A list of strings
- * `O` (Occluder): A list of Closed Breps that is only used for intersections, but not copied to the output geometry. Usefull to model air layers
+ * `O` (Occluder): A list of Closed Breps that is only used for intersections, but not copied to the output geometry. Useful to model air layers
 
 The first three parameters need to contain the same number of items. Items with the same index belong together, e.g., C[0] is the color of G[0].
 
 ![](img/output_cluster.png)
 
-Optionally, a forth input `P` (Parameters) can be provided with parameters for each geometry. The P parameter expects a Tree with a depth of two. The first path index is used to identify the Geometry (index in G), the second index can be picked arbitrarily as long as the combination of the two indices is uniqe. Each leaf in the tree has to contain three elements in the following order:
+Optionally, a forth input `P` (Parameters) can be provided with parameters for each geometry. The P parameter expects a Tree with a depth of two. The first path index is used to identify the Geometry (index in G), the second index can be picked arbitrarily as long as the combination of the two indices is unique. Each leaf in the tree has to contain three elements in the following order:
 
  * [0]: The name of the parameter (GH_String)
  * [1]: The value of the parameter (one of GH_Number, GH_Integer, GH_String)
  * [2]: The unit of the parameter (GH_String)
 
-An example for a valid parameter datastructure could be
+An example for a valid parameter data structure could be
 ```
 int geometryIdx = ...
 
