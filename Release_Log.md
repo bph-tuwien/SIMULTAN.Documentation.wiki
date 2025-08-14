@@ -1,5 +1,65 @@
 # 0.7
 
+### 0.7.21
+
+Changes:
+ * Performance improvements for Cleanup
+
+***
+
+### 0.7.20
+
+New Features:
+  * SimNetwork editor
+    * Shortcuts
+      * Copy: `Ctrl+C`
+      * Cut: `Ctrl+X`
+      * Paste: `Ctrl+V`
+      * Select All: `Ctrl+A`
+      * Move up network: `ESC`
+      * Delete selected: `Del`
+    * Pan editor canvas with middle mouse button (mouse wheel)
+    * Box selection
+    * Create control point on connection with double click
+    * Added button to fix broken static connections of selected blocks
+    * Open subnetwork with double click
+    * Zooming now works on mouse position again
+
+Changes:
+  * Updated SimNetwork editor visuals
+  * New default proxy geometry for connections
+  * Renamed `SimNetworkConnector` to `SimNetworkConnection` because of frequent confusion with the geometry connectors
+
+Bugfixes:
+  * [SIM-4814](https://jira.it.tuwien.ac.at/browse/SIM-4814): Fixed regression of draw rectangle operation
+  * [SIM-4805](https://jira.it.tuwien.ac.at/browse/SIM-4805): Fixed numeric errors with draw rectangle and grid snapping
+  * [SIM-4806](https://jira.it.tuwien.ac.at/browse/SIM-4806): Fixed cleanup not properly handling generated vertices causing other cleanup steps to fail
+  * [SIM-4799](https://jira.it.tuwien.ac.at/browse/SIM-4799), [SIM-4795](https://jira.it.tuwien.ac.at/browse/SIM-4795), [SIM-4800](https://jira.it.tuwien.ac.at/browse/SIM-4800): Manually moving vertices or rotation proxy geometries of network nodes now color broken static port edges red
+  * [SIM-4787](https://jira.it.tuwien.ac.at/browse/SIM-4787): duplicating networks with geometric representations would crash
+  * [SIM-4786](https://jira.it.tuwien.ac.at/browse/SIM-4786): empty subnets get proper geometry
+  * [SIM-4782](https://jira.it.tuwien.ac.at/browse/SIM-4782): moving static network groups in geomtry editor now works correctly
+    * Also moving single element from static group with `Alt+G` works correctly now
+  * [SIM-4763](https://jira.it.tuwien.ac.at/browse/SIM-4763): removing and adding simnetworks in geometry now properly adds the model again
+  * [SIM-4764](https://jira.it.tuwien.ac.at/browse/SIM-4764): Removing and adding network geometry does not crash anymore
+  * [SIM-4783](https://jira.it.tuwien.ac.at/browse/SIM-4783): Hiding layers containing proxy geometries also hides the proxies now
+  * Miscellaneous bugfixes for the network editor and geometry connection
+
+
+***
+
+### 0.7.19
+
+Changes:
+  * Siteplanner now shows a warning when a linked model of a model is already contained in the siteplanner.
+  * Moving buildings in Siteplanner now updates linked model georeferences relative to the root model.
+
+Bugfixes:
+  * [SIM-4783](https://jira.it.tuwien.ac.at/browse/SIM-4783): Fixed hiding layers not hiding proxy geometries
+  * [SIM-4784](https://jira.it.tuwien.ac.at/browse/SIM-4784): Fixed Undo/Redo of move operation in GeometryViewer using mouse position on redo.
+  * [SIM-4781](https://jira.it.tuwien.ac.at/browse/SIM-4781): Fixed moving buildings with linked models crashing in Siteplanner.
+
+***
+
 ### 0.7.18
 
 Changes:
@@ -576,3 +636,9 @@ Retracted due to packaging problems. If you are on the 0.6.0 release, please rei
 
 
 [Old Versions](Release_Log_OldVersions)
+
+Upcoming:
+
+ * SIM-4777: Fixed Terms dialog not showing up after cancelling it
+ * SIM-4804: Fixed wrong translation when performing a relative 2D movement in the GeometryViewer
+ * SIM-4747, SIM-4748: The application is now asking the user if they want to save before closing a project in any way
