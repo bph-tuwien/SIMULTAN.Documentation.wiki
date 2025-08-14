@@ -2,10 +2,10 @@
 
 A model database consists of several different, parametrized Rhino/Grasshopper models. There are three different types of such models:
 
-* Wall Constructions: Describe everything that is attached to a SIMULTAN face. Those models are based on a boundary curve which is sent from SIMULTAN to Rhino.
-* Edge Details: Describe the intersection of two (or more) Wall Constructions at a fixed angle along a common edge. This means that for each combination of intersecting wall constructions and for each angle an separate
+* Wall Construction: Describes everything that is attached to a SIMULTAN face. Those models are based on a boundary curve which is sent from SIMULTAN to Rhino.
+* Edge Detail: Describes the intersection of two (or more) Wall Constructions at a fixed angle along a common edge. This means that for each combination of intersecting wall constructions and for each angle an separate
 Rhino/Grasshopper model needs to be created. Edge details are solely based on the length of the edge
-* Corner Details: Describe the intersection of Wall Details and Edge Details in a single point. Similar to Edge Details, a Rhino/Grasshopper model needs to be drawn for each combination of adjacent walls.
+* Corner Detail: Describes the intersection of Wall Details and Edge Details in a single point. Similar to Edge Details, a Rhino/Grasshopper model needs to be drawn for each combination of adjacent walls.
 
 Based on the Rhino/Grasshopper models, a json file needs to be created (or generated) which contains the meta-information for the models and serves as a common database. See [Database Structure] for details.
 
@@ -15,7 +15,7 @@ This section is to get an overall overview on how the interaction between Simult
 
 Simultan identifies objects (components, files, ...) that belong to the Rhino/Grasshopper subsystem with Taxonomies. All relevant taxonomy entries are found in the `ParamModelDB` taxonomy.
 
-In order to have Rhino/Grasshopper models available in SIMULTAN, the database file (*.json) needs to be referenced in the resources and the files needs to be tagged with the `ParamModelDB::PMB_Database` taxonomy entry.
+In order to have Rhino/Grasshopper models available in SIMULTAN, the database file (*.json) needs to be referenced in the resources and the files needs to be tagged with the `ParamModelDB::PMB_Database` taxonomy entry. Adding a library through the SIMULTAN.ComponentBuilder is available in Tools > Import Library.
 
 When designing a building based on parametrized models, the first step is to draw the reference geometry in Simultan. Each relevant wall or floor gets two components assigned: 
 A model component (Slot: `ParamModelDB::PMB_Model`) and a material component (Slot: `ParamModelDB::PMB_Material`). The model component specifies which Rhino
@@ -24,13 +24,11 @@ is already implemented in the Rhino UI based on the loaded database and should n
 
 Based on the decision of the wall materials, the same workflow of assigning components is repeated for edges and vertices.
 
-After everything is referenced, the detail geometry can be generated. When generating, Simultan processes vertices, edge and faces (base geometries) separately first and then merges the resulting geometry together. For each base geometry, Simultan opens the associated rhino and grasshopper file in the background. Then the transformation between the Rhino file and the Simultan geometry is calculated
-based on the reference geometry stored in the database. The material parameters are then writes to the Grasshopper document if they can be found there. Afterwards, the output geometry of Grasshopper is baked into Rhino and read back into Simultan. Simultan then determines the correct translation, rotation, and mirroring of the generated geometry to be positioned according to the base geometry that was processed (for example, a corner vertex detail geometry needs to be positioned and rotated and sometimes mirrored to fit the Simultan reference geometry).
+When all constructions/details have been assigned, the detail geometry can be generated. When generating, Simultan processes vertices, edge and faces (base geometries) separately first and then merges the resulting geometry together. For each vertex/edge/face, Simultan opens the associated rhino and grasshopper file in the background. Then the transformation between the Rhino file and the Simultan geometry is calculated based on the reference geometry stored in the database. The material parameters are then writes to the Grasshopper document if they can be found there. Afterwards, the output geometry of Grasshopper is baked into Rhino and read back into Simultan. Simultan determines the correct translation, rotation, and mirroring of the generated geometry to be positioned according to the base geometry that was processed (for example, a corner vertex detail geometry needs to be positioned and rotated and sometimes mirrored to fit the Simultan reference geometry).
 
 # Rhino/Grasshopper Models
 
-A parametrized model consists of two files: A Rhino File (*.3dm) and a Grasshopper File (*.gh). *In the current version both files have to have the same name, although this is probably going
-to change in the future.*
+A parametrized model consists of two files: A Rhino File (*.3dm) and a Grasshopper File (*.gh). *In the current version both files have to have the same name*
 
 In order to identify which type of geometry is described by a Rhino/Grasshopper model, the Rhino file needs set the Key `GeometryType` in the Document User Text settings. (File > Properties > Document Properties > Document User Text). Supported values are `Vertex`, `Edge` and `Face`.
 
@@ -40,7 +38,7 @@ The Rhino file has to contain geometry that is used to identify how the model sh
 The number of Breps expected on this layer depends on the type of geometric details and the number of adjacent faces.
 
 The Rhino Files usually need to contain one Brep (must be planar with a single face) for each adjacent face. Please note that the orientation (direction of the normal vector) is important!
-Each of the reference faces needs to specify a material tag to identify the same face over multiple models. The tag is specified as a Attribute User Text of the Brep (Properties: Attribute User Text) with key `AufbauTyp` and a user defined value. You can pick any value you like, but the values have to match at the border to the next model, e.g., when the reference surface in a edge detail is marked with AufbauTyp "AW", then the adjacent wall construction also has to be marked with "AW".
+Each of the reference faces needs to specify a material tag to identify the same face over multiple models. The tag is specified as a Attribute User Text of the Brep (Properties > Attribute User Text) with key `AufbauTyp` and a user defined value. You can pick any value you like, but the values have to match at the border to the next model, e.g., when the reference surface in a edge detail is marked with AufbauTyp "AW", then the adjacent wall construction also has to be marked with "AW".
 
 ![AufbauTyp has to match between adjacent models](img/AufbauTyp.svg)
 
@@ -53,13 +51,15 @@ Simultan, a new boundary curve will be created on the reference layer which is i
 ### Edge Details
 
 For edge details, the number of Breps depends on the number of faces that intersect in this Edge. All Breps have to intersect on a single common line that has one vertex placed in the origin (0,0,0). This common line is used as orientation of the Edge.
-For symmetric configurations where the orientation of several faces matters, the designer can mark Breps with the Attribute User Text `CheckNormal` and values either (`true` or `false).
+For symmetric configurations where the orientation of several faces matters, the designer can mark Breps with the Attribute User Text `CheckNormal` and values either (`true` or `false`).
+
+![Example Reference Geometry Configuration for an Edge](img/ReferenceGeometryEdge.svg)
 
 ### Corner Details (Vertices)
 
 For corner details, the number of Breps depends on the number of faces that intersect in this corner. All Breps have to intersect at (0,0,0) which is used as position of the vertex. The breps also need to intersect in common lines depending on the configuration of edge details between them.
 
-
+![Example Reference Geometry Configuration for a Vertex](img/ReferenceGeometryVertex.svg)
 
 ## Grasshopper Inputs/Outputs
 
@@ -80,7 +80,7 @@ A special type of output geometry are occluder geometries, which are used to mar
 
 #### Geometry Lists
 
-The other option is to provide a list of breps, names and colors (and optional per-geometry parameters) into an output cluster. The cluster has to have three inputs named 
+The other option is to provide a list of breps, names and colors (and optional per-geometry parameters) into an output cluster. The cluster has to have four inputs named 
 
  * `G` (Geometry): A list of Closed Breps,
  * `C` (Colors): A list of Colors,
@@ -118,13 +118,9 @@ parameters.Append(new GH_String("kg"), new GH_Path(geometryIdx, 1));
 * `REF_Length` (Double): Only available for Edge Details. Gets set to the length of the Edge by Simultan.
 * `REF_[NameOfReferenceSurface]_U` (Vector3): Direction of the U vector. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
 * `REF_[NameOfReferenceSurface]_V` (Vector3): Direction of the V vector. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
+* `REF_[NameOfReferenceSurface]_N` (Vector3): Direction of the N vector. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
 * `REF_[NameOfReferenceSurface]_U0` (Double): U Value of the reference point. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
 * `REF_[NameOfReferenceSurface]_V0` (Double): V Value of the reference point. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
-* `REF_[NameOfReferenceSurface]_Umin` (Double): Minimum U value of the reference surface. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
-* `REF_[NameOfReferenceSurface]_Umax` (Double): Maximum U value of the reference surface. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
-* `REF_[NameOfReferenceSurface]_Vmin` (Double): Minimum V value of the reference surface. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
-* `REF_[NameOfReferenceSurface]_Vmax` (Double): Maximum V value of the reference surface. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
-
 
 ## Supported Grasshopper primitives
 
@@ -164,11 +160,13 @@ parameters.Append(new GH_String("kg"), new GH_Path(geometryIdx, 1));
 
 ## UV Space for Repeating Structures
 
-*TODO*
+In order to get a consistent orientation for repeatable structures, each face in the Simultan model defines a 2D space with two orthogonal axis U and V. It is up to the designer how the directions are used in the Rhino files, for consistency reasons we suggest to use U as the direction in which repeating elements are repeated and V as the direction in which repeating elements are extruded.
 
-In order to get a consistent orientation for repeatable structures, each face in the Simultan model defines a 2D space with two orthogonal axis U and V. It is up to the designer how the directions are used in the Rhino files, for consistency reasons we suggest to use U as the direction in which repeating elements are repeated and V as the direction in which repeating elements are extruded. In Simultan, the U direction is defined as the direction of the base edge of the face, while V is the cross product of the face normal (N) and the U direction.
+In Simultan, the U direction is defined as the direction of the base edge of the face, while V is the cross product of the face normal (N) and the U direction.
 
-In addition, each face defines an origin in UV space by defining that the first vertex of the base edge is [0, 0].
+![SIMULTAN UV Space](img/UVSpace.svg)
+
+In addition, each face defines an origin in UV space by defining that the first vertex of the base edge is the origin with [U0, V0] = [0, 0].
 
 ### Walls
 
@@ -176,7 +174,7 @@ Wall constructions in Rhino use the UV space implicitly. The input curve is alwa
 
 ### Edges/Corners
 
-For the UV reference point of models, the U and V value are provided in `REF_[NameOfReferenceSurface]_U0` and `REF_[NameOfReferenceSurface]_V0` for each of the adjacent constructions. For corners, the reference position is the position of the vertex in Simultan and the intersection point of the reference surfaces in Rhino. For edges, the reference point is the first vertex of the edge in Simultan and the corresponding start of the intersection line of the reference planes in Rhino.
+For the UV reference point of models, the U, V and N directions are provided in `REF_[NameOfReferenceSurface]_U`, `REF_[NameOfReferenceSurface]_V` and `REF_[NameOfReferenceSurface]_N` for each of the reference faces.
 
 # LoftConcept specific Settings
 
@@ -227,3 +225,23 @@ Variants are collected from Grasshopper input parameters. All Value List Input p
 - `AufbauTyp`: `Fundament`
 - `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
 - `ParameterDickeAußendämmung`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the outer insulation layer
+
+## Edges
+
+All Edges have to have `GeometryType = Edge`
+
+General Edge Properties
+
+ - `Gebäudeklasse_Min`: `<<int>>`, Range [1,5]
+ - `Gebäudeklasse_Max`: `<<int>>`, Range [1,5]
+ - `DisplayName`: `<<string>>` Name that is used instead of the filename
+
+## Vertices
+
+All Vertices have to have `GeometryType = Vertex`
+
+General Edge Properties
+
+ - `Gebäudeklasse_Min`: `<<int>>`, Range [1,5]
+ - `Gebäudeklasse_Max`: `<<int>>`, Range [1,5]
+ - `DisplayName`: `<<string>>` Name that is used instead of the filename
