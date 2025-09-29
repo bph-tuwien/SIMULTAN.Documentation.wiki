@@ -1,5 +1,13 @@
 # 0.7
 
+### 0.7.23
+
+Bugfixes:
+  * SIM-4848: Fixes windows not opening in foreground (Main window, Dialogs)
+  * SIM-4849: Fixes maximized windows sometimes covering the task bar after monitor change
+
+***
+
 ### 0.7.22
 
 Changes:
