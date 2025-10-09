@@ -14,7 +14,7 @@ The Rhino file has to contain geometry that is used to identify how the model sh
 The number of Breps expected on this layer depends on the type of geometric details and the number of adjacent faces.
 
 The Rhino Files usually need to contain one Brep (must be planar with a single face) for each adjacent face. Please note that the orientation (direction of the normal vector) is important!
-Each of the reference faces needs to specify a material tag to identify the same face over multiple models. The tag is specified as a Attribute User Text of the Brep (Properties > Attribute User Text) with key `AufbauTyp` and a user defined value. You can pick any value you like, but the values have to match at the border to the next model, e.g., when the reference surface in a edge detail is marked with AufbauTyp "AW", then the adjacent wall construction also has to be marked with "AW".
+Each of the reference faces needs to specify a material tag to identify the same face over multiple models. The tag is specified as an Attribute User Text of the Brep (Properties > Attribute User Text) with key `AufbauTyp` and a user defined value. You can pick any value you like, but the values have to match at the border to the next model, e.g., when the reference surface in an edge detail is marked with AufbauTyp "AW", then the adjacent wall construction also has to be marked with "AW".
 
 ![AufbauTyp has to match between adjacent models](img/AufbauTyp.svg)
 
@@ -67,7 +67,7 @@ The first three parameters need to contain the same number of items. Items with 
 
 ![](img/output_cluster.png)
 
-Optionally, a forth input `P` (Parameters) can be provided with parameters for each geometry. The P parameter expects a Tree with a depth of two. The first path index is used to identify the Geometry (index in G), the second index can be picked arbitrarily as long as the combination of the two indices is unique. Each leaf in the tree has to contain three elements in the following order:
+Optionally, a forth input `P` (Parameters) can be provided with parameters for each geometry. The P parameter expects a Tree with a depth of two. The first path index is used to identify the geometry (index in G), the second index can be picked arbitrarily as long as the combination of the two indices is unique. Each leaf in the tree has to contain three elements in the following order:
 
  * [0]: The name of the parameter (GH_String)
  * [1]: The value of the parameter (one of GH_Number, GH_Integer, GH_String)
@@ -157,7 +157,7 @@ For the UV reference point of models, the U, V and N directions are provided in 
 A model database consists of several different, parametrized Rhino/Grasshopper models. There are three different types of such models:
 
 * Wall Construction: Describes everything that is attached to a SIMULTAN face. Those models are based on a boundary curve which is sent from SIMULTAN to Rhino.
-* Edge Detail: Describes the intersection of two (or more) Wall Constructions at a fixed angle along a common edge. This means that for each combination of intersecting wall constructions and for each angle an separate
+* Edge Detail: Describes the intersection of two (or more) Wall Constructions at a fixed angle along a common edge. This means that for each combination of intersecting wall constructions and for each angle a separate
 Rhino/Grasshopper model needs to be created. Edge details are solely based on the length of the edge
 * Corner Detail: Describes the intersection of Wall Details and Edge Details in a single point. Similar to Edge Details, a Rhino/Grasshopper model needs to be drawn for each combination of adjacent walls.
 
@@ -200,7 +200,7 @@ Guessing for the thickness of the load bearing element is done similar to U valu
   - `SNOWZONE_EISENSTADT = 0`
   - `SNOWZONE_SALZBURG   = 1`
   - `SNOWZONE_KUFSTEIN   = 2`
-- `REF_StructLength`: The relevant length for the element. Usually the height of walls or the span of ceilings/roofs
+- `REF_StructLength`: The relevant length for the element. Usually, the height of walls or the span of ceilings/roofs
 - `REF_StructLoad`: The design load to be considered (relevant for walls)
 
 ## OE3 Index
