@@ -411,3 +411,77 @@ Properties:
   - `X`: Double storing the X-value of the vector
   - `Y`: Double storing the Y-value of the vector
   - `Z`: Double storing the Z-value of the vector
+
+## Example
+
+<details>
+
+```
+{
+  "Models": [
+    {
+      "Name": "Außenwand (Hinterlüftet)",
+      "GeometryType": "Face",
+      "IsDefault": false,
+      "IsGeneric": false,
+      "RhinoFilePath": ".\\Aussenwand_AW_hl_bis3.3dm",
+      "GrasshopperFilePath": ".\\Aussenwand_AW_hl_bis3.gh",
+      "InputParameters": [
+        {
+          "ValueType": "Enum",
+          "Options": [
+            "ohne Bekleidung",
+            "mit Bekleidung",
+            "Vorsatzschale (Holzlattung)",
+            "Vorsatzschale (CD Profil)",
+            "Vorsatzschale (Freistehend)"
+          ],
+          "DefaultValue": "Vorsatzschale (CD Profil)",
+          "Name": "Innen",
+          "ReferenceGeometryName": "",
+          "ParameterType": 0,
+          "FullName": "IN_Innen#VAR"
+        },
+        {
+          "ValueType": "Number",
+          "DefaultValue": 0.1,
+          "Name": "Brettsperrholz",
+          "ReferenceGeometryName": "",
+          "ParameterType": 0,
+          "FullName": "IN_Brettsperrholz"
+        }
+      ],
+      "OutputParameters": [
+        {
+          "ValueType": "Number",
+          "DefaultValue": 0.14,
+          "Name": "U",
+          "ReferenceGeometryName": "",
+          "ParameterType": 1,
+          "FullName": "OUT_U"
+        }
+      ],
+      "ReferenceGeometry": [
+        {
+          "Type": "Plane",
+          "Name": "Wand",
+          "Normal": {
+            "X": 0,
+            "Y": -1,
+            "Z": 0
+          },
+          "Direction": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+          },
+          "Tag": "AW_hl_bis3",
+          "CheckNormal": true
+        }
+      ],
+    }
+  ],
+  "Author": "TU Wien"
+}
+```
+</details>
