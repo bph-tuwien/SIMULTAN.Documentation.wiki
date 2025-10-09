@@ -1,5 +1,23 @@
 # 0.7
 
+### 0.7.23
+
+Bugfixes:
+  * SIM-4848: Fixes windows not opening in foreground (Main window, Dialogs)
+  * SIM-4849: Fixes maximized windows sometimes covering the task bar after monitor change
+
+***
+
+### 0.7.22
+
+Changes:
+  * SIM-4824: Improved speed of operations in the GeometryViewer by only performing triangulation when necessary
+
+Bugfixes:
+  * SIM-4826: Fixed operations sometimes not releasing the operation
+
+***
+
 ### 0.7.21
 
 Changes:
