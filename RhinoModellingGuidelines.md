@@ -161,7 +161,7 @@ A model database consists of several different, parametrized Rhino/Grasshopper m
 Rhino/Grasshopper model needs to be created. Edge details are solely based on the length of the edge
 * Corner Detail: Describes the intersection of Wall Details and Edge Details in a single point. Similar to Edge Details, a Rhino/Grasshopper model needs to be drawn for each combination of adjacent walls.
 
-Based on the Rhino/Grasshopper models, a json file needs to be created (or generated) which contains the meta-information for the models and serves as a common database. See [Database Structure] for details.
+Based on the Rhino/Grasshopper models, a json file needs to be created (or generated) which contains the meta-information for the models and serves as a common database. See [Database Structure](#database-structure) for details.
 
 # Workflow Simultan/Rhino/Grasshopper
 
@@ -188,6 +188,41 @@ The U-Value has to be written into a double parameter named `OUT_U`. (There is n
 For the U-value guessing, the expected U-Value is available as double parameter with name `REF_ExpectedU`.
 The guessed thickness for the insulation has to be in a parameter named `REF_UEstimatedD`.
 
+## CLT Thickness & Guessing
+
+Guessing for the thickness of the load bearing element is done similar to U value guessing by providing the estimated thickness in a double parameter `REF_StructEstimatedD`. There are several additional inputs available that may be used in the estimation algorithm and are only available during structural estimation:
+
+- `REF_StructBrandschutzklasse` which contains the expected fire protection class. Values:
+  - `EI30 = 0`
+  - `EI60 = 1`
+  - `EI90 = 2`
+- `REF_StructSchneelastzone` which describes in which snow region the building is located. Values:
+  - `SNOWZONE_EISENSTADT = 0`
+  - `SNOWZONE_SALZBURG   = 1`
+  - `SNOWZONE_KUFSTEIN   = 2`
+- `REF_StructLength`: The relevant length for the element. Usually the height of walls or the span of ceilings/roofs
+- `REF_StructLoad`: The design load to be considered (relevant for walls)
+
+## OE3 Index
+
+Calculation of the OE3 index has to be done in all Face constructions. Results are always given for a representative square meter of wall constructions and will be multiplied by the size during building calculation.
+
+The expected outputs are `OUT_OE3-AP`, `OUT_OE3-GWP-total` and `OUT_OE3-PENTR`.
+
+## Acoustics
+
+For acoustics calculations, the following parameters have to be provided on each Face construction:
+
+- `OUT_dR+`
+- `OUT_dR-`
+- `OUT_R-GB`
+- `OUT_R`
+- `OUT_dL+`
+- `OUT_dL-`
+- `OUT_Lneq0`
+- `OUT_L`
+
+
 ## Faces
 
 All Faces have to have `GeometryType = Face`
@@ -210,8 +245,6 @@ Variants are collected from Grasshopper input parameters. All Value List Input p
 ### Innenwände (Innenwände, tragende Innenwände, Trennwände)
 
 - `AufbauTyp`: `Innenwand`
-- ?`ParameterDickeDämmungVorne`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the insulation layer on the side in which the normal is pointing
-- ?`ParameterDickeDämmungHinten`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the insulation layer on the opposite side in which the normal is pointing
 - `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
 
 ### Geschossdecke
@@ -222,6 +255,7 @@ Variants are collected from Grasshopper input parameters. All Value List Input p
 ### Dach
 
 - `AufbauTyp`: `Dach`
+- `ParameterDickeAußendämmung`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the outer insulation layer
 - `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
 
 ### Böden/Fundament/Decke über Durchfahrt (everything where there is no Volume below)
@@ -249,3 +283,131 @@ General Edge Properties
  - `Gebäudeklasse_Min`: `<<int>>`, Range [1,5]
  - `Gebäudeklasse_Max`: `<<int>>`, Range [1,5]
  - `DisplayName`: `<<string>>` Name that is used instead of the filename
+
+
+# Database Structure
+
+The json database file has to contain the following top-level elements:
+
+- `Models`: A collection of Models (see [Database Structure - Models](#models))
+- `Author`: A string identifier for who wrote the database file
+
+Example:
+
+```
+{
+  "Models": [
+   ],
+  "Author": "TU Wien"
+}
+```
+
+## Models
+
+Each Model has the following attributes:
+
+- `Name`: string containing a display name for the model
+- `GeometryType`: string containing either `Face`, `Edge` or `Vertex`. Has to match the `GeometryType` in the document properties of the Rhino file
+- `IsDefault`: Only relevant for edges and vertices. When set to True, this model is picked during automatic assignment of edge and vertex details, when set to False, the model is ignored.
+- `IsGeneric`: When set to True, this model is used when the user has not assigned a construction detail manually. Only used on edges and vertices
+- `RhinoFilePath`: Relative path to the Rhino file (*.3dm)
+- `GrasshopperFilePath`: Relative path to the Grasshoppper file (*.gh)
+- `InputParameters`: A list of input parameters contained in the file. See [Database Structure - Parameters](#parameters-database)
+- `OutputParameters`: A list of output parameters contained in the file. See [Database Structure - Parameters](#parameters-database)
+- `ReferenceGeometry` A list of reference geometry elements, see [Database Structure - Reference Geometry](#reference-geometry-database).
+- `LoftConceptInfo`: Object with additional information for internal use by the Simultan UI
+
+## Parameters (Database)
+
+All parameter objects share the same structure but might have additional type specific properties. The common elements are:
+
+- `ValueType`: Defines which type of value the parameter expects. See parameter specializations for the supported values
+- `Name`: The display name of the parameter
+- `ReferenceGeometryName`: Empty when stand-along parameter, contains the name of the reference geometry when attached to a reference geometry
+- `ParameterType`: Integer specifying the type of parameter: `0`: Input, `1`: Output, `2`: Reference
+- `FullName`: The full name of the parameter object in the Grasshopper file
+
+### Double Parameter
+
+`ValueType`: `Number`
+
+Additional Properties:
+- `DefaultValue`: Double containing the default value of this parameter
+
+### Integer Parameter
+
+`ValueType`: `Integer`
+
+Additional Properties:
+- `DefaultValue`: Integer containing the default value of this parameter
+
+### String Parameter
+
+`ValueType`: `Text`
+
+Additional Properties:
+- `DefaultValue`: String containing the default value of this parameter
+
+### Boolean Parameter
+
+`ValueType`: `Boolean`
+
+Additional Properties:
+- `DefaultValue`: Boolean containing the default value of this parameter
+
+### Enum Parameter
+
+`ValueType`: `Enum`
+
+Additional Properties:
+- `Options`: List of strings with the available values
+- `DefaultValue`: String containing the default value of this parameter, must be one of the values listed in the Options list
+
+### Curve Parameter
+
+`ValueType`: `Curve`
+
+No additional properties
+
+### Vector Parameter
+
+`ValueType`: `Vector`
+
+No additional properties
+
+### Point Parameter
+
+`ValueType`: `Point`
+
+No additional properties
+
+## Reference Geometry (Database)
+
+Contains either reference planes and/or reference edges. The type is discerned by the `Type` property
+
+### Reference Planes
+
+`Type`: `Plane`
+
+Properties:
+- `Name`: String name of the reference plane, as used by the parameters `ReferenceGeometryName` property
+- `Normal`: The normal vector of the reference plane. Object containing
+  - `X`: Double storing the X-value of the vector
+  - `Y`: Double storing the Y-value of the vector
+  - `Z`: Double storing the Z-value of the vector
+- `Direction`: A second direction on the plane, pointing away from the intersection of the reference geometries (mostly relevant for edges). Object containing
+  - `X`: Double storing the X-value of the vector
+  - `Y`: Double storing the Y-value of the vector
+  - `Z`: Double storing the Z-value of the vector
+- `Tag`: String containing the material tag (AufbauTyp) of the reference plane. See [Reference Geometry](#reference-geometry)
+- `CheckNormal`: Boolean. When set to False, the geometry may be mirrored during model evaluation
+
+### Reference Edges
+
+`Type`: `Edge`
+
+Properties:
+- `Direction`: Direction of the edge pointing away from the intersection of the reference geometries (or along the intersection in case of exactly two reference planes)
+  - `X`: Double storing the X-value of the vector
+  - `Y`: Double storing the Y-value of the vector
+  - `Z`: Double storing the Z-value of the vector
