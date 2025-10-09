@@ -213,14 +213,14 @@ The expected outputs are `OUT_OE3-AP`, `OUT_OE3-GWP-total` and `OUT_OE3-PENTR`.
 
 For acoustics calculations, the following parameters have to be provided on each Face construction:
 
-- `OUT_dR+`
-- `OUT_dR-`
-- `OUT_R-GB`
-- `OUT_R`
-- `OUT_dL+`
-- `OUT_dL-`
-- `OUT_Lneq0`
-- `OUT_L`
+- `OUT_dR+`: Improvement of airborne sound insulation due to secondary (facing) construction in the receiving room
+- `OUT_dR-`: Improvement of airborne sound insulation due to secondary (facing) construction in the source room
+- `OUT_R-GB`: Sound reduction index of the base element
+- `OUT_R`: Sound reduction index of the complete construction
+- `OUT_dL+`: Impact sound reduction by screed (+)
+- `OUT_dL-`: Impact sound reduction by suspended ceiling (-)
+- `OUT_Lneq0`: Impact sound pressure level of the base slab
+- `OUT_L`: Impact sound pressure level of the complete construction
 
 
 ## Faces
