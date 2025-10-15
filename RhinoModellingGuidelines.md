@@ -190,7 +190,9 @@ The guessed thickness for the insulation has to be in a parameter named `REF_UEs
 
 ## CLT Thickness & Guessing
 
-Guessing for the thickness of the load bearing element is done similar to U value guessing by providing the estimated thickness in a double parameter `REF_StructEstimatedD`. There are several additional inputs available that may be used in the estimation algorithm and are only available during structural estimation:
+Guessing for the thickness of the load bearing element is done similar to U value guessing by providing the estimated thickness in a double parameter `REF_StructEstimatedD`. In addition to the thickness, an option text parameter `REF_StructProduct` may be used to provide information about a specific material configuration or additional info about the product used for structural estimation.
+
+There are several special inputs available that may be used in the estimation algorithm and are only available during structural estimation:
 
 - `REF_StructBrandschutzklasse` which contains the expected fire protection class. Values:
   - `EI30 = 0`
