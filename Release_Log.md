@@ -1,5 +1,15 @@
 # 0.7
 
+### 0.7.24
+
+New Features:
+  * Vertex/Edge/Face selection can now be turned on at the same time
+
+Bugfixes:
+  * SIM-4857: Fixed crash when starting a move operation caused by the German translation
+
+***
+
 ### 0.7.23
 
 Bugfixes:
