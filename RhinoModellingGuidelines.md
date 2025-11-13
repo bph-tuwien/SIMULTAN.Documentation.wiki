@@ -98,6 +98,22 @@ parameters.Append(new GH_String("kg"), new GH_Path(geometryIdx, 1));
 * `REF_[NameOfReferenceSurface]_U0` (Double): U Value of the reference point. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
 * `REF_[NameOfReferenceSurface]_V0` (Double): V Value of the reference point. See [UV Space for Repeating Structures](#uv-space-for-repeating-structures). Available for Corner and Edge Details.
 
+## Defining Parameters
+
+This Section describes the parameters for each type of geometry to receive from SIMULTAN to define the shape/size
+
+### Faces
+
+Faces are built starting from a polyline curve describing the boundary loop of the face (`REF_Wall`). The curve is defined in the plane defined by the reference surface with the normal matching the reference surface normal, the base-edge being mapped to the X axis, and the reference vertex being placed at 0,0,0.
+
+### Edges
+
+Edges receive the required length of the edge in SIMULTAN (`REF_Length`).
+
+### Vertices
+
+Vertices don't receive any special input since they are fully defined by a single point (which is given by the intersection of the reference faces).
+
 ## Supported Grasshopper primitives
 
 ### Double Parameter
