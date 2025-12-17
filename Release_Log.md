@@ -1,5 +1,31 @@
 # 0.7
 
+### 0.7.25
+
+New Features:
+  * Added mesh importer to geometry viewer
+    * Can import arbitrary triangle meshes of different formats using the [assimp](https://github.com/assimp/assimp) library
+    * Coplanar faces and collinear edges can be merged for cleaner import
+    * Supports some georeferencing depending on source file
+    * Multiple containes meshed can be split into multiple geometry models and linked automatically
+  * Added Siteplaner building export
+    * Can export all buildings in a siteplanner file to OBJ or STL files
+    * Only outer hull is supported
+    * A geo-reference is used as origin of the export
+      * Is used as origin for all buildings
+      * Rotation to north can also be applied
+  * DXF Importer Plugin converts PolyFace Mesh polygon soups in Faces (possibly with Holes)
+  * DXF Importer Plugin handles nested block definitions
+
+Changes:
+ * Changed how multi-selection gets enabled, buttons and keys 1-4 are reverted back to single selection, SHIFT+1-4 add an addition mode to the selection
+
+Bugfixes:
+  * SIM-4859: Increased timeout and retries when connecting to the Rhino server
+  * SIM-4860: Fixed crash when special parameter names consist only of a space character
+
+***
+
 ### 0.7.24
 
 New Features:
