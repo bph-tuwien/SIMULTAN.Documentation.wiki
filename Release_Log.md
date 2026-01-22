@@ -3,6 +3,13 @@
 ### 0.7.25
 
 New Features:
+ * Added array parameters for doubles
+
+***
+
+### 0.7.25
+
+New Features:
   * Added mesh importer to geometry viewer
     * Can import arbitrary triangle meshes of different formats using the [assimp](https://github.com/assimp/assimp) library
     * Coplanar faces and collinear edges can be merged for cleaner import
