@@ -1,6 +1,6 @@
 # 0.7
 
-### 0.7.25
+### 0.7.26
 
 New Features:
  * Added array parameters for doubles
