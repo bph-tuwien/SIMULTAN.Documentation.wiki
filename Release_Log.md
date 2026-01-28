@@ -1,5 +1,31 @@
 # 0.7
 
+### 0.7.28
+
+Changes:
+  * SIM-4864: When jumping to network geometry, the GeometryViewer now zooms to the selection automatically
+  * SIM-4865: When zooming to a vertex, the GeometryViewer now takes ProxyGeomtries into account
+  * SIM-4867: Newly created network blocks are now placed in the center of the current view
+  * SIM-4868: Newly created subnetworks are now placed in the center of the current view
+  * SIM-4869: Added Zoom-To-Selection functionality to the Network Editor
+  * SIM-4870: Added Zoom-To-All functionality to the Network Editor
+  * SIM-4875: Improved performance of range selections in the Network Editor
+
+Bugfixes:
+
+  * SIM-4872: The Network Editor selection rectangle no longer scales its thickness
+  * SIM-4874: Fixed flickering of hover effects when selecting in the Network Editor
+  * SIM-4877: Fixed wrong names for newly create network blocks and subnetwork blocks
+
+***
+
+### 0.7.27
+
+Changes:
+ * Updated public simultan release
+
+***
+
 ### 0.7.26
 
 New Features:
