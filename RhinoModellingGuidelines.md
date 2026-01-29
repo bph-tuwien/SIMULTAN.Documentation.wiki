@@ -267,7 +267,7 @@ Variants are collected from Grasshopper input parameters. All Value List Input p
 
 ### Geschossdecke
 
-- `AufbauTyp`: `Geschossdecke`
+- `AufbauTyp`: `Geschoßdecke`
 - `ParameterDickeTragend`: `<<string>>`, Name of the Grasshopper parameter for the thickness of the load bearing layer
 
 ### Dach
