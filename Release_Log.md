@@ -1,5 +1,12 @@
 # 0.7
 
+### 0.7.29
+
+Bugfixes:
+  * SIM-4883: Fixed broken point selection and point snap caused by HelixToolkit update
+
+***
+
 ### 0.7.28
 
 Changes:
