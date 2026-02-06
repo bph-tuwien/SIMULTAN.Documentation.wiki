@@ -1,5 +1,16 @@
 # 0.7
 
+### 0.7.30
+
+New Features:
+  * Added "Find Blocks" Search bar to network editor ribbon to find and zoom to blocks and subnets
+
+Bugfixes:
+  * Fixed Instance Viewer crashing when filtering network instances
+  * Fixed filter in Network Editor not updating properly when entering subnetworks
+  * [SIM-4885](https://jira.it.tuwien.ac.at/browse/SIM-4885): Fixed names on subnetwork blocks not updating always
+***
+
 ### 0.7.29
 
 Bugfixes:
