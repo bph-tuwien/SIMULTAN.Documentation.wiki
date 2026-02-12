@@ -1,5 +1,16 @@
 # 0.7
 
+### 0.7.31
+
+Changes:
+ * Renamed OBJImporter to MeshImporter as it supports multiple mesh types now
+   * **Please Reinstall**
+   * Also moved new import functionality to plugin from main UI
+
+Bugfixes:
+  * [SIM-4889](https://jira.it.tuwien.ac.at/browse/SIM-4889): Fixed OBJImporter crashing
+***
+
 ### 0.7.30
 
 New Features:
