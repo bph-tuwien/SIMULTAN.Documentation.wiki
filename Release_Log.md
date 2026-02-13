@@ -1,5 +1,11 @@
 # 0.7
 
+### 0.7.32
+
+Bugfixes:
+  * [SIM-4890](https://jira.it.tuwien.ac.at/browse/SIM-4890): Fixed SIMULTAN crashes on asset import in geometry file
+***
+
 ### 0.7.31
 
 Changes:
