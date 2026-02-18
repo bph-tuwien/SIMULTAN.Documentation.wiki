@@ -13,7 +13,7 @@ Bühler, M., Steiner, B., Bednar, T.\
 IOP Conference Series: Earth and Environmental Science\
 https://iopscience.iop.org/article/10.1088/1755-1315/1101/8/082015/meta
 
-# 2021
+# 2019
 
 Paskaleva, G., Lewis, T., Wolny, S., Bednar, T.\
 **SIMULTAN as a Big-Open-Real-BIM Data Model - Evolution of Virtual Building from Design through Construction into Operation Phase**\

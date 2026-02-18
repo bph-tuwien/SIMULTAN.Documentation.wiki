@@ -1,5 +1,109 @@
 # 0.7
 
+### 0.7.32
+
+Bugfixes:
+  * [SIM-4890](https://jira.it.tuwien.ac.at/browse/SIM-4890): Fixed SIMULTAN crashes on asset import in geometry file
+***
+
+### 0.7.31
+
+Changes:
+ * Renamed OBJImporter to MeshImporter as it supports multiple mesh types now
+   * **Please Reinstall**
+   * Also moved new import functionality to plugin from main UI
+
+Bugfixes:
+  * [SIM-4889](https://jira.it.tuwien.ac.at/browse/SIM-4889): Fixed OBJImporter crashing
+***
+
+### 0.7.30
+
+New Features:
+  * Added "Find Blocks" Search bar to network editor ribbon to find and zoom to blocks and subnets
+
+Bugfixes:
+  * Fixed Instance Viewer crashing when filtering network instances
+  * Fixed filter in Network Editor not updating properly when entering subnetworks
+  * [SIM-4885](https://jira.it.tuwien.ac.at/browse/SIM-4885): Fixed names on subnetwork blocks not updating always
+***
+
+### 0.7.29
+
+Bugfixes:
+  * SIM-4883: Fixed broken point selection and point snap caused by HelixToolkit update
+
+***
+
+### 0.7.28
+
+Changes:
+  * SIM-4864: When jumping to network geometry, the GeometryViewer now zooms to the selection automatically
+  * SIM-4865: When zooming to a vertex, the GeometryViewer now takes ProxyGeomtries into account
+  * SIM-4867: Newly created network blocks are now placed in the center of the current view
+  * SIM-4868: Newly created subnetworks are now placed in the center of the current view
+  * SIM-4869: Added Zoom-To-Selection functionality to the Network Editor
+  * SIM-4870: Added Zoom-To-All functionality to the Network Editor
+  * SIM-4875: Improved performance of range selections in the Network Editor
+
+Bugfixes:
+
+  * SIM-4872: The Network Editor selection rectangle no longer scales its thickness
+  * SIM-4874: Fixed flickering of hover effects when selecting in the Network Editor
+  * SIM-4877: Fixed wrong names for newly create network blocks and subnetwork blocks
+
+***
+
+### 0.7.27
+
+Changes:
+ * Updated public simultan release
+
+***
+
+### 0.7.26
+
+New Features:
+ * Added array parameters for doubles
+
+***
+
+### 0.7.25
+
+New Features:
+  * Added mesh importer to geometry viewer
+    * Can import arbitrary triangle meshes of different formats using the [assimp](https://github.com/assimp/assimp) library
+    * Coplanar faces and collinear edges can be merged for cleaner import
+    * Supports some georeferencing depending on source file
+    * Multiple containes meshed can be split into multiple geometry models and linked automatically
+  * Added Siteplaner building export
+    * Can export all buildings in a siteplanner file to OBJ or STL files
+    * Only outer hull is supported
+    * A geo-reference is used as origin of the export
+      * Is used as origin for all buildings
+      * Rotation to north can also be applied
+  * DXF Importer Plugin converts PolyFace Mesh polygon soups in Faces (possibly with Holes)
+  * DXF Importer Plugin handles nested block definitions
+
+Changes:
+ * Changed how multi-selection gets enabled, buttons and keys 1-4 are reverted back to single selection, SHIFT+1-4 add an addition mode to the selection
+
+Bugfixes:
+  * SIM-4859: Increased timeout and retries when connecting to the Rhino server
+  * SIM-4860: Fixed crash when special parameter names consist only of a space character
+
+***
+
+### 0.7.24
+
+New Features:
+  * Vertex/Edge/Face selection can now be turned on at the same time
+
+Bugfixes:
+  * SIM-4857: Fixed crash when starting a move operation caused by the German translation
+
+***
+
 ### 0.7.23
 
 Bugfixes:
