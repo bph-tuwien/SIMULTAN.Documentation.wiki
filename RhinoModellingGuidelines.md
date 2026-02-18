@@ -44,7 +44,7 @@ There are three different types of Grasshopper parameters that can be used by th
 * Input Parameters (starting with `IN_`) are parameters that can be set by the user in Simultan through the material component. They are not used by the system, but allow the user to specify properties of the
 construction. Examples are thicknesses of material, number of layers, distances between beams or variants of the construction.
 * Reference Parameters (starting with `REF_`) are parameters that are set by Simultan and contain system information. Examples are the 2d orientations for repeating structures or the boundary Brep for wall constructions.
-* Output Parameters (starting with `OUT_`) are parameters that are calculated by Grasshopper and should be transferred back to Simultan. Examples are the output geometry or construction properties like a U-value. * Please note that this feature has not been implemented yet except for output geometries*.
+* Output Parameters (starting with `OUT_`) are parameters that are calculated by Grasshopper and should be transferred back to Simultan. Examples are the output geometry or construction properties like a U-value.
 
 In case a parameter belongs to a specific reference geometry (which is the case for most material parameters in Edge and Corner details), the parameter needs to be named `IN_[NameOfBrep]_[NameOfParameter]`. Global parameters are just named `IN_[NameOfParameter]`.
 
@@ -52,22 +52,22 @@ In case a parameter belongs to a specific reference geometry (which is the case 
 
 Geometry outputs need to be Custom Preview Blocks (since these are the only blocks that support materials) and need to be name `OUT_[NameOfGeometry]`. This geometry is baked by simultan into an output layer and then read back.
 
-A special type of output geometry are occluder geometries, which are used to mark regions in the model which are empty but need to be taken into account when calculating intersections between parts of constructions. Custom Preview Blocks which start with `OCC_` are backed and read back to Simultan for intersection calculations, but they are not converted to display geometry.
+A special type of output geometries are occluder geometries, which are used to mark regions in the model which are empty but need to be taken into account when calculating intersections between parts of constructions. Custom Preview Blocks which start with `OCC_` are backed and read back to Simultan for intersection calculations, but they are not converted to display geometry.
 
 #### Geometry Lists
 
 The other option is to provide a list of breps, names and colors (and optional per-geometry parameters) into an output cluster. The cluster has to have four inputs named 
 
- * `G` (Geometry): A list of Closed Breps,
+ * `G` (Geometry): A list of closed Breps,
  * `C` (Colors): A list of Colors,
  * `N` (Names): A list of strings
- * `O` (Occluder): A list of Closed Breps that is only used for intersections, but not copied to the output geometry. Useful to model air layers
+ * `O` (Occluder): A list of closed Breps that is only used for intersections, but not copied to the output geometry. Useful to model air gaps.
 
 The first three parameters need to contain the same number of items. Items with the same index belong together, e.g., C[0] is the color of G[0].
 
 ![](img/output_cluster.png)
 
-Optionally, a forth input `P` (Parameters) can be provided with parameters for each geometry. The P parameter expects a Tree with a depth of two. The first path index is used to identify the geometry (index in G), the second index can be picked arbitrarily as long as the combination of the two indices is unique. Each leaf in the tree has to contain three elements in the following order:
+Optionally, a fifth input `P` (Parameters) can be provided with parameters for each geometry. The P parameter expects a Tree with a depth of two. The first path index is used to identify the geometry (index in G), the second index can be picked arbitrarily as long as the combination of the two indices is unique. Each leaf in the tree has to contain three elements in the following order:
 
  * [0]: The name of the parameter (GH_String)
  * [1]: The value of the parameter (one of GH_Number, GH_Integer, GH_String)
@@ -236,7 +236,7 @@ General Face Properties
  - `DisplayName`: `<<string>>` Name that is used instead of the filename
  - `Brandschutzbezeichnung`: `<<string>>` The sign used for the Brandschutzklasse. Either R or REI.
 
-Variants are collected from Grasshopper input parameters. All Value List Input parameters named `IN_[SOMENAME]#VAR` are treated as variants. For example, Wall "AW_hl" and "AW_wdvs" both have the variant IN_Außen#VAR. AW_hl supports "Holz" und "nicht Brennbar", while AW_wdvs supports "WDVS". The user can than pick in the SIMULTAN UI between all three version and all Walls that match the selected type will be shown. If two walls should support the same variant, it is important to name the variants with the exact same name.
+Variants are collected from Grasshopper input parameters. All Value List Input parameters named `IN_[SOMENAME]#VAR` are treated as variants. For example, Wall "AW_hl" and "AW_wdvs" both have the variant IN_Außen#VAR. AW_hl supports "Holz" and "nicht Brennbar", while AW_wdvs supports "WDVS". The user can than pick in the SIMULTAN UI between all three version and all walls that match the selected type will be shown. If two walls should support the same variant, it is important to name the variants with the exact same name.
 
 ### Außenwand
 
