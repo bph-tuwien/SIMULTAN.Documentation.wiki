@@ -1,5 +1,28 @@
 # 0.7
 
+### 0.7.33
+
+New Features:
+  * Tons of updates to the Rhino Connector
+  * Added Project Explorer keyboard shortcuts:
+    * `Del`: Delete resource
+    * `F2`: Rename resource
+
+Changes:
+  * [SIM-4896](https://jira.it.tuwien.ac.at/browse/SIM-4896): Added list of affected network names when changes happen in network ports
+  * [SIM-4891](https://jira.it.tuwien.ac.at/browse/SIM-4891): Opening a network now zooms to the content
+    * Opening further subnetworks saves the previous zoom scale and position and restores it upon returning
+
+Bugfixes:
+  * [SIM-4895](https://jira.it.tuwien.ac.at/browse/SIM-4895): Localized SimNetwork Editor
+  * [SIM-4892](https://jira.it.tuwien.ac.at/browse/SIM-4892): Fixed port positionen in subnetworks
+     * Position relates directly to the position on the block itself
+     * Position is relative to canvas size, so it might change when the canvas resizes
+   * [SIM-4893](https://jira.it.tuwien.ac.at/browse/SIM-4893): Fixed network editor tab title not updating properly
+  * [SIM-4894](https://jira.it.tuwien.ac.at/browse/SIM-4894): Fixed manually adding port component not updating the network element
+
+***
+
 ### 0.7.32
 
 Bugfixes:
