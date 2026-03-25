@@ -1,5 +1,28 @@
 # 0.7
 
+### 0.7.34
+
+New Features:
+  * [SIM-4900](https://jira.it.tuwien.ac.at/browse/SIM-4900): Added expand/collapse all to Instance Viewer
+  * [SIM-4901](https://jira.it.tuwien.ac.at/browse/SIM-4901): Now also showing the component name of a network element in the geometry editor property editor (if one is assigned to the network element)
+
+Changes:
+  * Updated Icons
+  * Network Block/Port and Component synchronization:
+    * If an instance placement is added to the block, the ports also only get a placement (not a new instance)
+  * Taxonomy and Entry keys can now be edited directly in the Taxonomy list
+
+Bugfixes:
+  * [SIM-4906](https://jira.it.tuwien.ac.at/browse/SIM-4906): Unsplit operation crashing on unsupported geometry
+  * [SIM-4905](https://jira.it.tuwien.ac.at/browse/SIM-4905): Initial geometry position on network convert
+  * [SIM-4904](https://jira.it.tuwien.ac.at/browse/SIM-4904): Network port positioning behavior on corners
+  * [SIM-4903](https://jira.it.tuwien.ac.at/browse/SIM-4903): Static indicator on blocks not updating
+  * [SIM-4899](https://jira.it.tuwien.ac.at/browse/SIM-4899): Jumping from geometry to network block crashing
+  * [SIM-4898](https://jira.it.tuwien.ac.at/browse/SIM-4898): GeometryViewer breaking when jumping to network block in Instance Viewer
+  * [SIM-4897](https://jira.it.tuwien.ac.at/browse/SIM-4897): Inconsistent behavior when replacing block components
+
+***
+
 ### 0.7.33
 
 New Features:
