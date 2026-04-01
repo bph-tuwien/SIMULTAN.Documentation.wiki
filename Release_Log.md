@@ -1,5 +1,18 @@
 # 0.7
 
+### 0.7.35
+
+Changes:
+  * Geometry Viewer now automatically zooms to all geometry when a file is opened
+
+Bugfixes:
+  * [SIM-4907](https://jira.it.tuwien.ac.at/browse/SIM-4907): Geometry Viewer crashing if geometry with multiple placements of the same component was selected
+  * [SIM-4915](https://jira.it.tuwien.ac.at/browse/SIM-4915): Geometry Viewer crashing after creating hole in volume
+  * [SIM-4923](https://jira.it.tuwien.ac.at/browse/SIM-4923): Improved zoom to multiple selected geometry
+  * [SIM-4920](https://jira.it.tuwien.ac.at/browse/SIM-4920): Clicking GeometryManager, or ProperyEditor button in Geometry Viewer ribbon did not select the corresponding tool window
+
+***
+
 ### 0.7.34
 
 New Features:
