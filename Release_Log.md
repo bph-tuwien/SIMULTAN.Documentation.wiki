@@ -1,5 +1,21 @@
 # 0.7
 
+### 0.7.36
+
+Changes:
+  * Upgraded to .Net 8
+    * You may be prompted to install the .Net Runtime on first run
+  * Updated icons
+  * Added PythonHelper Library plugin to prevent conflicts if used in multiple plugins
+  * Added Taxonomy Tags to Parameters 
+
+Bugfixes:
+  * [SIM-3326](https://jira.it.tuwien.ac.at/browse/SIM-3326): Added spinning mouse cursor on project save and on opening
+  * [SIM-4924](https://jira.it.tuwien.ac.at/browse/SIM-4924): Fixed orthographic camera clipping on first load
+  * [SIM-4925](https://jira.it.tuwien.ac.at/browse/SIM-4925): Fixed moving buildings in Siteplanner not working
+
+***
+
 ### 0.7.35
 
 Changes:
