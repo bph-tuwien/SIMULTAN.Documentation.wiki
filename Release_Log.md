@@ -1,5 +1,24 @@
 # 0.7
 
+### 0.7.37
+
+New Features:
+  * Added separate color RGB inputs for the color selection dialog
+    * Also added HEX color input box
+  * Added button to toggle direct color display of faces/edges in the GeometryViewer
+    * Shows the color set on a BaseGeometry instead of the parent color
+    * Located at the bottom of the viewport
+
+Changes:
+  * More icon updates
+  * Property editor now displays parameter unit on instance values for int and double parameters
+
+Bugfixes:
+  * [SIM-4926](https://jira.it.tuwien.ac.at/browse/SIM-4926): Fixed Component References not importing properly on 
+  * [SIM-4927](https://jira.it.tuwien.ac.at/browse/SIM-4927): Fixed not all taxonomy entry references got correctly imported on component library import
+
+***
+
 ### 0.7.36
 
 Changes:
