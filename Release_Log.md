@@ -1,5 +1,27 @@
 # 0.7
 
+### 0.7.38
+
+New Features:
+  * Two taxonomies with the same key can now be merged
+    * Preserves existing taxonomy entry references
+  * Added GeometryViewer Shortcuts
+    * `H`: Hide selected geometry
+    * `Alt+H`: Unhide all hidden geometry
+
+Changes:
+  * Taxonomies can now be merged with existing ones on Component Library import
+
+Bugfixes:
+  * [SIM-4931](https://jira.it.tuwien.ac.at/browse/SIM-4931): Fixed save taking long in Siteplanner while tiles are loading
+  * [SIM-4932](https://jira.it.tuwien.ac.at/browse/SIM-4932): Fixed jump to position calculated wrong when building contains linked networks
+  * [SIM-4934](https://jira.it.tuwien.ac.at/browse/SIM-4934): Fixed building snapping to tiles even when manually moved
+  * [SIM-4936](https://jira.it.tuwien.ac.at/browse/SIM-4936): Fixed Siteplanner operations not being cancelled when Siteplanner is closed
+  * [SIM-4937](https://jira.it.tuwien.ac.at/browse/SIM-4937): Made EdgeLoops selectable so duplicate EdgeLoops can be selected and deleted
+  * [SIM-4938](https://jira.it.tuwien.ac.at/browse/SIM-4938): Fixed hiding geometry not hiding normals and base edge gizmos
+
+***
+
 ### 0.7.37
 
 New Features:
