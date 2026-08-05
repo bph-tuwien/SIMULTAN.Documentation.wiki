@@ -1,5 +1,20 @@
 # 0.7
 
+### 0.7.39
+
+New Features:
+  * Plug-in FunctionFromColor for the definition and update of a simulation according to ISO52xxx
+  * Added some functions to SIMULTAN.Data.Geometry.VolumeAlgorithms
+  * Added some functions to SIMULTAN.Data.Geometry.FaceAlgorithms
+  * Added some functions to SIMULTAN.Data.Geometry.EdgeLoopAlgorithms
+  * (Bulk) changing of a single colour channel in Faces and Volumes
+  * (Bulk) assignment of components to geometry according to colour or a single colour channel
+
+Bugfixes:
+  * The GeometryViewer.DXFImporter plug-in doesn’t build Faces from less than 3 vertices
+
+***
+
 ### 0.7.38
 
 New Features:
