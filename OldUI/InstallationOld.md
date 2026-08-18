@@ -18,7 +18,7 @@ Um Simultan zu starten führen Sie die Datei **ComponentBuilder.exe** aus. Event
 
 Nach dem Ausführen der ***.exe** sollte das Programm starten und die Benutzerrollen-Auswahl angezeigt werden:
 
-[[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Installation_01.png]]
+[[https://gitlab.tuwien.ac.at/simultangroup/SIMULTAN-Documentation/-/raw/master/images/Installation/Installation_01.png]]
 
 Im Fenster wird eine Warnung über ein nicht vorhandenes GIT-Repository angezeigt. Dies deutet darauf hin, dass noch keine Einrichtungen für Team-Arbeit durchgeführt worden sind, und hat keinen Einfluss auf die eigenständige Arbeit auf der lokalen Maschine. In diesem Fenster kann die Benutzerrolle im Projekt frei gewählt werden. Bei noch unerfahrenen Benutzern wird empfohlen, sich als **Administrator** (oben links) anzumelden.
 
@@ -37,15 +37,15 @@ Falls mache Buchstaben nicht angezeigt werden, fehlt eine Schriftart, das über 
 
 Um mit Komponenten arbeiten zu können werden Kennfelder benötigt, die mehrere Werte gebündelt aufbewahren. Einfache tabellarische Werte können aus einer bestehenden **Excel Tabelle** importiert werden:
 
-[[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Installation_02.png]]
+[[https://gitlab.tuwien.ac.at/simultangroup/SIMULTAN-Documentation/-/raw/master/images/Installation/Installation_02.png]]
 
-Als Testdatei können die folgenden [Wetterdaten](https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Tabelle_8760x10.xlsx) genutzt werden, die aus der TU ownCloud unter folgendem Link heruntergeladen werden können:
+Als Testdatei können die folgenden [Wetterdaten](https://gitlab.tuwien.ac.at/simultangroup/SIMULTAN-Documentation/-/raw/master/images/Installation/Tabelle_8760x10.xlsx) genutzt werden, die aus der TU ownCloud unter folgendem Link heruntergeladen werden können:
 
 [[https://owncloud.tuwien.ac.at/index.php/s/3iocK1T7ncl0XmJ/download?path=%2FInstallation&files=Tabelle_8760x10.xlsx]]
 
 Falls der Import korrekt funktioniert hat, sollte die Tabelle in der Liste der Kennfelder erscheinen:
 
-[[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/Installation/Installation_03.png]]
+[[https://gitlab.tuwien.ac.at/simultangroup/SIMULTAN-Documentation/-/raw/master/images/Installation/Installation_03.png]]
 
 Sollte stattdessen eine Fehlermeldung kommen, ist es notwendig die **Microsoft Access Database** über die TU ownCloud herunterzuladen und zu installieren:
 

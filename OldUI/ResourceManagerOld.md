@@ -6,7 +6,7 @@ Bettet man es aber ein, dann ist das Ganze aus einem Guß, der Bauteilkatalog al
 
 Resource Manager Fenster
 
-[[https://github.com/bph-tuwien/SIMULTAN.Documentation/blob/master/images/ResourceManager/ResourceManagerWindowAssetOeffnen.JPG]]
+[[https://gitlab.tuwien.ac.at/simultangroup/SIMULTAN-Documentation/-/raw/master/images/ResourceManager/ResourceManagerWindowAssetOeffnen.JPG]]
 Mit dem Resource Manager Fenster kann man dann einzelnen Komponenten, jetzt hier konkret den Aufbauten (diese Option ist besser als das den Aufbauzuweisungen zuzuordnen - gemäß meiner Erfahrung) das
 
 pdf zuordnen

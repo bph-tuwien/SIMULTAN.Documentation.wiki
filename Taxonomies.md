@@ -18,7 +18,7 @@ Entries can be moved around inside of its taxonomy via drag and drop. Also multi
 
 ## Import / Export
 
-Taxonomies can be exported and imported via our [DXF](https://github.com/bph-tuwien/SIMULTAN/wiki/FORMAT_txdxf) format. Though the internal Ids do not get exported.
+Taxonomies can be exported and imported via our [DXF](https://gitlab.tuwien.ac.at/simultangroup/SIMULTAN/-/wikis/FORMAT_dxf) format. Though the internal Ids do not get exported.
 
 When importing, the ComponentBuilder tries to merge the imported taxonomies with existing ones. For this it checks if a taxonomy with the same name/key combo already exists. Then it compares the entries via their keys. If the entries differ, the existing taxonomy is replaces with the imported one.
 
